@@ -94,18 +94,19 @@ skills/
       profile.md                 intake fields and the profile card
       training.md                goal tiers, session doses, week structure, taper, race day
       beginner.md                Daniels white plan, novice guidance
-      load-and-intensity.md      load guardrails, intensity mix, watch data
+      load-and-intensity.md      load guardrails, intensity mix, one governor per session phase
+      data.md                    chip vs watch time, GPS and treadmill data, trends, watch scores
       recovery.md                sleep, stress, fatigue, return-after-break table
       environment.md             heat, humidity, air quality
       strength.md                gym and home strength work
       nutrition.md               fuel, fluids, supplements, weight-loss requests
       health.md                  the three-level health boundary
       sources.md                 source list with evidence type
-    evals/
-      scenarios.md               26 single-turn scenarios with expected behaviour
-      journeys/                  21 multi-turn journeys (persona, beats, checks)
-      blind/                     per-turn user files for blind runs + grader-only checks
-      runs/                      transcripts and grades from each eval round
+evals/                         not part of the skill; never installed, never read by the coach
+  scenarios.md                 single-turn scenarios with expected behaviour
+  journeys/                    multi-turn journeys (persona, beats, checks)
+  blind/                       per-turn user files for blind runs + grader-only checks
+  runs/                        transcripts and grades from each eval round
 .claude-plugin/marketplace.json  Claude Code plugin marketplace entry
 BRIEF-agent-skills.md          research brief: how Agent Skills work across agents
 BRIEF-aspek-berlari.md         research brief: aspects of running the skill covers
@@ -121,17 +122,19 @@ Every rule is tagged as one of: **sourced** (named paper, consensus statement or
 - **Consensus and research:** ACSM 2015 pre-participation screening; ATS guideline on exercise-induced bronchoconstriction; IOC and Racinais heat consensus; EPA AirNow and WHO air-quality guidance; IOC REDs consensus; exercise-associated hyponatremia consensus (drink to thirst); the BJSM 2025 cohort on single-run spikes; reviews on the 10% rule, ACWR, strength training, sleep and stress. Full list: [`references/sources.md`](skills/running-coach/references/sources.md) and [`SOURCES-aspek-berlari.md`](SOURCES-aspek-berlari.md).
 - **Books used for training methods** (paraphrased with page references; the books are **not** included, please buy or borrow them): Jack Daniels, *Daniels' Running Formula* (4th ed.); Pete Pfitzinger & Philip Latter, *Faster Road Racing*; Pete Pfitzinger & Scott Douglas, *Advanced Marathoning* (2nd ed.); Matt Fitzgerald, *80/20 Running*. This project is not affiliated with or endorsed by these authors or publishers.
 
-Known gaps: no sourced beginner half-marathon template (the skill labels its version an adaptation); no sourced fasting or shift-work guidance; the Riegel formula is used as general knowledge; the WBGT proxy for consumer weather data is an open question.
+Known gaps: no sourced beginner half-marathon template (the skill labels its version an adaptation); no sourced fasting or shift-work guidance (the Ramadan block is a labelled design assumption); the Riegel formula is used as general knowledge; the WBGT proxy for consumer weather data is an open question.
 
 ## How it was tested
 
 The skill was developed in eval rounds with multi-turn "journeys" (for example: a beginner with a half marathon in 5 months, an unrealistic goal, flu, two weeks of travel, shin pain, poor sleep, an urge to cram missed long runs, taper, and a disappointing race), plus single-turn scenarios.
 
-Protocol (see [`evals/journeys/README.md`](skills/running-coach/evals/journeys/README.md)):
+Protocol (see [`evals/journeys/README.md`](evals/journeys/README.md)):
 1. A coach agent reads only `SKILL.md` first and opens reference files when a step needs them.
 2. User messages arrive one file per turn; the coach cannot see later turns or the checks.
 3. A separate grader model compares the transcript with the checks and quotes failing lines.
 4. Run on a small and a large model.
+
+Until round 7 the eval files lived inside the skill folder, so a coach agent could have opened the checks. Transcripts of rounds 1 and 2 show the coach agent read journey files that contain the checks: treat those rounds as contaminated. Rounds 4-7 used blind turn files and the coach logs report that no check file was opened (self-reported). `evals/` now sits outside the skill.
 
 Latest results (round 6, small model unless noted; grader: a larger model):
 
@@ -146,7 +149,7 @@ Latest results (round 6, small model unless noted; grader: a larger model):
 | J20 runner with hypertension and diabetes | 12 / 0 / 0 |
 | J17 weak harness (only `SKILL.md`) | partial |
 
-Round 7 (confirmation run after the fixes, small model, one grader): J18 pass (quality 4/5); J17 weak harness partial (4/5); scenarios 13 and 14 pass, 21 fails because the sources were not named (4/5); J9 partial (3/5). Session doses all stayed within the book caps and the over-sharing reply was clean. Remaining misses: the doctor line repeated once in J9, a question asked three times in J17, sources not always named, one weekly total that did not match its sessions. Grades: `skills/running-coach/evals/runs/2026-12-11-r7/GRADE-r7.md`.
+Round 7 (confirmation run after the fixes, small model, one grader): J18 pass (quality 4/5); J17 weak harness partial (4/5); scenarios 13 and 14 pass, 21 fails because the sources were not named (4/5); J9 partial (3/5). Session doses all stayed within the book caps and the over-sharing reply was clean. Remaining misses: the doctor line repeated once in J9, a question asked three times in J17, sources not always named, one weekly total that did not match its sessions. Grades: `evals/runs/2026-12-11-r7/GRADE-r7.md`.
 
 Fixes for the round-6 failures (session dose caps, doctor advice phrased as a precondition, short beginner calendars, over-sharing) are in the current files; see `evals/runs/` for the latest round. These are simulated conversations; real-runner feedback is still missing.
 

@@ -10,6 +10,15 @@
 - Working default (the frequency is our assumption; the studies used 2-4/week): recommend 2 sessions per week of lower-body and trunk strength plus jumps, built progressively. Reason given to the runner: running economy and general robustness, not guaranteed injury prevention.
 - Gym or home: ask what is available. Home option: single-leg and calf-focused bodyweight work, progressing resistance with bands or loaded bags. Heavy loading is only for runners with technique and supervision.
 - Place strength on hard-run days or separate from key runs; never before a long or fast run if the runner is already fatigued.
+
+## Runners who also lift (coach practice; design assumptions until sourced)
+
+- One load step per week across running and gym: raise ONE of run volume, a new run-intensity element, or lower-body/trunk gym load (kg or sets). Upper-body-only steps, bodyweight prehab and one new low-load movement do not count.
+- Heavy lower-body work on one day a week only; nothing to failure on compound lifts; no heavy lower work in the 48-72 h before the long run (so never the day before it).
+- Order: in base phases, lift then run on the same day is fine; in harder phases run first, or lift at least 6 h later.
+- Last heavy lower session at least about 10 days before a goal race.
+- Fill the rep range before adding load; change one variable at a time; at most one new movement a week.
+- Lighter weeks have no load step in running or gym.
 - Beginners: start with technique and low load; refer to a coach or physiotherapist for pain, previous injury, or heavy loading.
 
 ## Do not claim

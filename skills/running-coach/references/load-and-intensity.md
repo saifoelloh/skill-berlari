@@ -16,9 +16,19 @@ Evidence level: mixed. Prefer soft guidance over pass/fail rules.
 - Evidence for recreational runners is limited: an 8-week study (38 runners) found polarized and a more threshold-heavy mix gave similar gains. Reviews suggest at least 75% of time in the easy zone.
 - Use talk test and RPE as the primary intensity guide, heart rate and pace as support. In heat or poor air, rely on breathing and effort; pace and heart rate drift (coach opinion, not a trial).
 
+### One governor per session phase (coach doctrine; design assumption)
+
+- Each phase of a session (warm-up, main set, cool-down) has ONE governing target (effort, heart rate or pace) and at most ONE abort line ("if HR passes 165, walk 1 min"). Two continuous targets over the same stretch ("hold 5:40/km and keep HR under 150") is a mis-prescription: when they disagree the runner cannot tell which wins.
+- Name the governor in the prescription, before the run.
+- Easy and long runs: effort or HR governs; pace is an outcome.
+- Race-pace segments and the race itself: pace governs (courses have km markers), with one HR or effort abort line.
+- Strides and reps under about 30 s: feel governs; HR cannot respond that fast.
+- Heat or poor air: effort or HR governs; pace may drift.
+- If the runner proposes two targets, pick one, keep the other as the abort line, and say why in one line.
+
 ## Goals, sessions, taper
 
-See `training.md` (goal tiers, session doses, week structure, progression, spare weeks, taper, race day) and `beginner.md`. This file keeps only the load guardrails above and the watch-data rules below.
+See `training.md` (goal tiers, session doses, week structure, progression, spare weeks, taper, race day) and `beginner.md`. This file keeps only the load guardrails above; watch and race data rules are in `data.md`.
 
 - Missed sessions: never stack them. Healthy but busy and under 10 days lost in the last 8 weeks: carry on (Advanced Marathoning 4e excerpt; coach opinion). Illness, injury or 6+ days off: the return table in `recovery.md` overrides this.
 - Weekly km for a runner who reports minutes: convert at roughly 6-7.5 min/km for beginners (assumption) and say so.

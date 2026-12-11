@@ -202,3 +202,8 @@ Honest note: sources are tagged by type. 'book (publisher page only)' = I only c
 - Pfitzinger & Latter, Faster Road Racing: 10%/week as a rule of thumb (p.27), waking pulse +5 bpm (p.106). For intermediate-to-advanced runners.
 - Fitzgerald, 80/20 Running: 80/20 as the "population optimum"; the author's heuristic progression. No beginner plan from scratch.
 - Lore of Running, Endure, Born to Run and memoirs: only a small part read; don't cite for figures.
+
+## Added after the r7 review
+
+- Indonesia ISPU: Peraturan Menteri LHK P.14/MENLHK/SETJEN/KUM.1/7/2020, Lampiran I (PM2.5 conversion table, 24 h) and Lampiran II (categories). https://peraturan.bpk.go.id/Download/156214/Permen%20LHK%20Nomor%2014%20Tahun%202020.pdf [primary; table read from the regulation text]
+- One governor per session phase, data rules (`data.md`), time-trial pre-registration, hybrid-runner rules, Ramadan block, buffer policy: coach practice from an external review of one coached runner (n = 1) [design assumption, unsourced].

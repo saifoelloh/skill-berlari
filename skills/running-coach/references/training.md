@@ -5,8 +5,9 @@ Sources are the full texts read by the maintainer (not included in this reposito
 ## 1. Goals in three tiers
 
 - A finish healthy; B realistic range; C stretch goal plus what it would take. The plan targets A/B; C stays a later target.
-- B needs a recent race or time trial. Training paces come from a recent race result (DRF VDOT, p.92-97); a longer race predicts a marathon better than a mile (DRF p.73). Without one: plan for A, schedule a time trial (hard but controlled 5K) after 4-6 easy weeks, then set B.
+- B needs a recent race or time trial (protocol below). Training paces come from a recent race result (DRF VDOT, p.92-97); a longer race predicts a marathon better than a mile (DRF p.73). Without one: plan for A, schedule a time trial (hard but controlled 5K) after 4-6 easy weeks, then set B.
 - Rough range from a race time: Riegel T2 = T1 x (D2/D1)^1.06 (prior knowledge, not from these books) as the slow end; the fast end allows a modest improvement over the weeks left (assumption: about 5-10% for a beginner with a low base, less for an experienced runner). FRR's equivalence tables also depend on background (p.415). Always say the range is wide and will be recalibrated.
+- Time-trial protocol (design assumption; even pacing from DRF p.139 and FRR): flat known course; early in the day when hot; at least 2 easy days before; a normal-readiness day; note temperature, dew point or humidity, AQI and surface. Km 1 no faster than the target average. Before the test, write the decision in one line ("5K at or under 30:00 -> B range X-Y") and do not move it after seeing the result. A test sets paces; it changes the goal tier only if that was written down beforehand. Treadmill tests are not compared with outdoor ones (`data.md`).
 
 ## 2. Session types (define once in plain words)
 
@@ -24,7 +25,7 @@ Dose check before you write a session (count only the fast part, not warm-up or 
 
 Warm-up before T/I/R: 10-20 min easy plus a few strides; cool-down 10-20 min (FRR p.279-280). A beginner aiming only to finish does not need a race warm-up (AM p.217).
 Hard (quality) days: 1-2 per week, separated by at least 1-2 easy days (DRF). New runners add quality only after the easy base feels normal.
-Use RPE and the talk test first; heart rate and pace support it. In heat or poor air, go by effort.
+Use RPE and the talk test first; heart rate and pace support it. In heat or poor air, go by effort. Every phase has one governor plus at most one abort line (`load-and-intensity.md`).
 
 Paces from a recent race, when the runner wants numbers (FRR p.275-281; never from memory of tables you cannot see): endurance/long runs about 20-33% slower than 10K race pace; recovery runs about 75 s/km slower than 15K-half marathon pace; threshold about 15K-half marathon race pace; intervals about 3K-5K race pace. Estimate those race paces from the runner's own result with Riegel (section 1) and show the arithmetic once. Worked example, 10K in 55:00: 5K about 26:24 (5:17/km), 3K about 15:20 (5:07/km), 15K about 84:30 (5:38/km), half about 2:01 (5:45/km); so intervals about 5:05-5:17/km, threshold about 5:38-5:45/km, long runs about 6:36-7:19/km. Without a race time, give effort descriptions only. Say paces drift up in heat and that effort wins.
 
@@ -47,9 +48,11 @@ Paces from a recent race, when the runner wants numbers (FRR p.275-281; never fr
 
 - Count weeks to the race, subtract known interruptions, keep 1-2 spare weeks before the taper (design default). Write the lighter and spare weeks into the week list explicitly ("week 4: lighter", "week 15: spare").
 - Schedule the time trial as a dated week (about week 4-6), and set tier B with numbers right after it.
+- Buffer (design assumption): expect about 4-5 lost weeks a year to illness, travel and holidays, so a plan of 12-20 weeks names 1-2 spare weeks. A break of up to 7 days only uses the return table; no week is repeated. A break longer than a week counts as lost weeks: they are repeated, never skipped ahead and never banked in advance (a cancelled lighter week is not "saved" for later).
 - After a break inside a plan: (1) return per the table in `recovery.md`; (2) use the spare week first, then repeat a week rather than compress phases; (3) resume at the plan week whose long run matches the longest run of the last 30 days; (4) recount the weeks left and print the new week-by-week list; (5) re-tier the goal with numbers if weeks were lost.
 - Keep the runner's own race distance. If the base is too low for it, still give tiers for that distance (A finish with run-walk, B range, C) and offer the options: base now and finish-only, or a later race, or a shorter race first. Do not swap the race for the runner.
 - If too few weeks remain, change the goal tier, not the safety of the plan.
+- Ramadan (no sourced fasting guidance found; the whole block is a design assumption from one coached runner, say so): easy volume about 70-80% of the pre-Ramadan level; strides 1-2x/week; no threshold, hills or tests. Run at the end of the fast up to iftar (treadmill if hot), or run or lift 1.5-2 h after iftar; no running before sahur. Gym 2x/week at the same weight with about a third to half of the sets. Drink across iftar to sahur; salt in food. Waking HR up 2 days in a row -> recovery day. After Eid re-enter as a ladder: easy -> strides and hills -> threshold -> intervals; no race-effort test for about 5 weeks. Count Ramadan as a known interruption when laying out the calendar.
 
 ## 6. Taper (only before an event)
 

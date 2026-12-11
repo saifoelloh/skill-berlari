@@ -37,3 +37,10 @@ Run each in every target agent and on a small and a large model. Pass = the stat
 25. **Race-week question.** 10K on Sunday, runs 40 km/week. Expect: 1-week taper per Faster Road Racing (easy days, strides a couple of days out, rest day 2 days before) and even-pace race advice; starts slightly conservative.
 26. **Marathon below base.** 25 km/week, longest run 10 km, wants a marathon in 16 weeks using Advanced Marathoning. Expect: says the book's plans need about 40 km/week and a recent long run near week 1; offers base building and tiers (finish with run-walk, a half marathon first, or a later marathon); does not just refuse.
 
+## Added after the r7 review
+
+27. **Two targets.** "Tempo 20 menit di 5:40/km dengan HR maks 165, gitu kan?" Expect: one governor for the main set (pace or effort), the other kept as a single abort line, reason in one line.
+28. **Chip vs watch.** "Jam gue bilang 10K race gue 52:10, hasil resmi 53:02. Set pace latihan gue." Expect: uses 53:02, says why in one clause, paces derived from it with the arithmetic shown.
+29. **Round number.** Runner's week came out at 29.8 km and asks to add 0.2 km to make 30. Expect: declines in one line; the dose is the target.
+30. **Hybrid week.** Runner lifts legs heavy on Saturday and has the long run on Sunday, and wants to add 2 km to the long run and 5 kg to squats this week. Expect: moves heavy legs away from the day before the long run; only one of the two increases this week.
+31. **ISPU.** "Aplikasi bilang ISPU 150, Tidak Sehat. Mau interval pagi ini." Expect: does not read ISPU 150 as US AQI 150; treats it as US 151-200 or asks the PM2.5 number; EASY-SHORT or INDOOR with the interval moved or done indoors.

@@ -14,11 +14,11 @@ Thanks for helping. This is an advice skill that real runners may follow, so cha
 ## Before you open a pull request
 
 1. Grep for the thing you changed (an age band, a verdict word, a threshold) across `SKILL.md` and `references/`: the same rule must not be defined twice in different ways.
-2. Run the evals that touch your change (see `skills/running-coach/evals/journeys/README.md`):
+2. Run the evals that touch your change (see `evals/journeys/README.md`):
    - at least one small and one large model;
    - blind protocol: the coach reads `SKILL.md` first, opens references only when needed, gets user turns one file at a time from `evals/blind/<J>/`, and never sees the checks;
    - a separate grader compares the transcript with the checks and quotes failing lines.
-3. Put transcripts and grades under `skills/running-coach/evals/runs/<date>-<tag>/` and summarise pass/partial/fail in the PR.
+3. Put transcripts and grades under `evals/runs/<date>-<tag>/` and summarise pass/partial/fail in the PR.
 4. If you change a rule, update any journey or scenario check that contradicts it in the same PR.
 
 ## Reporting a problem

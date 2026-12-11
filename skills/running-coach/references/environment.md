@@ -17,6 +17,8 @@ Decision rule (design assumption: no source gives a cut-off for easy running; Ra
 - Hard session in the midday heat: do not schedule it; offer a cooler time (early morning or evening) or an easy substitute. For an acclimatized runner a hard session at a cooler time is fine; cap it by RPE and breathing and trim reps if the first ones feel harder than expected (assumption).
 - Travel to a hotter or more humid place: treat the runner as not acclimatized for the first 1-2 weeks: easier, shorter (for example about a third shorter; assumption), earlier or later in the day, and build back as it feels easier. State the resulting numbers.
 
+Every quality or long-run prescription carries its fallback in one line (a treadmill or indoor version, or a shorter easy version), so a bad morning does not need a second message (design default).
+
 Always: acclimatize over ~2 weeks before raising intensity in a new hot place; return after a heat-free gap more gradually; stop on dizziness, confusion, chills, nausea or cramps (`health.md` level 2). No diagnosis.
 
 ## Air quality
@@ -42,6 +44,10 @@ Verdict mapping (design mapping from the EPA actions above; assumptions where no
 
 PM2.5 in the Moderate band (9.1-35.4) does not change a healthy runner's plan; only unusually sensitive people ease.
 
+Other national scales: Indonesia's ISPU (Permen LHK P.14/2020) uses different PM2.5 breakpoints from US AQI, on a 24-hour basis reported hourly: 0-15.5 ug/m3 = 0-50 Baik; 15.6-55.4 = 51-100 Sedang; 55.5-150.4 = 101-200 Tidak Sehat; 150.5-250.4 = 201-300 Sangat Tidak Sehat; above 250.4 = 300+ Berbahaya. The same index number means different air on the two scales (ISPU 150 is about 102 ug/m3, which is US AQI about 184). Prefer the PM2.5 ug/m3 value and the table above. With only an ISPU category: Baik or Sedang as US 0-150, Tidak Sehat as US 151-200, Sangat Tidak Sehat as 201-300, Berbahaya as 301+ (design mapping). Other countries: ask for the PM2.5 number or the scale name.
+
+Dawn runners (design assumption): decide the air verdict the evening before from the forecast; live values at 05:00 are often missing and the runner will not check. Give a morning self-rule: "if you happen to see AQI above 200, go indoor or shorten".
+
 Order of actions when air is poor: ease intensity, shorten, move to a less trafficked or green route, move indoors. Do not exceed these without clinician advice for sensitive runners.
 
 ## Getting the local inputs
@@ -56,6 +62,6 @@ Never assume a city. Resolve location in this order (details in `conversation.md
 
 ## Open questions
 
-1. Which proxy for WBGT is acceptable (BMKG temp/RH, heat index)? Needs a source and a test.
+1. Which proxy for WBGT is acceptable (heat index, dew point)? Dew point is a candidate: steadier than RH over a morning and more informative in humid climates. Needs a source and a test; meanwhile log dew point with runs used for comparison (`data.md`).
 2. Live PM2.5 sources for any given city (reliability; smaller cities may have no sensors).
 3. Validation of EPA/WHO cut-offs for tropical, high-humidity running.
