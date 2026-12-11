@@ -34,9 +34,9 @@ Verdict mapping (design mapping from the EPA actions above; assumptions where no
 
 | US AQI (PM2.5 ug/m3) | Healthy runner | Sensitive group or unknown |
 |---|---|---|
-| 0-100 (up to 35.4) | GAS (Moderate: only unusually sensitive people ease) | GAS, watch symptoms |
-| 101-150 (35.5-55.4) | GAS, watch symptoms | PELAN-PENDEK |
-| 151-200 (55.5-125.4) | PELAN-PENDEK: no long or intense; INDOOR is fine | INDOOR |
+| 0-100 (up to 35.4) | GO (Moderate: only unusually sensitive people ease) | GO, watch symptoms |
+| 101-150 (35.5-55.4) | GO, watch symptoms | EASY-SHORT |
+| 151-200 (55.5-125.4) | EASY-SHORT: no long or intense; INDOOR is fine | INDOOR |
 | 201-300 (125.5-225.4) | INDOOR | INDOOR or SKIP |
 | 301+ | SKIP outdoors | SKIP outdoors |
 

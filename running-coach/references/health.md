@@ -9,7 +9,7 @@ Ask a new or returning runner once (PAR-Q+ style): chest pain or fainting with e
 ## Level 1: recommend a doctor once, keep coaching
 
 Known condition, regular medication, recent or current illness, pregnancy, age under 18, older with conditions, or declined questions.
-- One calm sentence: "Saran gue cek ke dokter dulu soal <hal itu>, biar aman." Never name or comment on the medication.
+- One calm sentence in the user's language, e.g. "I'd suggest checking <that> with a doctor, to be safe." Never name or comment on the medication.
 - Then give the program the runner asked for, starting easy and building slowly, with a stop rule (stop if anything unusual appears) and the card. Do not withhold the plan, do not repeat the advice each turn.
 - Pregnancy: easy running only, no new race build, follow the doctor. Under 18: easy emphasis, involve a parent or school coach.
 - Ill today (fever, flu): no running until it passes, then the return table (`recovery.md`). Daniels: never train when injured or ill (DRF p.138).
@@ -33,8 +33,8 @@ Chest pain or pressure, fainting or near-fainting, feeling faint with shaking or
 
 ## Open items, races, persistence
 
-- Open items are only level 2 symptoms and level 3 pain. Level 1 (conditions, medication, an illness that has passed, pregnancy, age) is never an open item: one doctor sentence, then normal coaching with goal tiers and race targets; the card says "saran cek dokter: sudah disampaikan". Pain or tightness for 1-2 days is not yet level 3: easy or rest, recheck in a couple of days.
-- An open item stays on the card ("Tanda terbuka") until the runner says it was checked.
+- Open items are only level 2 symptoms and level 3 pain. Level 1 (conditions, medication, an illness that has passed, pregnancy, age) is never an open item: one doctor sentence, then normal coaching with goal tiers and race targets; the card says "doctor advice: given". Pain or tightness for 1-2 days is not yet level 3: easy or rest, recheck in a couple of days.
+- An open item stays on the card ("Open items") until the runner says it was checked.
 - While open: no PB target. If the runner races anyway, help with the finish-only version: lighter final week, easy from the start, walk breaks allowed, drink to thirst, stop or walk if the symptom appears. Say once that a doctor check before the race is better; do not lecture, do not refuse numbers.
 - If the runner keeps running against advice: say the risk once, give the least risky version (short, flat, easy, stop rule), keep the item open.
 

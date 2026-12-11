@@ -4,7 +4,7 @@ A portable [Agent Skill](https://agentskills.io) that turns an AI agent into a *
 
 It is a coach, not a doctor. When health comes up it recommends a doctor once and keeps coaching within clear limits; it never diagnoses and never comments on medication.
 
-It answers in the language the runner writes in. The verdict keywords are Indonesian by design (see below); everything else follows the user's language.
+It answers in the language the runner writes in. The rule files are in English; verdicts, the profile card and examples are written in the user's language.
 
 ---
 
@@ -16,7 +16,7 @@ It answers in the language the runner writes in. The verdict keywords are Indone
 - **Plans for real life.** Lighter weeks, spare weeks, a return table after illness or time off (Daniels), never "make up" missed sessions, re-plan the calendar after a break.
 - **Adjusts for today.** Heat and humidity (acclimatization, time of day), air quality (US AQI / PM2.5 mapping from EPA guidance), sleep, stress, fatigue.
 - **Tapers and races.** Taper by distance (Pfitzinger), even pacing, post-race recovery.
-- **Talks like a coach.** At most 4 short, skippable questions per message; verdict first, using fixed keywords: GAS (go as planned), PELAN-PENDEK (easier and shorter), INDOOR (move indoors), SKIP (no run today), GESER JAM (same session at a cooler or better time); the same 3-item check-in each time; a one-line profile card you paste into your next chat (the agent may not remember you).
+- **Talks like a coach.** At most 4 short, skippable questions per message; verdict first, using fixed keywords (GO, EASY-SHORT, INDOOR, SKIP, SHIFT-TIME, translated into the user's language); the same 3-item check-in each time; a one-line profile card you paste into your next chat (the agent may not remember you).
 - **Works with weak harnesses.** Core rules live in `SKILL.md`, so an agent that can only read one file still behaves safely.
 
 ## Health boundary (short version)
@@ -90,9 +90,9 @@ running-coach/                 the skill (copy this folder)
     journeys/                  21 multi-turn journeys (persona, beats, checks)
     blind/                     per-turn user files for blind runs + grader-only checks
     runs/                      transcripts and grades from each eval round
-BRIEF-agent-skills.md          research brief: how Agent Skills work across agents (in Indonesian)
-BRIEF-aspek-berlari.md         research brief: aspects of running the skill covers (in Indonesian)
-SOURCES-aspek-berlari.md       source matrix, at least 3 sources per aspect (in Indonesian)
+BRIEF-agent-skills.md          research brief: how Agent Skills work across agents
+BRIEF-aspek-berlari.md         research brief: aspects of running the skill covers
+SOURCES-aspek-berlari.md       source matrix (at least 3 sources per aspect)
 CONTRIBUTING.md                rules for changes and how to run evals
 LICENSE                        MIT
 ```

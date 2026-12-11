@@ -1,52 +1,52 @@
-# Brief: Agent Skills dan portabilitasnya
+# Brief: Agent Skills and their portability
 
-## Intinya
+## Bottom line
 
-Skill itu format folder, bukan fitur model. Sekarang sudah jadi standar terbuka (Agent Skills), jadi satu skill bisa dipakai lintas agent/model, dengan beberapa batasan di level harness.
+A skill is a folder format, not a feature of the model. It is now an open standard (Agent Skills), so one skill can be used across agents and models, with some limits at the harness level.
 
-## Apa itu
+## What it is
 
-- Skill = folder berisi `SKILL.md` (frontmatter YAML + isi Markdown), opsional `scripts/`, `references/`, `assets/`.[1]
-- Field wajib: `name` (maks 64 karakter, huruf kecil/angka/hyphen) dan `description` (maks 1024 karakter, jelasin fungsi + kapan dipakai). Opsional: `license`, `compatibility`, `metadata`, `allowed-tools` (eksperimental).[1]
-- Anthropic bikin formatnya (Oktober 2025), lalu merilisnya sebagai standar terbuka di agentskills.io pada 18 Desember 2025.[2] Menurut satu sumber sekunder, standar ini kemudian diserahkan ke Agentic AI Foundation (Linux Foundation) dan diadopsi 70+ platform.[6] Klaim ini belum gue verifikasi ke sumber primer.
+- Skill = a folder containing `SKILL.md` (YAML frontmatter + Markdown body), optionally `scripts/`, `references/`, `assets/`.[1]
+- Required fields: `name` (max 64 characters, lowercase letters/digits/hyphens) and `description` (max 1024 characters, explains what the skill does + when to use it). Optional: `license`, `compatibility`, `metadata`, `allowed-tools` (experimental).[1]
+- Anthropic created the format (October 2025), then released it as an open standard at agentskills.io on 18 December 2025.[2] According to one secondary source, the standard was later handed over to the Agentic AI Foundation (Linux Foundation) and adopted by 70+ platforms.[6] I have not yet verified this claim against a primary source.
 
-## Cara kerja: progressive disclosure
+## How it works: progressive disclosure
 
-1. Saat start, agent cuma memuat `name` + `description` semua skill ke system prompt.[2]
-2. Kalau task cocok, agent baca `SKILL.md` penuh.[2]
-3. File tambahan dibaca hanya kalau dibutuhkan.[2]
+1. At startup, the agent loads only the `name` + `description` of every skill into the system prompt.[2]
+2. If a task matches, the agent reads the full `SKILL.md`.[2]
+3. Additional files are read only when needed.[2]
 
-Spec menyarankan `SKILL.md` di bawah 500 baris dan sekitar 5.000 token.[5] Satu sumber memperkirakan ~100 token per skill untuk tahap 1.[3]
+The spec recommends keeping `SKILL.md` under 500 lines and about 5,000 tokens.[5] One source estimates ~100 tokens per skill for stage 1.[3]
 
-## Terikat ke model/agent?
+## Tied to a model or agent?
 
-- Model: tidak. Yang bikin skill jalan itu loader di harness, bukan model. Spec sengaja tidak mengatur lokasi penyimpanan maupun cara agent memuatnya.[7]
-- Agent: format file seragam, tapi detail operasional beda-beda.
+- Model: no. What makes a skill work is the loader in the harness, not the model. The spec deliberately does not define where skills are stored or how an agent loads them.[7]
+- Agent: the file format is uniform, but operational details differ.
 
-Agent yang membaca format ini (per dokumentasi vendor, dicek sumber sekunder Okt-Des 2026): Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot/VS Code, OpenCode.[4] Chat app (ChatGPT, Gemini app) juga mendukung lewat upload dengan syarat paket tertentu.[6]
+Agents that read this format (per vendor documentation, checked against secondary sources Oct–Dec 2026): Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot/VS Code, OpenCode.[4] Chat apps (ChatGPT, Gemini app) also support it via upload, on certain plans.[6]
 
-## Bagian yang TIDAK portable
+## Parts that are NOT portable
 
-- Lokasi folder. `.agents/skills/` dibaca Codex, Gemini CLI, Copilot, Cursor, OpenCode.[3] Claude Code hanya mendokumentasikan `.claude/skills/`, dan Codex/Gemini CLI tidak membaca `.claude/skills/`.[5] Jadi tidak ada satu folder yang dibaca semua agent; solusinya taruh di dua tempat atau symlink.[6]
-- Sintaks pemanggilan manual: `/`, `@`, `$` beda per produk. Spec tidak mengaturnya.[3]
-- Field frontmatter ekstra (`paths`, `disable-model-invocation`, `user-invocable`, `context: fork`) bersifat vendor-specific.[4] `allowed-tools` dukungannya bervariasi.[7]
-- Batas lingkungan: Claude API tanpa akses jaringan/install paket; Codex membatasi daftar skill ke ~2% context window.[5]
-- Gemini CLI minta persetujuan user sebelum skill dimuat.[5]
+- Folder location. `.agents/skills/` is read by Codex, Gemini CLI, Copilot, Cursor, OpenCode.[3] Claude Code only documents `.claude/skills/`, and Codex/Gemini CLI do not read `.claude/skills/`.[5] So no single folder is read by every agent; the workaround is to place the skill in two locations or use a symlink.[6]
+- Manual invocation syntax: `/`, `@`, `$` differ per product. The spec does not define it.[3]
+- Extra frontmatter fields (`paths`, `disable-model-invocation`, `user-invocable`, `context: fork`) are vendor-specific.[4] Support for `allowed-tools` varies.[7]
+- Environment limits: Claude API has no network access or package installation; Codex caps the skill list at ~2% of the context window.[5]
+- Gemini CLI asks the user for approval before loading a skill.[5]
 
-## Resep skill generic
+## Generic skill recipe
 
-1. Frontmatter hanya field spec: `name` (harus sama dengan nama folder), `description`.[1][7]
-2. Description diawali pola "Use when ...", trigger word di depan. Ini satu-satunya yang dilihat agent sebelum memutuskan load.[3]
-3. Jangan hard-code sigil atau nama tool (tulis "pakai skill pdf", bukan "jalankan /pdf").[3]
-4. Isi singkat; detail pindah ke `references/` satu level dalam, dengan petunjuk kapan dibaca.[7]
-5. Script portable (bash/python stdlib), dan tulis kebutuhan environment di `compatibility`.[1]
-6. Simpan di `.agents/skills/<name>/`, plus salinan/symlink ke `.claude/skills/` kalau Claude Code ikut dipakai.[5][6]
-7. Validasi dengan `skills-ref validate` dari repo agentskills, lalu tes di tiap agent target karena perilaku trigger dan tool beda-beda.[6]
+1. Frontmatter contains only spec fields: `name` (must match the folder name), `description`.[1][7]
+2. The description starts with a "Use when ..." pattern, with trigger words up front. This is the only thing the agent sees before deciding whether to load the skill.[3]
+3. Do not hard-code sigils or tool names (write "use the pdf skill", not "run /pdf").[3]
+4. Keep the body short; move details to `references/` one level deep, with notes on when to read them.[7]
+5. Use portable scripts (bash/python stdlib), and write environment requirements in `compatibility`.[1]
+6. Store in `.agents/skills/<name>/`, plus a copy or symlink in `.claude/skills/` if Claude Code is also used.[5][6]
+7. Validate with `skills-ref validate` from the agentskills repo, then test on each target agent, because trigger and tool behavior differ.[6]
 
-## Caveat riset
+## Research caveats
 
-- Dokumen spec dan Anthropic adalah sumber primer. Tabel dukungan per-agent berasal dari blog pihak ketiga yang mengutip dokumentasi vendor; area ini berubah tiap bulan, jadi cek docs vendor sebelum bergantung.
-- Gue baca snippet hasil pencarian, bukan semua halaman penuh.
+- The spec document and Anthropic's docs are primary sources. The per-agent support table comes from third-party blogs citing vendor documentation; this area changes monthly, so check vendor docs before relying on it.
+- I read search result snippets, not every full page.
 
 ## Sources
 

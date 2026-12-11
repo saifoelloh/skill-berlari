@@ -1,104 +1,104 @@
-# Brief: Aspek yang perlu diperhatikan untuk melatih pelari
+# Brief: Aspects to consider when training runners
 
-Tujuan: jadi dasar isi skill pelatihan lari yang personal (per pelari, per lokasi).
-Bahasa: informal. Tiap klaim luar diberi sitasi; klaim tanpa sitasi = pengetahuan model / belum diverifikasi.
+Goal: serve as the basis for a personalized running-training skill (per runner, per location).
+Language: informal. Every external claim gets a citation; claims without a citation = model knowledge / not yet verified.
 
-## 1. Kesimpulan utama
+## 1. Key conclusions
 
-Daftar lo (tubuh, napas, load, nutrisi, istirahat, fatigue, data diri, lokasi) sudah benar sebagai kerangka. Tiga penyesuaian dari riset:
+Your list (body, breathing, load, nutrition, rest, fatigue, personal data, location) is correct as a framework. Three adjustments from the research:
 
-1. Skill gak perlu "pemahaman mendalam" anatomi/fisiologi. Yang dibutuhkan agent adalah aturan keputusan: input apa yang dicek, ambang apa yang mengubah rencana, kapan harus berhenti dan rujuk ke dokter.
-2. Beberapa "aturan baku" load management ternyata lemah buktinya (aturan 10%, ACWR). Jangan dijadikan kebenaran mutlak di skill.
-3. Lokasi/lingkungan punya bukti paling kuat dan paling bisa dijadikan aturan (panas+lembap, kualitas udara). Ini pembeda utama skill lo.
+1. The skill does not need a "deep understanding" of anatomy/physiology. What the agent needs is decision rules: which inputs to check, which thresholds change the plan, and when to stop and refer to a doctor.
+2. Some "standard rules" of load management turn out to have weak evidence (the 10% rule, ACWR). Do not treat them as absolute truths in the skill.
+3. Location/environment has the strongest evidence and is the easiest to turn into rules (hot + humid, air quality). This is the main differentiator of your skill.
 
-## 2. Aspek per area
+## 2. Aspects per area
 
-### A. Profil pelari (input wajib sebelum kasih rencana)
+### A. Runner profile (required input before giving a plan)
 
-- Screening kesehatan. Panduan ACSM terbaru memakai 3 faktor: status aktif/tidak, ada penyakit/gejala kardiovaskular-metabolik-ginjal atau tidak, dan intensitas yang diinginkan. Hitungan faktor risiko (umur, riwayat keluarga) sengaja ditinggalkan karena terlalu konservatif.[18] Alat self-screening: PAR-Q+.[18]
-  Implikasi: skill menanyakan gejala (nyeri dada, pingsan/pusing) dan penyakit yang diketahui. Kalau ada, hentikan saran intensitas dan arahkan ke dokter.
-- Level & riwayat: pemula/rekreasional/kompetitif, volume 4-6 bulan terakhir, riwayat cedera. Tingkat cedera lari berbeda tajam per level: 14,9% novice, 26,1% rekreasional, 62,6% kompetitif (review 36 studi, 23.047 pelari).[2]
-- Tujuan dan jarak target, waktu latihan yang tersedia per minggu, umur, jenis kelamin, kondisi medis, obat.
-- Catatan: sampel studi lari banyak didominasi pelari dewasa. Hati-hati untuk anak/remaja, lansia, dan hamil; skill sebaiknya menolak atau merujuk, bukan menebak.
+- Health screening. The latest ACSM guidance uses 3 factors: active/inactive status, presence or absence of cardiovascular, metabolic, or kidney disease or symptoms, and desired intensity. Counting risk factors (age, family history) was deliberately dropped because it is too conservative.[18] Self-screening tool: PAR-Q+.[18]
+  Implication: the skill asks about symptoms (chest pain, fainting/dizziness) and known conditions. If any are present, stop intensity advice and refer to a doctor.
+- Level & history: beginner/recreational/competitive, volume over the last 4–6 months, injury history. Running injury rates differ sharply by level: 14.9% novice, 26.1% recreational, 62.6% competitive (review of 36 studies, 23,047 runners).[2]
+- Goals and target distance, training time available per week, age, sex, medical conditions, medication.
+- Note: running-study samples are dominated by adult runners. Be careful with children/teens, older adults, and pregnancy; the skill should refuse or refer, not guess.
 
-### B. Beban latihan (load management)
+### B. Training load (load management)
 
-- Aturan 10% per minggu: review sistematik menyatakan tidak ada pembenaran bukti, dan RCT pada pemula tidak menemukan efek protektif.[2]
-- ACWR: hasil campur. Studi 5.200 pelari menemukan tidak ada asosiasi atau bahkan asosiasi terbalik dengan cedera.[1] Studi 435 pelari Belanda juga menemukan ACWR tinggi justru berasosiasi dengan risiko cedera lebih rendah.[21] Meta-analisis lain menyebut ACWR 0,8-1,3 mungkin protektif, tapi interval kepercayaannya sangat lebar sehingga tidak bisa dibilang pasti aman.[22]
-- Yang punya bukti lebih baik: lonjakan satu sesi. Lari satu sesi yang jaraknya ≥10% lebih panjang dari lari terpanjang 30 hari terakhir meningkatkan risiko cedera ekstremitas bawah (HRR 1,64-2,28).[1]
-- Intinya: lonjakan mendadak lebih berbahaya daripada total volume (review pada pemain bola muda juga begitu, tapi itu bukan populasi pelari)[25].
-- Implikasi untuk skill: pakai batas "jangan lari terlalu jauh dibanding long run 30 hari terakhir" sebagai guardrail; jangan klaim "naik 10%/minggu itu aman".
+- 10% per week rule: a systematic review states there is no evidence to justify it, and RCTs in beginners found no protective effect.[2]
+- ACWR: mixed results. A study of 5,200 runners found no association, or even an inverse association, with injury.[1] A study of 435 Dutch runners also found that high ACWR was associated with lower injury risk.[21] Another meta-analysis says ACWR 0.8–1.3 may be protective, but its confidence interval is very wide, so it cannot be called definitely safe.[22]
+- Better-supported evidence: single-session spikes. A single run at least 10% longer than the longest run of the last 30 days increases the risk of lower-limb injury (HRR 1.64–2.28).[1]
+- Bottom line: sudden spikes are more dangerous than total volume (a review in young soccer players also found this, but that is not a runner population)[25].
+- Implication for the skill: use "do not run much farther than your longest run of the last 30 days" as a guardrail; do not claim that "increasing 10% per week is safe".
 
-### C. Distribusi intensitas
+### C. Intensity distribution
 
-- Pola 80/20 (±80% sesi di bawah ambang ventilasi, ±20% di atasnya) konsisten pada atlet endurance sukses; tapi untuk rekreasional 4-5 sesi/minggu data publikasinya hampir tidak ada.[4]
-- Studi 8 minggu pada 38 pelari rekreasional: polarized (77/3/20) dan focused (40/50/10) sama-sama meningkat setara; focused 17% lebih hemat waktu.[5] Review pelari rekreasional: pyramidal atau polarized layak, dengan ≥75% waktu di zona 1; buktinya terbatas.[3]
-- Implikasi: default aman = mayoritas lari mudah (bisa ngobrol), sedikit sesi keras. Seiler sendiri bilang 80/20 itu panduan, bukan aturan kaku (85/15 atau 75/25 masih oke).[24]
+- The 80/20 pattern (about 80% of sessions below the ventilatory threshold, about 20% above it) is consistent in successful endurance athletes; but for recreational runners doing 4–5 sessions per week, published data is almost nonexistent.[4]
+- 8-week study of 38 recreational runners: polarized (77/3/20) and focused (40/50/10) both improved equally; focused was 17% more time-efficient.[5] Review of recreational runners: pyramidal or polarized is viable, with ≥75% of time in zone 1; evidence is limited.[3]
+- Implication: safe default = most runs easy (you can talk), a few hard sessions. Seiler himself says 80/20 is a guideline, not a rigid rule (85/15 or 75/25 are still fine).[24]
 
-### D. Pernapasan dan intensitas
+### D. Breathing and intensity
 
-- Heart rate dan pace bergeser di panas, sedangkan napas paling kecil terpengaruh; McMillan menyebut napas sebagai metrik #1 di cuaca panas.[8] (Sumber vendor/pelatih, bukan studi.)
-- Implikasi: skill pakai talk test / RPE sebagai jangkar utama, HR dan pace sebagai pendukung, terutama saat panas atau polusi.
+- Heart rate and pace shift in heat, while breathing is the least affected; McMillan calls breathing the #1 metric in hot weather.[8] (Vendor/coach source, not a study.)
+- Implication: the skill uses the talk test / RPE as the main anchor, with HR and pace as supporting measures, especially in heat or pollution.
 
-### E. Kekuatan dan ekonomi lari
+### E. Strength and running economy
 
-- Latihan beban berat dan plyometric memperbaiki running economy pada pelari jarak menengah-jauh (efek kecil sampai sedang); 2-4 sesi/minggu selama 6-14 minggu.[15][20] Untuk pelari elit/terlatih, program 2-3x/minggu 8-12 minggu direkomendasikan.[19]
-- Isometrik dan beban submaksimal tidak menunjukkan perbaikan.[20]
-- Catatan: populasinya pelari terlatih; efek pada pemula belum dikonfirmasi di sumber ini.
+- Heavy strength training and plyometrics improve running economy in middle- and long-distance runners (small to moderate effect); 2–4 sessions per week for 6–14 weeks.[15][20] For elite/trained runners, a program of 2–3x per week for 8–12 weeks is recommended.[19]
+- Isometric and submaximal loads show no improvement.[20]
+- Note: the population is trained runners; effects in beginners are not confirmed in these sources.
 
-### F. Nutrisi dan energi
+### F. Nutrition and energy
 
-- REDs (Relative Energy Deficiency in Sport): kekurangan energi yang berkepanjangan merusak metabolisme, reproduksi, tulang, imun, dan performa; berlaku untuk laki-laki dan perempuan.[11] Pelari jarak jauh rawan karena sering kurang makan tanpa sadar.[12]
-- Energy availability <30 kcal/kg massa bebas lemak berisiko.[13]
-- Karbohidrat harian (rekomendasi klinisi): 3-5 g/kg/hari untuk latihan sesekali, 5-8 untuk intens/volume sedang, 8-10 untuk intens dan volume tinggi. Saat lari 1-2,5 jam: 30-60 g/jam.[13]
-- Cairan: prinsipnya minum sesuai rasa haus. Minum berlebih adalah faktor utama hiponatremia terkait olahraga; tidak ada satu angka cairan yang cocok untuk semua orang.[14] Tambahan natrium tidak mencegah hiponatremia kalau tetap minum berlebihan.[14]
-- Implikasi: skill harus menandai tanda REDs dan menolak saran defisit kalori agresif; jangan beri angka cairan baku.
+- REDs (Relative Energy Deficiency in Sport): prolonged energy shortfall impairs metabolism, reproduction, bone, immunity, and performance; applies to both men and women.[11] Long-distance runners are at risk because they often under-eat without realizing it.[12]
+- Energy availability below 30 kcal/kg fat-free mass is at risk.[13]
+- Daily carbohydrate (clinician recommendation): 3–5 g/kg/day for occasional training, 5–8 for moderate intensity/volume, 8–10 for high intensity and volume. During runs of 1–2.5 hours: 30–60 g/hour.[13]
+- Fluids: the principle is to drink according to thirst. Overdrinking is a major factor in exercise-associated hyponatremia; no single fluid figure fits everyone.[14] Adding sodium does not prevent hyponatremia if you still overdrink.[14]
+- Implication: the skill must flag signs of REDs and refuse advice on aggressive calorie deficits; do not give standard fluid numbers.
 
-### G. Istirahat, tidur, fatigue
+### G. Rest, sleep, fatigue
 
-- Konsensus ahli tidur atlet: pendekatan individual, bukan angka tunggal 7-9 jam.[16]
-- Bukti tidur → cedera pada atlet dewasa: tidak mendukung sebagai faktor risiko independen (review 12 studi kohort prospektif).[17] Tidur buruk berasosiasi dengan performa aerobik lebih rendah, tapi hubungan ke cedera belum konklusif (scoping review 17 studi).[23]
-- Overreaching/overtraining: penurunan performa jangka panjang, pemulihan butuh minggu-bulan; gangguan tidur sering ikut muncul tapi modest.[16]
-- Implikasi: skill memantau gejala (performa turun, kelelahan menetap, tidur terganggu, mood, HR istirahat) dan turunkan beban lebih dulu daripada memaksa; jangan janji HRV/jam tangan memprediksi cedera.
+- Expert consensus on athlete sleep: an individualized approach, not a single figure of 7–9 hours.[16]
+- Evidence for sleep → injury in adult athletes: does not support poor sleep as an independent risk factor (review of 12 prospective cohort studies).[17] Poor sleep is associated with lower aerobic performance, but the link to injury is not conclusive (scoping review of 17 studies).[23]
+- Overreaching/overtraining: long-term performance decline; recovery takes weeks to months. Sleep disturbance often appears too, but modestly.[16]
+- Implication: the skill monitors symptoms (performance drop, persistent tiredness, disrupted sleep, mood, resting HR) and reduces load first rather than pushing through; do not promise that HRV or watches predict injury.
 
-### H. Lokasi dan lingkungan (pembeda utama)
+### H. Location and environment (the main differentiator)
 
-Panas & kelembapan:
-- Aklimatisasi panas adalah intervensi terpenting; 1-2 minggu paparan panas berulang, adaptasi utama dalam ~1 minggu.[6] Sesi aklimatisasi ≥60 menit/hari.[6]
-- Aklimatisasi di iklim kering membantu di iklim lembap dan sebaliknya, tapi adaptasi lebih spesifik kalau sesuai iklim target.[6]
-- WBGT dipakai luas untuk keputusan acara, tapi bisa meremehkan risiko saat kelembapan tinggi/angin rendah. Tabel koreksi: pada RH 75% WBGT 26°C sudah "tinggi", dan 29°C "berlebihan".[6][7]
-- Indikator aklimatisasi sederhana: kenaikan HR lebih kecil pada latihan submaksimal standar.[6]
-- Implikasi: tropis (Jakarta) vs 4 musim berbeda terutama di sini: tropis panas-lembap sepanjang tahun (aklimatisasi relatif konstan, pace dan jam latihan harus disesuaikan setiap hari), 4 musim ada transisi musim (hari panas pertama paling berisiko, pelari perlu re-aklimatisasi).
+Heat & humidity:
+- Heat acclimatization is the most important intervention; 1–2 weeks of repeated heat exposure, with the main adaptation within ~1 week.[6] Acclimatization sessions of ≥60 minutes per day.[6]
+- Acclimatization in a dry climate helps in humid climates and vice versa, but adaptation is more specific when it matches the target climate.[6]
+- WBGT is widely used for event decisions, but it can underestimate risk when humidity is high and wind is low. Correction table: at RH 75%, WBGT 26°C is already "high", and 29°C is "excessive".[6][7]
+- Simple acclimatization indicator: a smaller rise in HR during standard submaximal exercise.[6]
+- Implication: a tropical climate (low-elevation Indonesian city) vs four-season climates differ mainly here. Tropical = hot and humid all year (acclimatization is relatively constant; pace and training hours must be adjusted every day). Four seasons = seasonal transitions (the first hot days are the most risky; runners need to re-acclimatize).
 
-Kualitas udara:
-- IOC: di bawah ambang WHO polusi tidak dijadikan faktor penyesuaian; di atasnya paparan saat olahraga sebaiknya dikurangi.[9] PM2.5 per jam: <25 µg/m³ baik; 25-50 individu sensitif pertimbangkan pindah ke dalam ruang untuk sesi endurance panjang.[9]
-- EPA AQI (PM2.5 24 jam): 101-150 (35,5-55,4 µg/m³) kelompok sensitif perpendek/ringankan; 151-200 semua orang kurangi sesi panjang/intens; 301+ hindari semua aktivitas luar.[10]
-- Langkah praktis (rekomendasi WHO, dikutip sumber sekunder): ubah waktu, lokasi, dan intensitas, bukan berhenti total.[26]
-- Perhatian: batas WHO, EPA, dan IOC berbeda-beda dan konsentrasinya diukur per-jam atau per-24-jam. Skill harus menyebut standar mana yang dipakai. Data PM2.5 lokal (mis. sensor Jakarta vs Magelang) belum diriset.
+Air quality:
+- IOC: below WHO pollution thresholds, pollution is not used as an adjustment factor; above them, exposure during exercise should be reduced.[9] Hourly PM2.5: <25 µg/m³ good; 25–50, sensitive individuals should consider moving indoors for long endurance sessions.[9]
+- EPA AQI (24-hour PM2.5): 101–150 (35.5–55.4 µg/m³), sensitive groups shorten or lighten sessions; 151–200, everyone reduces long/intense sessions; 301+, avoid all outdoor activity.[10]
+- Practical steps (WHO recommendation, cited via a secondary source): change the time, location, and intensity, not stop entirely.[26]
+- Caution: the WHO, EPA, and IOC thresholds differ, and concentrations are measured per hour or per 24 hours. The skill must state which standard it uses. Local PM2.5 data (e.g. sensors in two Indonesian cities with different density and elevation) has not been researched.
 
-Struktur kota & jalan: kepadatan, trotoar, lalu lintas, penerangan, taman. Ini keputusan keselamatan dan pemilihan rute; saya tidak menemukan sumber riset dalam pencarian ini, jadi perlakukan sebagai input pengguna ("rute apa yang tersedia") bukan aturan.
+City structure & roads: density, sidewalks, traffic, lighting, parks. These are safety and route-selection decisions. I did not find research sources in this search, so treat them as user input ("what routes are available") rather than rules.
 
-Ketinggian: Magelang lebih tinggi dari Jakarta (Jakarta nyaris permukaan laut; Magelang kota kira-kira beberapa ratus meter) [unverified]. Pada ketinggian sebesar itu efek ke performa kemungkinan kecil, tapi belum diriset; verifikasi sebelum dijadikan aturan.
+Altitude: a mid-elevation city (about 380 m) sits higher than a low-elevation Indonesian city (almost at sea level; the mid-elevation city is roughly a few hundred meters up) [unverified]. At that altitude the effect on performance is probably small, but it has not been researched; verify before making it a rule.
 
-## 3. Rancangan skill yang diusulkan (struktur, bukan isi final)
+## 3. Proposed skill design (structure, not final content)
 
-Alur dalam satu skill:
-1. Kumpulkan profil (bagian A) + lokasi + kebiasaan; tanya hanya yang belum diketahui.
-2. Screening: gejala atau penyakit → stop dan rujuk.
-3. Ambil kondisi hari ini (suhu, kelembapan, AQI/PM2.5); terapkan aturan bagian H sebelum menetapkan sesi.
-4. Susun/ubah sesi: mayoritas mudah, guardrail lonjakan satu sesi, kekuatan 2x/minggu, nutrisi dasar (F).
-5. Cek fatigue/REDs tanda (G, F); turunkan beban kalau ada.
-6. Selalu sebutkan batas: bukan pengganti dokter/pelatih.
+Flow within one skill:
+1. Collect the profile (section A) + location + habits; ask only about what is unknown.
+2. Screening: symptoms or disease → stop and refer.
+3. Get today's conditions (temperature, humidity, AQI/PM2.5); apply the section H rules before setting the session.
+4. Set or adjust sessions: mostly easy, single-session spike guardrail, strength 2x per week, basic nutrition (F).
+5. Check fatigue/REDs signs (G, F); reduce load if present.
+6. Always state the limits: not a replacement for a doctor or coach.
 
-Struktur file portable: `SKILL.md` ringkas (alur + guardrail), `references/` terpisah per topik (heat.md, air-quality.md, load.md, nutrition.md), `scripts/` opsional (mis. konversi PM2.5 → kategori AQI).
+Portable file structure: a concise `SKILL.md` (flow + guardrails), `references/` split by topic (heat.md, air-quality.md, load.md, nutrition.md), and optional `scripts/` (e.g. PM2.5 → AQI category conversion).
 
-## 4. Gap riset (belum dikerjakan)
+## 4. Research gaps (not yet done)
 
-- Data kualitas udara dan iklim lokal Indonesia (BMKG, sensor PM2.5 Jakarta/Magelang) dan ambang yang cocok untuk tropis.
-- Efek ketinggian pada level Magelang.
-- Sistem pernapasan secara fisiologis (asma/EIB, teknik napas) belum diriset terpisah; hanya konteks dari pelatih.
-- Pelari remaja, lansia, hamil, dan kondisi medis spesifik.
-- Beberapa sumber di sini adalah snippet pencarian, bukan halaman penuh. Untuk aturan yang akan dijadikan guardrail (mis. WBGT, AQI), baca sumber primernya dulu.
+- Local Indonesian air-quality and climate data (BMKG, PM2.5 sensors in two Indonesian cities) and thresholds suited to the tropics.
+- Effect of altitude at the mid-elevation city's level (about 380 m).
+- The respiratory system physiologically (asthma/EIB, breathing techniques) has not been researched separately; only context from coaches.
+- Teen runners, older adults, pregnancy, and specific medical conditions.
+- Some sources here are search snippets, not full pages. For rules that will become guardrails (e.g. WBGT, AQI), read the primary source first.
 
 ## Sources
 

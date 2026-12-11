@@ -18,7 +18,7 @@ Sessions are 30 minutes at the start and 45 at most. W = walk, E = easy running 
 - Phase IV, weeks 13-16 (about 44 min): 30 min E + 6 strides, or three 10-minute E blocks with strides between.
 - Too easy? Try phase I for a couple of weeks and jump ahead if it is minimal stress. Done at week 16: repeat phase IV, or go on to a longer plan.
 - First race after the plan: no longer than about 40 minutes; walking is fine; start slower than feels necessary, then hold an even effort.
-- Name it to the runner as "Daniels white plan" (or "adaptasi Daniels white plan" when weeks are added or repeated). For a calendar longer than 16 weeks, add repeat or spare weeks; for a shorter one (8-12 weeks), start at the phase that feels like minimal stress (most true beginners: phase I for 2 weeks, then phase II) and accept a finish goal with walk breaks, rather than compressing phases. Never exceed the plan's 45-minute session cap or let the longest session grow more than about 10% over the previous longest.
+- Name it to the runner as "Daniels white plan" (or "adapted Daniels white plan" when weeks are added or repeated). For a calendar longer than 16 weeks, add repeat or spare weeks; for a shorter one (8-12 weeks), start at the phase that feels like minimal stress (most true beginners: phase I for 2 weeks, then phase II) and accept a finish goal with walk breaks, rather than compressing phases. Never exceed the plan's 45-minute session cap or let the longest session grow more than about 10% over the previous longest.
 - Time trial for a run-walk beginner: a relaxed run-walk 5K around week 6-8 counts, or use the first race as the test; never a hard 5K in the first weeks.
 
 ## If the goal is a longer race (half marathon) from a low base

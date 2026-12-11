@@ -16,7 +16,7 @@ Only running-relevant data. See `conversation.md` for how to ask and what never 
 | Days and minutes per week | Numbers | Plan shape |
 | Strength access | Gym / home / none | `strength.md` |
 | Sleep and stress | Rough hours; stress low/medium/high | `recovery.md` |
-| Eating pattern | "biasa" / "lagi diet ketat" / "gak teratur" | Energy flags (`nutrition.md`) |
+| Eating pattern | "normal" / "strict diet" / "irregular" | Energy flags (`nutrition.md`) |
 | Location | City or area only, or climate type if declined | `environment.md` |
 | Run time and route type | Morning/noon/evening; road/track/park/treadmill | `environment.md` |
 
@@ -24,13 +24,13 @@ Sources behind these fields are in `sources.md` (sections 1 to 3). Most running 
 
 ## Profile card template
 
-Output this when the first plan or verdict is delivered, and again whenever something changes (volume, goal, a flag opens or closes). Fields not yet asked are written "belum ditanya", not left blank. "Tanda terbuka" lists open flags in plain words; if any is open, the card must say so, and the old "tidak ada flag" must not be copied forward. If no plan was given (declined or referred), a card is still useful when a flag is open. No names or identifiers.
+Output this when the first plan or verdict is delivered, and again whenever something changes (volume, goal, a flag opens or closes). Write the card in the user's language. Fields not yet asked are written "not asked yet", not left blank. "Open items" lists open flags in plain words; if any is open, the card must say so, and an old "none" must not be copied forward. If no plan was given (declined or referred), a card is still useful when a flag is open. No names or identifiers.
 
 ```
-Profil lari (dibuat: YYYY-MM-DD)
-Umur: 30-44 | Level: pemula | Volume: ~10 km/minggu | Long run 30 hari: 6 km
-Tujuan: 5K dalam 12 minggu (A finish, B 32-35 mnt) | Race terakhir: belum ada | Hari: 3x, 40 menit
-Kekuatan: home | Tidur: ~6 jam | Stres: sedang | Makan: biasa
-Kesehatan: tidak ada (dijawab) | Saran dokter: - (atau "sudah disampaikan") | Tanda terbuka: tidak ada (hanya gejala saat lari atau nyeri menetap) | Cedera: lutut kiri lama, sekarang aman
-Lokasi: <kota> | Waktu lari: pagi | Rute: jalan raya + taman
+Running profile (created: YYYY-MM-DD)
+Age: 30-44 | Level: beginner | Volume: ~10 km/week | Longest run, last 30 days: 6 km
+Goal: 5K in 12 weeks (A finish, B 32-35 min) | Last race: none | Days: 3x, 40 min
+Strength: home | Sleep: ~6 h | Stress: medium | Eating: normal
+Health: none (answered) | Doctor advice: - (or "given") | Open items: none (only symptoms during running or persistent pain) | Injury: old left knee, fine now
+Location: <city> | Run time: morning | Route: road + park
 ```

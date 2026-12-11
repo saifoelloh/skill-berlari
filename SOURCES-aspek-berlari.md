@@ -1,197 +1,197 @@
-# Matriks sumber: minimal 3 sumber per aspek
+# Source matrix: at least 3 sources per aspect
 
-Catatan jujur: sumber ditandai tipenya. 'buku (halaman penerbit saja)' = gue cuma cek keberadaan buku di halaman penerbit/retailer, isinya belum dibaca, jadi jangan dikutip untuk klaim spesifik. Nama penulis hanya dicantumkan kalau tampak di hasil yang gue baca. Kolom catatan hanya memuat yang tampak di abstrak/halaman yang gue baca. Beberapa sumber hanya gue lihat judul/snippet-nya; baca penuh dulu sebelum jadi guardrail.
+Honesty note: sources are tagged by type. 'book (publisher page only)' = I only checked that the book exists on the publisher/retailer page; its contents have not been read, so do not cite it for specific claims. Author names appear only if they showed up in results I read. Notes lines only include what appeared in the abstracts/pages I read. For some sources I only saw the title/snippet; read them in full before they become guardrails.
 
 
-## 1. Profil & screening  (4 sumber, 4 non-buku)
-- [konsensus] Riebe et al. 2015, Updating ACSM's Recommendations for Exercise Preparticipation Health Screening (MSSE)
+## 1. Profile & screening  (4 sources, 4 non-book)
+- [consensus] Riebe et al. 2015, Updating ACSM's Recommendations for Exercise Preparticipation Health Screening (MSSE)
   https://pubmed.ncbi.nlm.nih.gov/26473759
-  -> Dasar algoritma screening ACSM (aktif/tidak, gejala/penyakit, intensitas).
-- [primer/validasi] Warburton et al., PAR-Q+ and ePARmed-X+ (Health & Fitness J Canada / PMC)
+  -> Basis of the ACSM screening algorithm (active/inactive, symptoms/disease, intensity).
+- [primary/validation] Warburton et al., PAR-Q+ and ePARmed-X+ (Health & Fitness J Canada / PMC)
   https://pmc.ncbi.nlm.nih.gov/articles/PMC3596208
-  -> Alat self-screening yang dipakai untuk memutuskan perlu rujuk atau tidak.
-- [primer] SAFER XXXIV: five screening tools in 76.654 peserta Two Oceans Marathon
+  -> Self-screening tool used to decide whether referral is needed.
+- [primary] SAFER XXXIV: five screening tools in 76,654 participants Two Oceans Marathon
   https://pubmed.ncbi.nlm.nih.gov/36722299
-  -> Lima alat screening menandai 6,7%-33,9% pelari; hasilnya sangat beda antar alat.
-- [ringkasan praktisi] ACE, New Preparticipation Guidelines Remove Barriers to Exercise
+  -> Five screening tools flagged 6.7%–33.9% of runners; results differed greatly between tools.
+- [practitioner summary] ACE, New Preparticipation Guidelines Remove Barriers to Exercise
   https://acefitness.org/continuing-education/certified/february-2018/6898/new-preparticipation-guidelines-remove-barriers-to-exercise
-  -> Ringkasan alur keputusan clearance.
+  -> Summary of the clearance decision flow.
 
-## 2. Tubuh, kekuatan, mobilitas (gym/home workout)  (6 sumber, 5 non-buku)
-- [meta-analisis] Lauersen et al. 2014, effectiveness of exercise interventions to prevent sports injuries (BJSM)
+## 2. Body, strength, mobility (gym/home workout)  (6 sources, 5 non-book)
+- [meta-analysis] Lauersen et al. 2014, effectiveness of exercise interventions to prevent sports injuries (BJSM)
   https://bjsm.bmj.com/content/48/11/871
-  -> Strength training menurunkan cedera olahraga jadi <1/3, cedera overuse hampir separuh (populasi atlet campuran, bukan khusus pelari).
-- [meta-analisis] Lauersen et al. 2018, strength training as superior, dose-dependent prevention (BJSM)
+  -> Strength training reduces sports injuries to <1/3, and overuse injuries by almost half (mixed athlete population, not runners specifically).
+- [meta-analysis] Lauersen et al. 2018, strength training as superior, dose-dependent prevention (BJSM)
   https://bjsm.bmj.com/content/52/24/1557
-  -> Update review yang sama; judulnya menyebut efek bergantung dosis.
-- [meta-analisis (khusus pelari)] Wu et al. 2024, Do exercise-based prevention programs reduce injury in endurance runners? (Sports Med)
+  -> Update of the same review; its title says the effect depends on dose.
+- [meta-analysis (runners only)] Wu et al. 2024, Do exercise-based prevention programs reduce injury in endurance runners? (Sports Med)
   https://pmc.ncbi.nlm.nih.gov/articles/PMC11127851
-  -> Kesimpulan: program latihan tidak tampak menurunkan risiko cedera lari; pengawasan mungkin kunci.
-- [meta-analisis] Effect of strength training on running economy at different speeds (Sports Med 2024)
+  -> Conclusion: training programs do not appear to reduce running injury risk; supervision may be key.
+- [meta-analysis] Effect of strength training on running economy at different speeds (Sports Med 2024)
   https://ncbi.nlm.nih.gov/pubmed/38165636
-  -> Beban berat dan plyometric memperbaiki running economy.
-- [meta-analisis] Balsalobre-Fernandez 2016, strength training and running economy in highly trained runners (JSCR)
+  -> Heavy loads and plyometrics improve running economy.
+- [meta-analysis] Balsalobre-Fernandez 2016, strength training and running economy in highly trained runners (JSCR)
   https://pubmed.ncbi.nlm.nih.gov/26694507
-  -> Efek besar pada pelari terlatih; 2-3x/minggu selama 8-12 minggu.
-- [buku (halaman penerbit/retailer saja, isi belum dibaca)] Steve Magness, The Science of Running
+  -> Large effect in trained runners; 2–3x per week for 8–12 weeks.
+- [book (publisher/retailer page only, contents not read)] Steve Magness, The Science of Running
   https://www.scienceofrunning.com/the-books?v=47e5dceea252
-  -> Buku praktisi tentang training; cek bab kekuatan/biomekanik sebelum dikutip.
+  -> Practitioner book on training; check the strength/biomechanics chapters before citing.
 
-## 3. Load management  (6 sumber, 5 non-buku)
-- [kohort besar] BJSM 2025, How much running is too much? (5.200 pelari)
+## 3. Load management  (6 sources, 5 non-book)
+- [large cohort] BJSM 2025, How much running is too much? (5,200 runners)
   https://bjsm.bmj.com/content/59/17/1203
-  -> Lonjakan satu sesi ≥10% dari long run 30 hari terakhir menaikkan risiko; ACWR tidak berasosiasi.
-- [systematic review] Journal of Athletic Training 2022, running injuries and training parameters (36 studi)
+  -> A single-session spike of ≥10% above the long run of the last 30 days raises risk; ACWR is not associated.
+- [systematic review] Journal of Athletic Training 2022, running injuries and training parameters (36 studies)
   https://pmc.ncbi.nlm.nih.gov/articles/PMC9528699
-  -> Bukti campur; aturan 10% tidak dibenarkan.
-- [kohort] Sports Med 2021, ACWR and running-related injuries in Dutch runners (435 pelari)
+  -> Mixed evidence; the 10% rule is not justified.
+- [cohort] Sports Med 2021, ACWR and running-related injuries in Dutch runners (435 runners)
   https://link.springer.com/article/10.1007/s40279-021-01483-0
-  -> Hubungan ACWR-cedera berbentuk menurun (terbalik dari ekspektasi).
-- [meta-analisis] BMC SSMR 2025, ACWR for predicting sports injury risk (22 studi)
+  -> The ACWR–injury relationship has a downward shape (the reverse of expectations).
+- [meta-analysis] BMC SSMR 2025, ACWR for predicting sports injury risk (22 studies)
   https://link.springer.com/article/10.1186/s13102-025-01332-x
-  -> ACWR 0,8-1,3 mungkin protektif tapi CI lebar; pakai hati-hati.
+  -> ACWR 0.8–1.3 may be protective, but the CI is wide; use with caution.
 - [review] Session-RPE method for training load monitoring (Front Neurosci)
   https://pmc.ncbi.nlm.nih.gov/articles/PMC5673663
-  -> Dasar metode sRPE sebagai monitor beban yang praktis.
-- [buku (halaman penerbit saja)] Daniels' Running Formula, 4th ed. (Human Kinetics)
+  -> Basis for the sRPE method as a practical load monitor.
+- [book (publisher page only)] Daniels' Running Formula, 4th ed. (Human Kinetics)
   https://us.humankinetics.com/products/daniels-running-formula-4th-edition
-  -> Referensi pelatihan klasik; isi belum dibaca.
+  -> Classic training reference; contents not read.
 
-## 4. Distribusi intensitas & periodisasi  (6 sumber, 4 non-buku)
+## 4. Intensity distribution & periodization  (6 sources, 4 non-book)
 - [review] Seiler 2010, What is best practice for training intensity and duration distribution in endurance athletes? (IJSPP)
   https://pubmed.ncbi.nlm.nih.gov/20861519/
-  -> Sumber utama pola ±80/20.
+  -> Main source for the ±80/20 pattern.
 - [review] Intervals, Thresholds, and Long Slow Distance (Sportscience)
   https://sportsci.org/2009/ss.htm
-  -> Mencatat bahwa data 80/20 untuk atlet rekreasional hampir tidak ada.
+  -> Notes that 80/20 data for recreational athletes is almost nonexistent.
 - [review] Factors Affecting Training and Physical Performance in Recreational Endurance Runners (PMC)
   https://pmc.ncbi.nlm.nih.gov/articles/PMC7183043
-  -> Polarized/pyramidal layak untuk rekreasional; ≥75% di zona 1; buktinya terbatas.
+  -> Polarized/pyramidal viable for recreational runners; ≥75% in zone 1; evidence limited.
 - [RCT] Festa et al. 2019, training intensity distribution in recreational runners (Front Sports Act Living)
   https://www.frontiersin.org/journals/sports-and-active-living/articles/10.3389/fspor.2019.00070/full
-  -> Dua distribusi memberi perbaikan setara pada 38 pelari.
-- [buku (halaman penerbit saja)] Matt Fitzgerald, 80/20 Running
+  -> Two distributions gave equal improvement in 38 runners.
+- [book (publisher page only)] Matt Fitzgerald, 80/20 Running
   https://penguinrandomhouse.com/books/316683/8020-running-by-matt-fitzgerald
-  -> Buku populer berbasis Seiler; isi belum dibaca.
-- [buku (halaman penerbit saja)] Pfitzinger & Douglas, Advanced Marathoning, 4th ed.
+  -> Popular book based on Seiler; contents not read.
+- [book (publisher page only)] Pfitzinger & Douglas, Advanced Marathoning, 4th ed.
   https://us.humankinetics.com/products/advanced-marathoning-4th-edition
-  -> Referensi rencana maraton; isi belum dibaca.
+  -> Marathon plan reference; contents not read.
 
-## 5. Pernapasan  (5 sumber, 5 non-buku)
+## 5. Breathing  (5 sources, 5 non-book)
 - [guideline] ATS Clinical Practice Guideline: Exercise-induced Bronchoconstriction
   https://atsjournals.org/doi/10.1164/rccm.201303-0437ST
-  -> Panduan resmi diagnosis/penanganan EIB.
+  -> Official guideline on diagnosis and management of EIB.
 - [clinical statement] BTS clinical statement: respiratory problems in athletic individuals
   https://brit-thoracic.org.uk/document-library/clinical-statements/athletic-individuals/bts-clinical-statement-on-assessment-and-management-of-respiratory-problems-in-athletic-individuals
-  -> Panduan klinis masalah respirasi pada atlet.
-- [meta-analisis] Respiratory muscle training and exercise performance in healthy individuals (Sports Med)
+  -> Clinical guidance on respiratory problems in athletes.
+- [meta-analysis] Respiratory muscle training and exercise performance in healthy individuals (Sports Med)
   https://ncbi.nlm.nih.gov/pubmed/22765281
-  -> Review efek latihan otot napas pada performa.
-- [primer] The Talk Test as a marker of exercise training intensity
+  -> Review of respiratory muscle training effects on performance.
+- [primary] The Talk Test as a marker of exercise training intensity
   https://pubmed.ncbi.nlm.nih.gov/18277826/
-  -> Dasar talk test sebagai penanda intensitas.
-- [praktisi (non-peer-review)] McMillan Heat Adjustment Calculator
+  -> Basis for the talk test as an intensity marker.
+- [practitioner (non-peer-reviewed)] McMillan Heat Adjustment Calculator
   https://www.mcmillanrunning.com/mcmillan-heat-adjustment-calculator/
-  -> Klaim 'napas paling kecil terpengaruh panas'; opini pelatih.
+  -> Claim that 'breathing is the least affected by heat'; coach opinion.
 
-## 6. Nutrisi & hidrasi  (6 sumber, 5 non-buku)
+## 6. Nutrition & hydration  (6 sources, 5 non-book)
 - [position statement] ACSM/AND/DC Joint Position Statement: Nutrition and Athletic Performance
   https://pubmed.ncbi.nlm.nih.gov/26891166
-  -> Panduan jenis, jumlah, waktu makan/cairan/suplemen; rujuk ke ahli gizi untuk rencana personal.
-- [konsensus] IOC 2023 consensus statement on REDs
+  -> Guidance on type, amount, and timing of food/fluid/supplements; refer to a dietitian for a personal plan.
+- [consensus] IOC 2023 consensus statement on REDs
   https://pubmed.ncbi.nlm.nih.gov/37752011
-  -> Definisi dan penilaian kekurangan energi relatif pada atlet.
-- [konsensus] IOC 2018 consensus: dietary supplements and the high-performance athlete (BJSM)
+  -> Definition and assessment of relative energy deficiency in athletes.
+- [consensus] IOC 2018 consensus: dietary supplements and the high-performance athlete (BJSM)
   https://bjsm.bmj.com/content/52/7/439
-  -> Posisi IOC soal suplemen.
-- [konsensus] 3rd International EAH Consensus (BJSM 2015)
+  -> IOC position on supplements.
+- [consensus] 3rd International EAH Consensus (BJSM 2015)
   https://bjsm.bmj.com/content/49/22/1432
-  -> Minum sesuai haus; overdrinking = penyebab utama hiponatremia.
+  -> Drink to thirst; overdrinking = main cause of hyponatremia.
 - [guideline] WMS Clinical Practice Guidelines: Exercise-Associated Hyponatremia 2019 update
   https://journals.sagepub.com/doi/full/10.1016/j.wem.2019.11.003
-  -> Rekomendasi pencegahan dan penanganan EAH.
-- [buku (halaman penerbit saja)] Burke, Deakin, Minehan, Clinical Sports Nutrition, 6th ed. (McGraw Hill)
+  -> Recommendations for prevention and management of EAH.
+- [book (publisher page only)] Burke, Deakin, Minehan, Clinical Sports Nutrition, 6th ed. (McGraw Hill)
   https://www.mheducation.com/highered/mhp/product/clinical-sports-nutrition-6th-edition.html
-  -> Buku teks gizi olahraga; isi belum dibaca.
+  -> Sports nutrition textbook; contents not read.
 
-## 7. Tidur, recovery, fatigue  (5 sumber, 5 non-buku)
-- [konsensus] Sleep and the athlete: expert consensus (BJSM)
+## 7. Sleep, recovery, fatigue  (5 sources, 5 non-book)
+- [consensus] Sleep and the athlete: expert consensus (BJSM)
   https://bjsm.bmj.com/content/early/2020/11/03/bjsports-2020-102025
-  -> Pendekatan individual untuk tidur atlet.
+  -> Individualized approach to athlete sleep.
 - [systematic review] Poor sleep and injury in adult athletic populations (Sports Med)
   https://link.springer.com/article/10.1007/s40279-020-01416-3
-  -> Bukti terbatas bahwa tidur buruk memprediksi cedera pada dewasa.
+  -> Limited evidence that poor sleep predicts injury in adults.
 - [scoping review] Sleep actigraphy, injuries and performance: scoping review (Phys Sportsmed 2026)
   https://www.tandfonline.com/doi/full/10.1080/00913847.2026.2626259
-  -> Tidur buruk ~ performa aerobik lebih buruk; cedera belum konklusif.
-- [konsensus] ECSS/ACSM joint consensus on overtraining syndrome
+  -> Poor sleep associated with worse aerobic performance; injury link inconclusive.
+- [consensus] ECSS/ACSM joint consensus on overtraining syndrome
   https://pubmed.ncbi.nlm.nih.gov/23247672/
-  -> Definisi overreaching/OTS dan alur diagnosis eksklusi.
-- [meta-analisis] HRV-guided endurance training via wearables (JSAMS 2021)
+  -> Definitions of overreaching/OTS and the exclusion-based diagnostic flow.
+- [meta-analysis] HRV-guided endurance training via wearables (JSAMS 2021)
   https://www.jsams.org/article/S1440-2440(21)00108-0/fulltext
-  -> Efek kecil dan tidak signifikan pada performa dan VO2max dibanding rencana tetap.
+  -> Small, non-significant effects on performance and VO2max compared with a fixed plan.
 
-## 8. Stres psikologis & mental  (5 sumber, 5 non-buku)
-- [meta-analisis] Ivarsson et al. 2017, Psychosocial factors and sport injuries (Sports Med)
+## 8. Psychological stress & mental health  (5 sources, 5 non-book)
+- [meta-analysis] Ivarsson et al. 2017, Psychosocial factors and sport injuries (Sports Med)
   https://link.springer.com/article/10.1007/s40279-016-0578-x
-  -> Respons stres berasosiasi dengan cedera (r=0,27); 7/7 intervensi psikologis menurunkan cedera.
-- [RCT crossover (n=16, bersepeda)] Marcora et al. 2009, Mental fatigue impairs physical performance (J Appl Physiol)
+  -> Stress response associated with injury (r=0.27); 7/7 psychological interventions reduced injury.
+- [RCT crossover (n=16, cycling)] Marcora et al. 2009, Mental fatigue impairs physical performance (J Appl Physiol)
   https://pubmed.ncbi.nlm.nih.gov/19131473
-  -> Kelelahan mental memendekkan waktu sampai lelah (640 vs 754 detik) lewat persepsi usaha lebih tinggi.
-- [konsensus] IOC consensus: Mental health in elite athletes (2019)
+  -> Mental fatigue shortened time to exhaustion (640 vs 754 seconds) through higher perceived effort.
+- [consensus] IOC consensus: Mental health in elite athletes (2019)
   https://stillmed.olympics.com/media/Documents/Athletes/Medical-Scientific/Consensus-Statements/2019_Mental-health-in-elite-athletes.pdf
-  -> Rujukan kesehatan mental atlet; populasi elit.
-- [konsensus] 50 Years of Research on the Psychology of Sport Injury: A Consensus Statement (Sports Med 2024)
+  -> Reference on athlete mental health; elite population.
+- [consensus] 50 Years of Research on the Psychology of Sport Injury: A Consensus Statement (Sports Med 2024)
   https://link.springer.com/article/10.1007/s40279-024-02045-w
-  -> Konsensus psikologi cedera olahraga.
+  -> Consensus on the psychology of sport injury.
 - [systematic review] History of stressors and sport injury (Percept Mot Skills 2023)
   https://journals.sagepub.com/doi/10.1177/00315125231216329
-  -> Review hubungan riwayat stresor dengan cedera.
+  -> Review of the relationship between history of stressors and injury.
 
-## 9. Panas & kelembapan  (4 sumber, 4 non-buku)
-- [konsensus] Consensus recommendations on training and competing in the heat (BJSM)
+## 9. Heat & humidity  (4 sources, 4 non-book)
+- [consensus] Consensus recommendations on training and competing in the heat (BJSM)
   https://pmc.ncbi.nlm.nih.gov/articles/PMC4602249
-  -> Aklimatisasi 1-2 minggu; WBGT dan koreksi kelembapan.
-- [konsensus] IOC consensus on recommendations for sport events in the heat (2023)
+  -> 1–2 week acclimatization; WBGT and humidity correction.
+- [consensus] IOC consensus on recommendations for sport events in the heat (2023)
   https://pmc.ncbi.nlm.nih.gov/articles/PMC9811094
-  -> WBGT bisa meremehkan risiko pada kelembapan tinggi/angin rendah.
+  -> WBGT can underestimate risk at high humidity/low wind.
 - [position statement] NATA position statement: Exertional heat illnesses
   https://pmc.ncbi.nlm.nih.gov/articles/PMC164365
-  -> Ambang WBGT >28°C untuk menunda/memindahkan acara.
-- [jurnal kedokteran olahraga] Aspetar: Pearls for best endurance running performance in the heat
+  -> WBGT threshold of >28°C for postponing/moving events.
+- [sports medicine journal] Aspetar: Pearls for best endurance running performance in the heat
   https://journal.aspetar.com/en/journals/volume-8-targeted-topic-sports-medicine-and-science-in-athletics/pearls-for-best-endurance-running-performance-in-the-heat
-  -> Protokol aklimatisasi praktis untuk pelari.
+  -> Practical acclimatization protocol for runners.
 
-## 10. Kualitas udara  (5 sumber, 5 non-buku)
-- [konsensus] IOC consensus sub-group: air quality, respiratory health and performance
+## 10. Air quality  (5 sources, 5 non-book)
+- [consensus] IOC consensus sub-group: air quality, respiratory health and performance
   https://stillmed.olympics.com/media/Documents/Athletes/Medical-Scientific/Consensus-Statements/air-quality-respiratory-health-and-performance-report-from-the-IOC-consensus-sub-groupon-acute-respiratory-illness-in-athletes.pdf
-  -> Ambang WHO dan rekomendasi per kategori PM2.5.
-- [institusi] WHO Europe, Brief on physical activity and air pollution
+  -> WHO thresholds and recommendations by PM2.5 category.
+- [institution] WHO Europe, Brief on physical activity and air pollution
   https://cdn.who.int/media/docs/librariesprovider2/euro-health-topics/air-quality/airqualitybriefs-pub-proposed-distribution_250924_bk_14-45-(1).pdf?download=true&sfvrsn=bc9aba83_1
-  -> Manfaat aktivitas harus ditimbang terhadap paparan polutan.
-- [institusi] US EPA, Should you exercise outside in air pollution?
+  -> Benefits of activity must be weighed against exposure to pollutants.
+- [institution] US EPA, Should you exercise outside in air pollution?
   https://epa.gov/sciencematters/should-you-exercise-outside-air-pollution
-  -> Gunakan AQI untuk memutuskan; kelompok sensitif lebih berhati-hati.
+  -> Use AQI to decide; sensitive groups should be more careful.
 - [systematic review] Air Pollution and Endurance Exercise: systematic review (PMC 2025)
   https://pmc.ncbi.nlm.nih.gov/articles/PMC12028381
-  -> Efek polusi pada kardiorespirasi saat olahraga ketahanan.
-- [data lokal (sekunder)] Katadata mengutip IQAir 2024: PM2.5 rata-rata Jakarta 41,7 ug/m3; Indonesia 35,5
+  -> Effects of pollution on cardiorespiratory function during endurance exercise.
+- [local data (secondary)] Katadata citing IQAir 2024: average PM2.5 in a large Indonesian city 41.7 ug/m3; Indonesia 35.5
   https://databoks.katadata.co.id/en/consumer-services/statistics/67d2d366c1c4c/south-tangerang-ranked-as-southeast-asias-most-polluted-city-in-2024
-  -> Laporan primer: IQAir 2024 World Air Quality Report (belum dibaca). Pedoman tahunan WHO = 5 ug/m3 (tabel IOC), jadi Jakarta ±8x.
+  -> Primary report: IQAir 2024 World Air Quality Report (not yet read). WHO annual guideline = 5 ug/m3 (IOC table), so that city is about 8x the guideline.
 
-## 11. Lokasi, ketinggian, struktur kota  (5 sumber, 4 non-buku)
-- [data pemerintah] Pemprov Jateng (CJIP): Kota Magelang di ketinggian 380 m dpl
+## 11. Location, altitude, city structure  (5 sources, 4 non-book)
+- [government data] Pemprov Jateng (CJIP): a mid-elevation city at 380 m above sea level
   https://cjip.jatengprov.go.id/detail-kabkota/kota-magelang
-  -> Data ketinggian Magelang.
+  -> Elevation data for the mid-elevation city.
 - [scoping review] Runnability: A Scoping Review (PMC 2025)
   https://pmc.ncbi.nlm.nih.gov/articles/PMC11765266
-  -> Faktor lingkungan yang menghambat lari: panas, permukaan licin, vegetasi, dll.
-- [studi (indikatif)] Live high-train low at natural altitude (PubMed)
+  -> Environmental factors that hinder running: heat, slippery surfaces, vegetation, etc.
+- [study (indicative)] Live high-train low at natural altitude (PubMed)
   https://pubmed.ncbi.nlm.nih.gov/18665949
-  -> Literatur altitude umumnya ketinggian jauh di atas 380 m; relevansi langsung ke Magelang belum terbukti.
-- [studi] Small changes in thermal conditions hinder marathon running performance in the heat (Temperature 2022)
+  -> Altitude literature generally covers elevations well above 380 m; direct relevance to the mid-elevation city has not been shown.
+- [study] Small changes in thermal conditions hinder marathon running performance in the heat (Temperature 2022)
   https://www.tandfonline.com/doi/full/10.1080/23328940.2022.2086777
-  -> Konteks panas pada performa maraton (judul terpotong di hasil pencarian; baca ulang sebelum dikutip).
-- [buku (halaman penerbit saja)] Tim Noakes, Lore of Running, 4th ed.
+  -> Heat context on marathon performance (title truncated in search results; re-read before citing).
+- [book (publisher page only)] Tim Noakes, Lore of Running, 4th ed.
   https://us.humankinetics.com/products/lore-of-running-4th-edition
-  -> Referensi komprehensif; isi belum dibaca.
+  -> Comprehensive reference; contents not read.

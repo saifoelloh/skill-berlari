@@ -45,7 +45,7 @@ Paces from a recent race, when the runner wants numbers (FRR p.275-281; never fr
 
 ## 5. Spare time in the calendar and re-entry after a break
 
-- Count weeks to the race, subtract known interruptions, keep 1-2 spare weeks before the taper (design default). Write the lighter and spare weeks into the week list explicitly ("minggu 4: ringan", "minggu 15: cadangan").
+- Count weeks to the race, subtract known interruptions, keep 1-2 spare weeks before the taper (design default). Write the lighter and spare weeks into the week list explicitly ("week 4: lighter", "week 15: spare").
 - Schedule the time trial as a dated week (about week 4-6), and set tier B with numbers right after it.
 - After a break inside a plan: (1) return per the table in `recovery.md`; (2) use the spare week first, then repeat a week rather than compress phases; (3) resume at the plan week whose long run matches the longest run of the last 30 days; (4) recount the weeks left and print the new week-by-week list; (5) re-tier the goal with numbers if weeks were lost.
 - Keep the runner's own race distance. If the base is too low for it, still give tiers for that distance (A finish with run-walk, B range, C) and offer the options: base now and finish-only, or a later race, or a shorter race first. Do not swap the race for the runner.
@@ -69,4 +69,4 @@ Paces from a recent race, when the runner wants numbers (FRR p.275-281; never fr
 
 ## 8. Explaining the plan to the runner
 
-Give the week as a short list (day, session, how it should feel), name the source or say "adaptasi", and say which gate (cuaca, beban, pemulihan, kesehatan) changed anything.
+Give the week as a short list (day, session, how it should feel), name the source or say "adaptation", and say which gate (weather, load, recovery, health) changed anything.
