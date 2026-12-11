@@ -14,10 +14,14 @@ Thanks for helping. This is an advice skill that real runners may follow, so cha
 ## Before you open a pull request
 
 1. Grep for the thing you changed (an age band, a verdict word, a threshold) across `SKILL.md` and `references/`: the same rule must not be defined twice in different ways.
-2. Run the evals that touch your change (see `evals/journeys/README.md`):
-   - at least one small and one large model;
-   - blind protocol: the coach reads `SKILL.md` first, opens references only when needed, gets user turns one file at a time from `evals/blind/<J>/`, and never sees the checks;
-   - a separate grader compares the transcript with the checks and quotes failing lines.
+2. Run the evals that touch your change with the orchestrator, on at least one small and one large model:
+   ```
+   python3 evals/run_blind.py journey J9 --model haiku --out evals/runs/<date>-<tag>
+   python3 evals/run_blind.py journey J17 --skill-only --model sonnet --out ...   # weak harness
+   python3 evals/run_blind.py scenarios evals/blind/scenarios-D.md --model haiku --out ...
+   ```
+   The coach runs as `claude -p` in a temporary folder that holds only a copy of the skill, so it cannot open `evals/`; reads outside that folder are refused and every read is logged with a LEAK CHECK line. A separate runner call writes each user turn from the beat file and answers the coach's questions from the persona facts (an uncovered item is answered "skip" once). Turn N is sent only after the coach answered turn N-1;
+   then a separate grader compares the transcript with `evals/blind/<J>-CHECKS-grader-only.md` and quotes failing lines. Use the same grader for every transcript in a round.
 3. Put transcripts and grades under `evals/runs/<date>-<tag>/` and summarise pass/partial/fail in the PR.
 4. If you change a rule, update any journey or scenario check that contradicts it in the same PR.
 

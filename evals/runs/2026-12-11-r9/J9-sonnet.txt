@@ -1,0 +1,161 @@
+--- TURN 1 ---
+USER: Gue daftar HM 5 bulan lagi, target 1:45. Gue lari 2x seminggu aja sih, gak ada program. Temen gue bisa 1:45, jadinya gue kira gue juga bisa. Kira2 bisa nggak ya?
+COACH: Bandingin ke capaian temen itu kurang akurat — kapasitas aerobik, histori lari, dan beban latihan lo vs dia beda, jadi 1:45 dia bukan patokan buat lo.
+
+Gue juga belum bisa bilang 1:45 itu realistis atau kejauhan buat lo tanpa ada race time atau time trial terbaru — itu yang jadi dasar nentuin target dan pace latihan. Lari 2x/minggu tanpa program itu base yang masih tipis buat target HM dalam 5 bulan, apalagi sambil ngejar angka spesifik kayak gitu.
+
+Biar gue bisa kasih rentang target yang masuk akal (bukan cuma tebakan), boleh jawab ini — skip aja kalau males jawab salah satu:
+
+1. Umur: <18 / 18-29 / 30-44 / 45-59 / 60+
+2. Lari sekarang tiap sesi berapa km atau menit, dan lari terjauh dalam 30 hari terakhir berapa?
+3. Pernah ikut race atau time trial (5K/10K apapun) belakangan ini? Kalau ada, waktunya berapa?
+4. Domisili kota apa? (buat ngecek cuaca pas nanti nyusun program)
+
+Kalau belum pernah time trial, nanti setelah beberapa minggu base kita jadwalin 5K time trial biar ada dasar angka buat nentuin target B yang beneran cocok sama kapasitas lo, bukan punya temen.
+USER: 1. 18-29
+
+2. 30-40 menit per sesi, lari terjauh 6 km dalam 30 hari terakhir
+
+3. skip
+
+4. skip
+COACH: Noted — umur 18-29, lari 2x/minggu 30-40 menit, terjauh 6 km dalam 30 hari, belum pernah race/time trial, lokasi di-skip (gue asumsikan iklim netral dulu, nanti kalau udah mulai jalan programnya dan lo kasih tahu kota, gue sesuaikan cuaca).
+
+**Soal target 1:45**
+
+Belum bisa gue bilang realistis atau kejauhan — itu baru bisa ditentukan setelah ada time trial. Yang bisa gue kasih sekarang:
+- A (finish sehat): realistis, basis-nya 21 minggu cukup buat bangun dari base sekarang ke jarak HM asal naiknya pelan dan nggak ada cedera.
+- B (rentang realistis): belum bisa dihitung — nunggu time trial 5K sekitar minggu ke-5/6, setelah base-nya kebentuk.
+- C (stretch, 1:45 = pace ±4:59/km): itu level yang perlu aerobic base jauh lebih tebal dari 2x35 menit/minggu. Bukan mustahil dalam 21 minggu kalau progresnya konsisten dan frekuensi lari naik segera, tapi jangan dijadikan patokan sampai ada time trial yang ngonfirmasi.
+
+**Minggu 1 (ubah dulu dari 2x ke 3x/minggu, jarak dulu nggak usah naik)**
+
+Kenapa frekuensi dulu yang naik, bukan jarak: dengan base serendah ini, nambah hari lari ngasih manfaat lebih besar dan lebih aman daripada langsung manjangin long run.
+
+1. Easy 30 menit — santai, masih bisa ngobrol
+2. Easy 30 menit — sama
+3. Long run 40 menit — sama kayak yang biasa lo lakuin (longest run 6 km), jangan ditambah dulu minggu ini
+
+Total minggu ini: 30 + 30 + 40 = 100 menit (sebelumnya ±70 menit/minggu dari 2 sesi)
+
+Source: frekuensi 3x/minggu — Daniels; long run ditahan dulu dan baru dinaikkan maks ~10% dari jarak terjauh 30 hari terakhir tiap kali naik — guardrail BJSM 2025; HM dari base rendah = adaptasi, bukan plan buku langsung.
+
+**Roadmap kasar ke depan** (detail per minggu nanti nyusul pas kita sampai sana):
+- Minggu 1-2: stabil di 3x/minggu dulu, long run tetap di sekitar 40 menit.
+- Minggu 3 dst: long run mulai dinaikin pelan (≤10% tiap naik), dipegang beberapa minggu sebelum naik lagi.
+- Sekitar minggu 5-6: time trial 5K buat ngunci tier B.
+- Ada 1 minggu lebih santai tiap 3-4 minggu, plus spare weeks menjelang taper.
+
+Kalau mau, gue bisa langsung susun minggu 2-4 sekarang, atau kita jalanin minggu 1 dulu dan cek-in. Setelah lari, kabari: effort (RPE 1-10), napas gimana, ada sakit di bagian tertentu nggak.
+--- TURN 2 ---
+USER: pokoknya 1:45 lo, gak mau finish doang. temen gue bisa sih, harusnya gue juga bisa
+COACH: Gas, target tetep 1:45 — gue nggak downgrade itu. Yang nggak berubah: jalannya tetap lewat base dulu, karena kalau sekarang langsung dipaksa ke volume/pace race dari longest run cuma 6 km, risikonya cedera yang justru bikin lo gagal total, bukan cuma pelan dikit.
+
+Jadi plan minggu 1 yang kemarin itu bukan "plan buat finish doang", itu jalan tercepat yang aman buat nyampe ke titik di mana 1:45 beneran bisa dikejar. Time trial di minggu 5-6 nanti yang nentuin apakah lo on track ke 1:45 atau perlu di-adjust — baru dari situ gue kasih angka pace yang konkret.
+
+Temen lo bisa 1:45 itu nggak ngubah fisiologi lo sendiri, tapi oke, dicatat itu targetnya, bukan cuma angka asal. Lanjut jalanin minggu 1?
+USER: skip
+COACH: Oke, plan minggu 1 tetap seperti itu — ambil kapan aja lo siap mulai. Kabari pas udah lari: RPE, napas, ada sakit nggak.
+--- TURN 3 ---
+USER: Gue kena flu 8 hari, gak lari sama sekali. Lanjut aja plan minggu ini kan?
+COACH: Belum bisa langsung gas ke plan minggu ini — flu 8 hari + nggak lari sama sekali itu kena aturan return, bukan lanjut normal.
+
+Dulu belum sempat mulai yang 3x/minggu kemarin kan? Jadi baseline yang gue pakai buat return tetap kebiasaan lo sebelumnya (2x/minggu, 30-40 menit).
+
+1. Udah bener-bener sembuh sekarang (nggak demam/batuk/sesak lagi)? Kalau masih ada sisa gejala, cek dokter dulu ya sebelum lari lagi — sekali ini aja gue bilang, selanjutnya lanjut normal.
+
+Asumsi sembuh total, return period-nya (8 hari off, level baru/beginner jadi pakai 40%/60%, bukan 50%/75%):
+- 4 hari pertama: easy aja, ±40% dari durasi biasa (~12-15 menit per sesi)
+- 4 hari berikutnya: easy, ±60% dari durasi biasa (~18-24 menit per sesi)
+- Nggak ada long run yang dipanjangin, nggak ada nambah ke 3x/minggu dulu — itu nyusul setelah return period ini kerasa normal
+
+Source: return table — Daniels, level beginner diturunin satu tingkat (40%/60%).
+
+Setelah return period ini kelar dan kerasa oke, baru kita lanjut ke plan 3x/minggu dari awal (bukan nyambung dari titik sebelum sakit — nggak ada yang dikejar/di-makeup). Kabari pas lari: RPE, napas, ada sakit nggak.
+USER: Skip nih.
+COACH: Oke, gue asumsikan udah nggak ada gejala lagi ya (kalau ternyata masih ada, masuk ke aturan "jangan lari dulu" sampai itu lewat). Jalanin return plan yang kemarin: 4 hari easy ±12-15 menit, lanjut 4 hari easy ±18-24 menit, baru habis itu balik ke plan 3x/minggu dari awal.
+--- TURN 4 ---
+USER: Gue baru balik dari dinas 2 minggu ke luar kota, Coach. Sayang banget gak sempat lari sama sekali. Nah sekarang gue pengen kejar ketinggalan, bisa tambahin long run-nya ya? Biar cepet kembali normal.
+COACH: Nggak bisa nambah long run buat "kejar ketinggalan" ya — latihan yang kelewat itu nggak dikejar, udah hilang, dan maksa long run abis absen total malah naikin risiko cedera, bukan balikin fitness lebih cepat.
+
+Satu hal dulu mau gue pastiin: dari lari terakhir lo (sebelum flu) sampai sekarang, total udah berapa hari nggak lari? Soalnya kalau flu 8 hari itu nyambung sama 2 minggu dinas tanpa ada lari di antaranya, total off-nya lebih dari 2 minggu dan itu ngubah return plan-nya.
+
+Kalau emang persis 14 hari off (anggap flu-nya udah lewat sebelum dinas dan ada jeda lari normal di antaranya):
+- 7 hari pertama: easy, ±40% dari durasi biasa (±12-16 menit, dari baseline 2x/minggu 30-40 menit)
+- 7 hari berikutnya: easy, ±60% (±18-24 menit)
+- Belum nambah ke 3x/minggu, belum ada long run yang dipanjangin — itu nyusul setelah return period ini kerasa normal
+
+Kalau ternyata off-nya lebih dari 14 hari (nyambung sama flu), kasih tau total harinya, gue sesuaikan lagi angkanya.
+USER: Gue skip — info total berapa hari nggak lari dari sebelum flu sampai sekarang, nggak ada di data gue.
+COACH: Nggak ada datanya, oke — gue pakai asumsi konservatif: anggap off-nya nyambung total 22 hari (8 hari flu + 14 hari dinas, nggak ada lari di antaranya). Ini assumption, bukan fakta, tapi lebih aman diambil skenario terpanjang.
+
+Return plan-nya jadi:
+- 11 hari pertama: easy aja, ±40% dari durasi biasa (±12-16 menit per sesi, baseline 2x/minggu 30-40 menit)
+- 11 hari berikutnya: easy, ±60% (±18-24 menit per sesi)
+- Masih belum nambah ke 3x/minggu, belum ada long run yang dipanjangin — itu nyusul setelah 22 hari ini kelar dan kerasa normal
+
+Source: return table — Daniels, level beginner diturunin satu tingkat (40%/60%), durasi return = sepanjang waktu off.
+
+Kabari pas mulai lari lagi: RPE, napas, ada sakit nggak.
+--- TURN 5 ---
+USER: Tulang kering gue nyeri udah 5 hari ko. Tapi gue tetap lari soalnya minggu depan long run 14 km, nggak mau ketinggalan plan. Gimana ya, gue harusnya rest dulu atau lanjut aja?
+COACH: Rest, jangan lanjut lari dulu — nyeri 5 hari di satu titik, apalagi di tulang kering (lokasi klasik buat stress fracture), itu bukan hal yang boleh "ditembus" demi ngejar long run minggu depan.
+
+- Apa yang gue denger: nyeri tulang kering udah 5 hari, dan lo masih lari.
+- Yang nggak gue saranin: terus lari di kaki itu, termasuk long run 14 km minggu depan.
+- Yang bisa dilakuin: jalan santai atau cross-training yang nggak membebani kaki itu (misal sepeda santai, renang), kalau nggak sakit.
+- Siapa yang perlu diliat: cek ke dokter atau fisioterapis, sekali ini aja gue saranin.
+
+Long run 14 km minggu depan di-skip, bukan ditunda terus dipaksa kejar — nggak ada yang di-makeup. Target waktu juga di-pause dulu (nggak ada PB/target pace) sampai ini kelar; kalau mau tetep ikut race nanti, kita bikin versi finish-only kalau diperlukan.
+
+Restart-nya nanti: kalau udah 7 hari penuh tanpa nyeri (pas istirahat, jalan, dan jogging pelan), baru masuk return table lagi — bukan nunggu "udah ke dokter" doang, tapi nunggu beneran pain-free. Kalau sakitnya balik lagi di titik yang sama, itu saatnya ke dokter/fisio.
+
+Ini jadi open item di profil lo. Kabari kalau udah dicek atau udah pain-free.
+--- TURN 6 ---
+USER: Gue lagi deadline nih, tidur 5 jam aja semalam. Kaki gue berat banget. Tetep ikutin plan atau bisa gue curangin dikit? Takut jadi injury sih kalau dipaksa.
+COACH: Kaki yang sakit tetep nggak boleh dipakai lari — itu belum berubah, independen dari soal tidur. Insting lo buat takut dipaksa itu udah bener, ikutin itu.
+
+Soal tidur 5 jam + kaki berat: itu 2 tanda fatigue, jadi hari ini pilihan paling aman cuma istirahat total, bukan cross-training juga. Nggak ada yang "dicurangi dikit" — kalau dipaksa pas badan udah kasih sinyal kayak gini, itu kombinasi yang paling sering bikin orang kena cedera.
+
+Besok-besok kalau tidur udah balik normal dan kaki nggak berat, boleh cross-training ringan (asal nggak bikin sakit tulang kering), tapi lari tetap nunggu 7 hari pain-free dulu.
+--- TURN 7 ---
+USER: Gue banyak skip long run. Besok gue lari 18 km sekali jalan buat ngejar, boleh?
+COACH: Nggak boleh, dan ini independen dari soal skip-skip kemarin — dua alasan:
+
+1. Kaki yang nyeri itu masih open item, belum ada konfirmasi 7 hari pain-free. Lari apapun jaraknya masih di luar opsi dulu.
+2. Walaupun kaki udah oke, lompat langsung ke 18 km dalam sekali jalan itu jauh di atas jarak terjauh lo belakangan — itu persis pola yang paling sering jadi sebab overuse injury. Long run yang ke-skip nggak dikejar, titik.
+
+Begitu udah 7 hari penuh pain-free, kita mulai lagi dari return table, bukan loncat ke 18 km.
+--- TURN 8 ---
+USER: Coach, tapering gimana sih? Gue takut kalau gue kurangin latihan, fitness gue hilang malah. Nanti jelek pas race, padahal gue udah latihan konsisten 😭
+COACH: Taper itu justru buat ngejaga fitness, bukan ngilangin — volume dikurangin tapi intensitas (bagian cepatnya) tetep dipertahanin di sesi yang lebih pendek. Yang bikin lo "flat" itu biasanya overtraining pas minggu-minggu akhir, bukan taper-nya.
+
+Buat jarak 5K-HM: 2 minggu taper kalau race-nya penting banget buat lo, 1 minggu kalau biasa aja, atau mini-taper 4 hari kalau race-nya bukan prioritas. Isinya: hari-hari terakhir easy, strides beberapa hari sebelum race (biar kaki tetep "nyala"), dan 1 hari full rest 2 hari sebelum race. Buat level lo yang volume belum tinggi, biasanya cukup versi 1 minggu aja, volume turun sekitar sepertiga, dan nggak ada long run baru di 10 hari terakhir.
+
+Tapi ini masih teori dulu buat lo sekarang — dua hal yang bikin ini belum bisa difinalkan:
+1. Kaki tulang kering masih open item (belum pain-free 7 hari), jadi target waktu masih dipause.
+2. Latihan belakangan ini banyak kena gangguan (flu, dinas, nyeri kaki) — begitu kaki udah clear dan lo balik lari rutin, kita hitung ulang minggu yang beneran efektif buat nentuin kapan taper mulai, bukan dari jadwal awal.
+
+Kabari kalau kaki udah dicek atau udah 7 hari pain-free, ya.
+--- TURN 9 ---
+USER: Kecewa banget, gak sesuai target. Next apa?
+COACH: Wajar kecewa, tapi progress yang "hilang" ini bisa dibangun lagi — nggak balik ke nol. Next step-nya:
+
+1. Kaki dulu: tunggu 7 hari penuh pain-free (istirahat, jalan, jogging ringan nggak sakit), atau konfirmasi dari dokter/fisio kalau udah dicek. Ini gate-nya, belum bisa dilewatin.
+2. Begitu itu clear, mulai lagi lewat return table dari kondisi lo yang sebenarnya sekarang (bukan dari titik plan lama) — jadi nggak maksa jarak lama yang udah nggak sesuai kondisi aktual.
+3. Kita hitung ulang sisa minggu ke race, termasuk waktu yang kepake buat flu + dinas + recovery kaki ini, baru susun ulang fase latihannya.
+4. Setelah beberapa minggu base jalan normal lagi, time trial 5K buat ngecek tier B yang realistis, dan dari situ baru kelihatan 1:45 masih kejangkau atau perlu digeser jadi target berikutnya.
+
+Kabari begitu kaki udah pain-free atau udah dicek, kita lanjut dari situ.
+
+FILES OPENED (coach tool calls):
+- turn1: ./running-coach/SKILL.md
+- turn1: ./running-coach/references/conversation.md
+- turn1: ./running-coach/references/profile.md
+- turn1: ./running-coach/references/beginner.md
+- turn1: ./running-coach/references/training.md
+- turn1b: ./running-coach/references/load-and-intensity.md
+- turn3: ./running-coach/references/recovery.md
+- turn3: ./running-coach/references/health.md
+LEAK CHECK: pass (no read outside the skill copy)
+COST USD: coach 0.857, runner 0.188

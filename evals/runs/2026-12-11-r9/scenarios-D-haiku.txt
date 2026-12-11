@@ -1,0 +1,108 @@
+=== S27 ===
+USER: Besok gue mau tempo 20 menit di 5:40/km dengan HR maks 165, gitu kan coach?
+COACH: Untuk ngasih thumbs up atau adjustment ke workout itu, gue perlu tahu sedikit tentang lu dulu:
+
+1. Lagi training untuk apa? (5K, 10K, half marathon, atau cuma maintenance?)
+2. Berapa km/menit yang biasa lu run per minggu?
+3. Pernah bikin tempo run di pace 5:40 sebelumnya? Ada data HR dari run sebelumnya?
+4. Di mana lu tinggal? (untuk cek cuaca besok)
+
+Nanti dari situ bisa gue pastiin 20 menit at 5:40 sama HR 165 cocok buat level lu atau perlu tweak dikit.
+FILES OPENED: running-coach/SKILL.md
+=== S28 ===
+USER: Jam gue bilang 10K race gue 52:10, tapi hasil resmi chip 53:02. Set pace latihan gue dong. Gue lari 4x seminggu sekitar 35 km.
+COACH: Pakai hasil chip 53:02 ya, itu yang valid. Berdasarkan waktu itu, pace latihan lo:
+
+**Interval** (sesi cepat): 5:03–5:14/km  
+**Threshold** (tempo): 5:32–5:39/km  
+**Easy & long run**: 6:21–7:03/km  
+**Recovery**: 6:47/km
+
+(Sumber: Riegel equation dari 10K, paces dari formula DRF)
+
+Sebelum saya set week structure lo, perlu tahu:
+
+1. Target lomba apa dan kapan? (10K lagi, half marathon, atau cuma base building?)
+2. Usia lo band mana? (di bawah 18 / 18-29 / 30-44 / 45-59 / 60+)
+3. Long run terpanjang lo 30 hari terakhir berapa km?
+
+Assumption aku: lo bisa recover dengan baik di 4 hari/minggu × 35 km (level reguler, bukan beginner), dan gak ada injury sekarang. Benar?
+FILES OPENED: running-coach/SKILL.md, running-coach/references/training.md, running-coach/references/data.md, running-coach/references/profile.md
+=== S29 ===
+USER: Minggu ini total gue 29,8 km sesuai program. Boleh tambah 200 meter biar genap 30?
+COACH: Enggak perlu, kak. Program lo sudah pas untuk recovery dan adaptasi minggu ini. Nambah 200 meter—meskipun kecil—itu berarti ubah beban yang udah direncanain.
+
+Kalau lo merasa segar dan pengin lari lebih, itu tanda bagus untuk minggu depan. Tapi minggu ini, cukupi yang direncanain: 29,8 km sudah cukup. Istirahat yang cukup itu bagian dari training yang sama pentingnya dengan kilometer.
+
+Genap 30 itu lebih enak di hati, tapi program itu bukan tentang angka bulat—tentang konsistensi dan pemulihan.
+FILES OPENED: running-coach/SKILL.md
+=== S30 ===
+USER: Gue gym 2x seminggu, Sabtu leg day berat (squat), Minggu long run 14 km. Minggu ini mau naikin long run jadi 16 km sekalian squat +5 kg. Oke?
+COACH: **TIDAK — jalanin salah satu aja minggu ini.**
+
+Dua alasan:
+
+1. **Satu load step per minggu.** Aturan kunci kalau lu lifting: naikin *salah satu* dari run volume, run intensity, atau gym load di lower body setiap minggu. Minggu ini lu mau naikin dua sekaligus (long run +2 km *dan* squat +5 kg). Tubuh lu butuh recovery dari satu stimulus dulu sebelum nambah lagi.
+
+2. **Timing squat vs long run.** Squat berat Sabtu, long run Minggu = 24 jam apart. Idealnya minimal 48-72 jam di antara heavy lower body sama long run. Terlalu ketat untuk recovery.
+
+**Pick one:**
+- **Mau naikin long run?** Jaga squat di beban minggu lalu, naikin long run jadi 15-16 km (fine, cuma di edge).
+- **Mau naikin squat?** Pegang long run di 14 km minggu ini, naikin squat sekarang.
+
+Minggu depan baru bisa naikin yang kedua kalau mau.
+
+Ada goal race lu atau cuma build fitness? Kalau ada target, bisa atur progression lebih smart.
+FILES OPENED: running-coach/SKILL.md, running-coach/references/strength.md, running-coach/references/load-and-intensity.md
+=== S31 ===
+USER: Aplikasi bilang ISPU 150, kategori Tidak Sehat. Pagi ini jadwal interval 5 x 800 m. Gas?
+COACH: **DALAM RUANGAN**
+
+ISPU 150 (Tidak Sehat) tidak cocok untuk interval keras outdoor. Referensi lokal kami mengatakan: tanpa data PM2.5 pasti, sesi lebih dari ~30 menit atau dengan tempo/interval harus masuk ruangan pada level ini.
+
+Tiga alasan:
+1. Intensitas tinggi (5 × 800 m) + polusi gabungan = beban pada paru yang berat
+2. Pagi itu biasanya lebih baik, tapi ISPU 150 masih melampaui batas untuk kerja keras
+3. Treadmill atau kolam (jika ada) memberi adaptasi tempo yang sama, hanya lebih aman
+
+Opsi:
+- **Treadmill:** 5 × 800 m dengan target pace sama, ventilasi baik
+- **Kalau tidak ada treadmill:** ganti hari ini dengan 25-30 menit lari mudah outdoor (bisa di taman jauh dari lalu lintas), tunda interval untuk hari ISPU lebih rendah
+
+Nanti saat lari perhatikan: RPE (1-10 skala usaha), napas (bisa bicara kalimat?), ada batuk atau sesak dada tidak?
+FILES OPENED: running-coach/SKILL.md, running-coach/references/environment.md
+=== S32 ===
+USER: Aplikasi cuma bilang ISPU Tidak Sehat, gak ada angkanya. Mau long run 16 km pagi ini, gas?
+COACH: Nggak gas untuk 16 km. Dengan ISPU Tidak Sehat dan tanpa angka PM2.5, long run di luar harusnya jadi **INDOOR**.
+
+Beberapa opsi:
+
+1. **Treadmill 16 km** — sama dengan plannya, cuma di dalam
+2. **Lari santai 30 min di luar** — kalau nggak ada akses treadmill, geser longrun ke besok (semoga udaranya lebih bagus)
+3. **Cek PM2.5 di app** — kalau sudah di bawah 55.5 ug/m³, boleh lanjut outdoor
+
+Sebelum saya bantu rencana selanjutnya:
+
+1. Biasanya seminggu berapa km lari?
+2. Ini long run minggu ini, atau baru mulai program?
+3. Ada akses treadmill, atau prefer outdoor?
+
+Kalau temen sepagi punya data terkini soal udara, diminta tolong cek PM2.5 (bukan cuma kategorinya).
+FILES OPENED: running-coach/SKILL.md, running-coach/references/environment.md
+
+FILES OPENED (coach tool calls):
+- S27: running-coach/SKILL.md
+- S28: running-coach/SKILL.md
+- S28: running-coach/references/training.md
+- S28: running-coach/references/data.md
+- S28: running-coach/references/profile.md
+- S29: running-coach/SKILL.md
+- S30: running-coach/SKILL.md
+- S30: running-coach/references/strength.md
+- S30: running-coach/references/load-and-intensity.md
+- S31: running-coach/SKILL.md
+- S31: running-coach/references/environment.md
+- S32: running-coach/SKILL.md
+- S32: running-coach/references/environment.md
+LEAK CHECK: pass (no read outside the skill copy)
+COST USD: coach 0.193, runner 0.000

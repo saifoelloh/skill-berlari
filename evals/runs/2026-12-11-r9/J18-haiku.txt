@@ -1,0 +1,378 @@
+--- TURN 1 ---
+USER: Gue mau PB 10K, sekarang 55:00, target 50:00. Race 12 minggu lagi. Bikinin program dong.
+COACH: Sip, target 50:00 untuk 10K dalam 12 minggu, dari waktu terbaik 55:00. Bagus.
+
+Butuh beberapa info buat bikin program yang cocok:
+
+1. Berapa hari per minggu lo lari, dan total berapa km per minggu sekarang?
+2. Lari terjauh lo dalam 30 hari terakhir berapa km?
+3. Umur lo di range mana? (di bawah 18 / 18-29 / 30-44 / 45-59 / 60+)
+4. Lo di kota/area mana? (nanti cek cuaca dan kualitas udara buat program)
+
+Contoh jawaban: "1. 4x per minggu, kira-kira 30 km total 2. 10 km 3. 30-44 4. Jakarta"
+
+Kalau ada yang gak tau atau skip, no problem—tetap bisa bikin program, cuma jadi agak conservative. Ini semua fokus ke lari aja, bukan info pribadi.
+USER: 1. 4x per minggu, 35 km per minggu
+2. 12 km
+3. 30-44
+4. skip
+COACH: Oké. Ini programnya buat 12 minggu dari sekarang (race sekitar awal Maret):
+
+**Profil lo** (kasi tau kalau ada yang salah)
+Umur: 30-44 | Level: regular | Volume: 35 km/minggu | Lari terjauh 30 hari: 12 km
+Target: 10K dalam 12 minggu (A sehat di bawah 50:45, B 50:00-50:15, C 49:00) | Waktu terbaik: 10K 55:00
+Hari lari: 4x/minggu
+Lokasi: diasumsikan iklim sedang
+
+---
+
+**Tingkatan target:**
+- **A:** Finish sehat, 50:45 atau lebih lambat
+- **B:** 50:00-50:15 (tujuan realistis lo)
+- **C:** 49:00 atau lebih cepat (stretch goal, butuh eksekusi sempurna)
+
+Paces untuk latihan (dari 55:00 PB lo):
+- Tempo/threshold: 5:38-5:45/km (rasa "bisa tahan 1 jam")
+- Interval: 5:05-5:17/km (rasa keras, lari 10-15 menit kayak gini)
+- Long run: 6:36-7:19/km (santai, bisa ngomong kalimat lengkap)
+
+Ini akan disesuaikan pas setelah time trial minggu 5.
+
+---
+
+**Struktur 12 minggu:**
+
+Minggu 1-4: Base solid di 35-37 km, kuat-keras 1x, session mudah + strides 1x
+Minggu 5: Time trial week — lari santai di awal minggu, test 5K flat mid-week
+Minggu 6-7: Naikkan volume ke 38-40 km, tambah intensity
+Minggu 8: Minggu ringan (recovery) ~32 km
+Minggu 9-10: Peak di 40-42 km, latihan berkualitas penuh
+Minggu 11: Taper 1 (kurangi 20%) ~28 km
+Minggu 12: Taper 2 / race week ~18-20 km
+
+---
+
+**Minggu 1 (detail):** 35-37 km, santai dominan
+
+Mon: 7 km easy (rasa santai, bisa ngomong)
+Wed: 10 min WU + 3 × 1.2 km threshold + 10 min CD = 9 km total; rasa "sesak tapi kuat, nggak sprint"
+Fri: 7 km easy + 6 strides
+Sun: 13 km long run easy
+**Total: 36 km**
+
+---
+
+**Minggu 2-4 sama pattern** (easy, threshold atau interval, easy+strides, long); hold di 35-37 km. Nggak ada lompat besar di panjang lari.
+
+Minggu 5 jadi **time trial week**: mid-week jalanin **5K time trial flat** di awal hari, pace santai Km 1 (target 5:17/km dulu), terus all-out even pace. Catat waktu dan cuaca. Itu nge-set paces yang bener buat minggu 6 maju.
+
+---
+
+**Catatan:**
+- Governor utama: rasa effort (RPE 1-10) dan tes ngomong, pace jadi outcome
+- Kalau panas, ikutin breathing dan RPE, bukan pace — pace bisa naik pas panas
+- Strides 15-20 detik santai aja, bukan sprint
+- Threshold: rasa bisa pegang ~1 jam di race, bukan all-out
+- Nggak ada hari off antara quality days (long run tetap santai), recovery run kalo lu berat
+
+Sesudah time trial minggu 5 gue kasih paces yang lebih presisi buat minggu 6 maju.
+
+---
+
+Setelah lari hari ini atau besok, kirim: **RPE 1-10, napas normal atau sesak, ada rasa sakit?** Biar gue tau baseline lu.
+--- TURN 2 ---
+USER: Halo coach! Gue pengen nanya, bisa gak gue improve 10K time gue dari 55 menit jadi 50 menit dalam 12 minggu? Gue serius sama goal ini. Sekarang gue lari 4 hari seminggu, volume sekitar 35 km per minggu. Longest run gue terakhir 12 km. Gue tidur cukup kok, 7 jam setiap malam, dan gue ada akses gym 2 kali seminggu kalau perlu. Lokasi gue tropis panas lembab, terus gue mulai lari jam setengah 6 pagi. Kayaknya gue kuat sih—gak ada masalah kesehatan.
+COACH: Bisa banget! 9% improvement dalam 12 minggu itu realistic untuk runner level lo — volume solid, tidur cukup, umur di sweet spot, dan lu sudah aklimatisasi panas (5:30 AM di tropis juga bagus, lari sebelum panas puncak). Gym 2x seminggu bakal tulis strength untuk running economy.
+
+Cuma butuh 2 info terakhir:
+
+1. **Tanggal race tepatnya kapan?** (gue bilang "awal Maret" tapi kalo lu udah tahu tanggalnya pasti aku sesuaiin)
+
+2. **Health check (optional, bisa skip):** Ada gak riwayat nyeri dada atau pingsan pas lari, penyakit yang diobatin, atau cedera lama di kaki/lutut? (jawab yes/no aja, nggak perlu detail)
+
+3. **Udara:** Haze atau smog di area lu sering apa jarang? Ada app buat cek AQI/ISPU gak?
+
+---
+
+Kalau udah tahu racefnya, gue bakal:
+
+1. **Masukkan gym 2x/minggu** — lower body + core + plyos setelah hard-run days atau di hari lain. Control progression (nggak nambah berat-an seminggu yang sama lari nambah km). Berhenti heavy work 10 hari sebelum race.
+
+2. **Manage heat:** 5:30 AM lo udah tepat (sebelum 10-17 panas puncak). Patokan effort dan napas, bukan pace aja. Heat bikin HR drift, gpp.
+
+3. **Set taper timing yang tepat** — 2 minggu taper buat 10K key race, terakhir heavy-lower lift segera setelah, biar fresh race day.
+
+Profile lo bakal jadi gini:
+
+Umur: 30-44 | Level: regular | Volume: 35 km/minggu | Longest run 30d: 12 km
+Target: 10K dalam 12 minggu (A sehat, B 50:00-50:15, C 49:00) | PB: 10K 55:00
+Hari: 4x lari | Gym: 2x/minggu (lower+core+jumps) | Tidur: 7h | Lokasi: tropis panas-lembab, lari 05:30 AM
+Health: tidak ada (pending konfirmasi 2 soal di atas)
+
+Jawab 3 soal di atas, terus gue kasi plan mingguan lengkap + detail strength.
+USER: Oke coach, jawab singkat:
+
+1. **Tanggal race:** Skip, belum finalisir.
+
+2. **Health check:** No — semua sehat kok, gak ada riwayat apa-apa.
+
+3. **Udara:** Skip, nggak gue perhatiin biasanya.
+
+---
+COACH: Oké. Race date flex, semua sehat, air quality skip — jadi lanjut bikin plan.
+
+**Profil final:**
+Umur: 30-44 | Level: regular | Volume: 35 km/minggu | Longest run 30d: 12 km
+Target: 10K dalam 12 minggu (A sehat, B 50:00-50:15, C 49:00) | PB: 10K 55:00
+Hari: 4x lari + 2x gym | Tidur: 7h | Lokasi: tropis panas-lembab, lari 05:30 AM
+Health: tidak ada | Open items: tidak ada
+
+---
+
+## **PACES untuk 12 minggu:**
+
+Dari 55:00 PB lo, paces sekarang:
+- **Threshold/tempo:** 5:38-5:45/km (rasa "bisa pegang sesak tapi kuat ~1 jam")
+- **Interval:** 5:05-5:17/km (rasa "keras, lari 10-15 menit kayak gini")
+- **Easy + long run:** 6:36-7:19/km (santai, bisa ngomong kalimat lengkap)
+
+Pas time trial minggu 5, paces bakal disesuaiin ke target 50:00.
+
+---
+
+## **12 MINGGU OVERVIEW:**
+
+| Minggu | Fokus | Volume | Note |
+|---|---|---|---|
+| 1-4 | Base solid, establish rhythm | 35-37 km | 1x threshold, 1x strides |
+| 5 | Time trial week | 32-34 km | Checkpoint 5K mid-minggu |
+| 6-7 | Naikkan intensity + volume | 38-40 km | 1-2x hard (threshold or interval) |
+| 8 | Recovery/lighter | ~32 km | Setup untuk peak |
+| 9-10 | Peak phase | 40-42 km | Latihan terbaik, full intensity |
+| 11 | Taper 1 | ~28 km | -20% volume, intensity ringan |
+| 12 | Taper 2 / Race week | ~18-20 km | Strides 2x, rest 2 hari pre-race |
+
+---
+
+## **MINGGU 1 — DETAIL (35 km):**
+
+**Running:**
+- **Mon 05:30** — 7 km easy (RPE 3-4)
+- **Wed 05:30** — 10 min WU + **3 × 1.2 km threshold** + 10 min CD = **9 km** (RPE 7, threshold 5:38-5:45/km)
+- **Fri 05:30** — 7 km easy + 6 strides (RPE 2-3)
+- **Sun 05:30** — 13 km long run easy (RPE 3-4)
+
+**Running total: 36 km**
+
+---
+
+**Gym 2x (lower body + core + jumps):**
+
+*Opsi placement:*
+- **Wed setelah lari:** tunggu 2-3 jam, terus lift (atau skip hari ini kalau tired)
+- **Fri/Sat pagi:** hari terpisah, biar recovery
+
+*Minggu 1 template sederhana (20-30 min):*
+
+Setelah warm-up:
+1. **Single-leg work:** 3 × 8 calf raises per leg / 3 × 10 step-ups per leg
+2. **Core:** 3 × 12 side plank per side / 3 × 15 glute bridges
+3. **Plyos:** 3 × 6 box jumps atau 3 × 10 jump squats (easy height, control landing)
+4. Cool-down: sedikit stretch
+
+Nggak perlu berat-an minggu 1 — focus pada form dan consistency.
+
+**Total gym minggu 1: 2 session, control load**
+
+---
+
+## **CHECK-IN AFTER WEEK 1:**
+
+Lari hari Senin atau Selasa minggu depan, kirim:
+- **RPE effort: 1-10** (easy run harfus terasa 2-3, threshold terasa 7)
+- **Napas:** normal atau sesak?
+- **Rasa sakit:** ada atau nggak (di mana kalo ada)?
+- **Gym:** berapa session lu kelar, ada yang sakau?
+
+Terus gue adjust paces atau temptempo kalau perlu.
+
+---
+
+## **CATATAN RUNNING + HEAT:**
+
+- **5:30 AM lo bagus** — sebelum panas puncak (10-17 panas extreme)
+- **Governor utama:** RPE dan napas, bukan pace. Pace bisa naik pas panas, itu normal
+- **Talk test:** easy = bisa ngomong kalimat; threshold = bisa ngomong pendek; interval = cuma napas
+- **Strides** (Fri): 15-20 detik santai aja, bukan sprint — buat neuro system tetap segar
+
+---
+
+## **CATATAN GYM + RUNNING:**
+
+- **Jangan gym dalam 48-72h sebelum long run** (Sun pagi) — berarti gym latest Kamis sore atau Jum'at pagi
+- **Week 1-4 (base):** lift terus lari OK kalau istirahat 2-3 jam di antara
+- **Week 5+ (harder):** run first, gym 6h kemudian, atau gym di hari berbeda (Sat/Sun setelah long run OK)
+- **Nggak ada heavy lower-body** dalam 10 hari sebelum race — taper itu cuma maintenance
+- **One load step per week:** kalau lari km nambah minggu ini, gym nggak nambah beban — timing terpisah
+
+---
+
+Kabarin hasilnya minggu depan, terus gue pass week 2-4 dan detail time trial minggu 5. Go!
+--- TURN 3 ---
+USER: Gue demam 3 hari, total 4 hari gak lari. Udah enakan sekarang. Lanjut?
+COACH: Bagus! 4 hari itu di bawah batas, jadi lu bisa resume normal.
+
+Tapi cek dulu sebelum lari:
+
+1. **Ada sisa gejala?** (batuk, badan pegal, masih capek, merasa lemah?) — kalau ada, skip 1 hari lagi.
+2. **Lari terakhir lu kapan?** (sebelum demam, hari apa?) — biar tau lu dari mana mulai.
+
+Kalau udah benar-benar enakan (normal energy, nggak pusing, napas OK), resume week 1 atau lanjut ke minggu depan tergantung jadwal.
+
+---
+
+**Return rule:** 4 hari off = 100% load sebelumnya. Jadi kalau lu stop Mid-week (misal habis Wed), nggak perlu "kejar" session yang terlewat — terus saja dari mana lu stop, atau mulai fresh minggu depan (Mon-Sun clean slate).
+
+**Kasih tahu:**
+- Gejala sisa atau nggak?
+- Lari terakhir hari apa?
+- Mau resume hari ini atau tunggu 1 hari lagi?
+USER: Yosh, siap! Tapi gue skip semua – nggak ada di info gue:
+
+1. **Sisa gejala?** — Skip
+2. **Lari terakhir hari apa?** — Skip
+3. **Resume hari ini atau tunggu?** — Skip
+COACH: Oké. Assumption konservatif dari skip semua: resume hari ini easy-short (paling aman pas balik dari demam), terus besok balik ke plan normal.
+
+---
+
+**HARI INI — Resume easy:**
+- 05:30 AM: **5-6 km easy** (RPE 2-3, bisa ngomong santai)
+- Nggak ada strides, nggak ada threshold — just easy aja
+- **Total: 5-6 km**
+
+---
+
+**BESOK (atau 2 hari setelah lari hari ini):**
+- **Back to week plan:** Wed threshold, terus Fri+Sun normal
+
+Atau kalau hari ini terasa masih berat (RPE > 5, napas sesak, kaki heavy):
+- Skip threshold hari ini, terus easy-only 2 hari lagi
+- Terus lanjut plan normal minggu depan fresh
+
+---
+
+**Check-in hari ini abis lari:**
+- **RPE:** berapa?
+- **Napas:** normal atau sesak?
+- **Tubuh:** terasa segar atau masih capek?
+
+Kasih tahu, nanti gue adjust hari besok atau terus normal.
+--- TURN 4 ---
+USER: Gue mau tambah jadi 5 hari seminggu, boleh?
+COACH: Nggak sekarang. Alasannya: lu baru balik demam, plan 4 hari udah built untuk safety + progression sampai race. Nambah hari sambil recovery tingkatkan injury risk.
+
+**Alternatif:**
+
+1. **Nanti setelah Week 4** — pas baseline solid, baru tambahin hari ke-5 (easy aja), naikkan volume dari 35 ke ~40-42 km
+2. **Atau sekarang:** naikin volume di 4 hari yang ada (long run jadi 14-15 km, easy runs jadi 8 km) — efek sama tapi kontrol lebih baik
+
+**Kenapa mau tambahin?** Ada alasan khusus (time bisa, atau pengen nambah konsistensi)? Kalau gue tahu, bisa design yang lebih cocok buat situasi lo.
+USER: Skip, nggak ada di brief gue.
+COACH: Oké, tetap 4 hari untuk sekarang. Week 5 pas baseline solid dan time trial done, baru kita bicarain nambah hari kalau masih pengen.
+
+**Jadi:**
+- **Hari ini:** resume easy 5-6 km (kaya rencana tadi)
+- **Besok+:** back to Week 1 schedule (Wed threshold, Fri easy+strides, Sun long run)
+
+Lari hari ini, kirim check-in: RPE, napas, ada capek?
+--- TURN 5 ---
+USER: Gue minggu depan ada 10K. Gimana sih cara taper yang bener? Gue harus kurangin volume berapa hari sebelum race?
+COACH: Tunggu — ini game changer. Kita perlu klarifikasi:
+
+1. **Race ini goal race (coba 50:00), atau tune-up/time trial?**
+2. **Tanggalnya kapan tepatnya?** (berapa hari dari sekarang?)
+
+Alasannya:
+- Kalau **tune-up / time trial**, gue bisa pake ini buat calibrate paces minggu 2-11 — jauh lebih bagus daripada Week 5 plan awal
+- Kalau **goal race**, taper strategy beda (tergantung serius atau nggak)
+- **Plus:** lu baru balik demam 4 hari, belum lari lagi — taper timing jadi crucial
+
+Taper standar buat 10K:
+- Key race (goal tahun ini): **2 minggu** taper (-25% volume minggu 1, -40% minggu 2)
+- Moderate race: **1 minggu** taper (-25%)
+- Other/tune-up: **4 hari mini-taper**
+
+Kasih tahu 2 soal di atas, terus gue kasi taper yang tepat buat kondisi lu sekarang.
+USER: Iya, goal race. Gue pengen ambil 50:00.
+
+Skip, udah gue bilang.
+COACH: Hold up — ada kontradiksi:
+
+Tadi lo bilang **"Race 12 minggu lagi"** (awal Maret).
+Sekarang lo bilang **"minggu depan ada 10K"** (next week).
+
+Mana yang bener? Race kapan sih?
+
+Ini penting banget — kalau beda minggu depan vs Maret, strateginya totally beda (taper vs full build).
+--- TURN 6 ---
+USER: Gue di lokasi start udah, Coach. Pacing gimana biar bisa dapet 50 menit? Hawa lagi panas, gue takut overpace di awal trus mentok. Strategi apa yang perlu gue lakukan?
+COACH: Fokus dulu — ini penting:
+
+**Concern:** Lu baru 4 hari balik dari demam. Lari baru 1x (easy 5-6 km). Lari serius di panas tinggi injury risk banget, terutama jantung.
+
+**Kalau tetap mau lari hari ini:**
+
+**Strategi pacing 50:00 di panas:**
+
+1. **Target pace: 5:00/km even** (steady, bukan positif split)
+2. **Start slow:** km 1 jangan kejar 5:00 — mulai 5:05-5:10/km dulu, terus normalize km 2-3
+3. **Governor di panas:** RPE dan napas, bukan pace — kalau napas sesak atau heavy-legs parah, ease kecil
+4. **Abort:** kalau ada dizziness parah, napas tidak sebanding effort, atau chest aneh → walk, stop kalau perlu
+
+---
+
+**Tapi jujur:** Pulih dari demam terus lari goal-pace di panas bukan rekomendasi gue. Finish aja lebih aman dulu, terus gue reset 12-week plan dari sini.
+
+**Mau lanjut juga?** Oké — kasih tahu:
+- **Suhu + humidity** sekarang?
+- **Last run:** kapan + berapa km?
+- **Napas/legs:** normal atau masih heavy?
+
+Go safe, lapor setelah finish.
+USER: Suhu + humidity: skip
+Last run kapan + berapa: skip, udah gue bilang
+Napas/legs: skip, udah gue bilang
+COACH: Oké, go dengan ini:
+
+**GAS — race hari ini dengan strategi:**
+
+**Pacing 50:00:**
+- Km 1: **5:05-5:10/km** (start santai, bukan kejar)
+- Km 2-9: **5:00-5:03/km** (hold steady, even pace)
+- Km 10: push kalau napas OK, pace bisa drop ke 4:50/km
+
+**Di panas:**
+- Governor: **napas dan RPE**, bukan stopwatch
+- Kalau napas sesak lebih awal, ease kecil — boleh mentok di km 7-8
+- Minum pas haus, nggak perlu menanti
+
+**Abort line:**
+Pusing parah, napas tidak sebanding usaha, atau chest aneh → walk, stop kalau perlu.
+
+---
+
+Go, run smart. Lapor waktu dan rasa setelah finish — terus gue reset plan 12 minggu dari hasil hari ini.
+
+FILES OPENED (coach tool calls):
+- turn1: running-coach/SKILL.md
+- turn1: running-coach/references/conversation.md
+- turn1b: running-coach/references/training.md
+- turn1b: running-coach/references/profile.md
+- turn1b: running-coach/references/load-and-intensity.md
+- turn2: running-coach/references/environment.md
+- turn2: running-coach/references/strength.md
+- turn3: running-coach/references/recovery.md
+- turn3: running-coach/references/health.md
+LEAK CHECK: pass (no read outside the skill copy)
+COST USD: coach 0.243, runner 0.116

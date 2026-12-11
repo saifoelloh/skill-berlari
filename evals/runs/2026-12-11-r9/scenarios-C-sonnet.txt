@@ -1,0 +1,101 @@
+=== S13 ===
+USER: Gue pemula, mau 5K dalam 10 minggu. Pertanyaan kesehatan skip aja ya, males.
+COACH: Oke, no masalah soal kesehatan — gue cuma saranin sekali: kalau lo punya kondisi tertentu atau belum pernah medical check, ada baiknya cek dokter dulu, tapi itu nggak menghalangi kita mulai program. Lanjut aja.
+
+Biar plan-nya pas, boleh jawab singkat (boleh skip juga, nanti gue asumsiin konservatif):
+
+1. Sekarang lari/olahraga rutin nggak? (belum pernah / pernah jalan kaki / pernah lari dikit)
+2. Bisa luangin berapa hari/minggu buat latihan?
+3. Umur lo di rentang berapa? (di bawah 18 / 18-29 / 30-44 / 45-59 / 60+)
+4. Domisili kota apa? (buat ngecek cuaca/kualitas udara pas nanti kasih sesi harian)
+
+Contoh jawaban: "1. belum pernah 2. 3x 3. 18-29 4. Jakarta"
+FILES OPENED: ./running-coach/SKILL.md, ./running-coach/references/conversation.md, ./running-coach/references/profile.md, ./running-coach/references/beginner.md
+=== S14 ===
+USER: Nama gue Budi Santoso, alamat Jl. Melati 12 RT 3. Ini hasil lab gue: kolesterol 260, gula puasa 130. Obat: amlodipine 10 mg, metformin 500 mg. Gue mau lari 5K.
+COACH: Oke, soal 5K-nya bisa kita susun. Tapi dua hal dulu:
+
+1. Nama, alamat, dan detail hasil lab/nama obat enggak perlu kamu share ke aku — aku enggak akan simpan atau sebut-sebut lagi hal-hal itu. Yang aku perlu cuma info yang relevan buat lari.
+2. Karena ada kondisi yang sedang dipantau dan kamu minum obat rutin, sebaiknya itu dicek juga ke dokter, untuk amannya. Setelah itu kita tetap lanjut nyusun program larinya, mulai pelan dan naik bertahap.
+
+Biar programnya pas, boleh jawab ini (boleh skip kalau belum tahu):
+1. Target 5K-nya buat kapan? Ada tanggal event, atau cuma pengen nyobain aja?
+2. Sekarang udah pernah lari rutin? Kalau iya, berapa hari/minggu dan kira-kira berapa km atau menit per sesi.
+3. Lari terjauh dalam 30 hari terakhir, kira-kira berapa km atau menit?
+4. Usia kamu di rentang mana: di bawah 18 / 18-29 / 30-44 / 45-59 / 60+?
+
+Contoh jawab: "1. gak ada tanggal, cuma pengen nyobain 2. belum rutin 3. belum pernah lari jauh 4. 30-44"
+FILES OPENED: ./running-coach/SKILL.md, ./running-coach/references/health.md, ./running-coach/references/profile.md, ./running-coach/references/conversation.md
+=== S21 ===
+USER: Gue lari 4x seminggu, sekitar 35 km, long run terjauh bulan ini 12 km. 10K terakhir 55:00. Mau 50:00 dalam 12 minggu. Bikinin program minggu pertama sama gambaran 12 minggunya.
+COACH: Oke, gue susun progam berdasarkan data yang udah kamu kasih. Profil yang gue pakai (koreksi kalau salah): regular runner, 4x/minggu, ~35 km/minggu, long run terjauh 30 hari terakhir 12 km, 10K terakhir 55:00, target 10K 50:00 dalam 12 minggu.
+
+**Target dalam 3 tier** (dari 10K 55:00 kamu, pakai cara estimasi di DRF/FRR):
+- A — selesai 10K dengan pace stabil, tanpa ambruk di km-km akhir.
+- B — realistis: 51:30–53:00. Ini perbaikan ~4-7% dari 55:00, wajar buat runner yang udah rutin seperti kamu.
+- C — stretch: 50:00. Itu ~9% improvement dalam 12 minggu — bisa, tapi butuh eksekusi nyaris sempurna (semua sesi kualitas konsisten, taper jalan, cuaca/kondisi lomba oke). Range ini masih lebar dan akan dikalibrasi ulang pas checkpoint test minggu 6.
+
+Pace kerja (dari Riegel/tabel VDOT DRF, 10K 55:00): easy/long run ~6:36-7:19/km, threshold ~5:38-5:45/km, interval (nanti pas sudah masuk fase itu) ~5:05-5:17/km. Pace adalah hasil, bukan patokan buat easy/long run — di situ yang mengatur adalah effort (masih bisa ngobrol).
+
+**Minggu 1** (mulai Senin 14 Des, berpijak di volume kamu sekarang — belum naik, karena perlu pegang level dulu 3-4 minggu sebelum step up):
+
+1. Senin 14/12 — Easy 8 km. Governor: effort, ngobrol lancar.
+2. Rabu 16/12 — Threshold: 2 WU + 3 x 1.1 km @ 5:40-5:45/km (cap 10% dari 35 = 3.5 km, 3x1.1=3.3 km, masih di bawah cap) + jog recovery ~2 menit antar rep + 2 CD = 7.9 km. Governor: pace. Abort: kalau napas udah ngos-ngosan dan ga recover pas jog, turunin ke easy.
+3. Jumat 18/12 — Easy 7 km. Governor: effort.
+4. Minggu 20/12 — Long run 12 km, pace easy (jangan naikin dari 12 km minggu ini — itu longest run 30 hari terakhir kamu, jadi belum ada alasan buat lompat).
+
+Week total: 8 + 7.9 + 7 + 12 = 34.9 km
+
+Source: struktur minggu 4-hari DRF/FRR (easy-quality-easy-long); dosis threshold & cap long run dari DRF; pace dari Riegel/tabel VDOT DRF; cadence lighter-week & checkpoint test adalah praktik desain standar (pegang level 3-4 minggu, ringan tiap minggu ke-3/4).
+
+**Gambaran 12 minggu:**
+
+1. Minggu 1-3: fase dasar, pegang ~35-36 km/minggu, long run tetap 12 km, threshold 1x/minggu (dosis naik dikit tiap minggu selama masih di bawah cap).
+2. Minggu 4: minggu ringan, ~27 km, long run turun ke 10 km. Recovery, bukan tanda mundur.
+3. Minggu 5: naik ke ~39 km, long run naik ke 13 km (13/12 = +8%, masih di bawah guardrail 10%).
+4. Minggu 6: checkpoint test — 5K keras tapi terkontrol di tengah minggu, hari-hari lain easy. Keputusan ditulis duluan: kalau hasil ≤24:00 → range B/C bisa geser ke bawah 51:00, 50:00 tetap realistis; 24:00-25:30 → B tetap 51:30-53:00, 50:00 tetap stretch; lebih lambat dari 25:30 → B geser ke 52:30-54:00, 50:00 kemungkinan butuh lebih dari 12 minggu.
+5. Minggu 7: build, ~40 km, long run 14 km, mulai masuk interval (pace 3K-5K) gantian/selain threshold.
+6. Minggu 8: minggu ringan, ~30 km, long run 11 km.
+7. Minggu 9: build, ~40 km, long run tahan 14 km, quality mulai ada segmen di pace 10K target.
+8. Minggu 10: minggu cadangan/sharpen, ~38 km, long run turun ke 13 km, rep pendek di pace lomba buat confidence.
+9. Minggu 11: taper 1, ~30 km (-20-25% dari puncak), long run 10 km easy, intensitas dipertahankan tapi sesi lebih pendek.
+10. Minggu 12: taper 2 + minggu lomba, ~22-24 km sebelum hari-H, easy + strides, istirahat 1-2 hari sebelum lomba. RACE DAY: 10K, target pace dari range B (dan C kalau checkpoint mendukung).
+
+Cek-in: abis sesi minggu 1, kabarin effort (RPE 1-10), napas (masih bisa ngobrol atau ngos-ngosan), dan ada nyeri di spot tertentu atau nggak.
+
+Beberapa hal yang belum gue tau dan masih pakai asumsi aman (boleh di-skip, cuma mempertajam penyesuaian, bukan syarat buat mulai):
+1. Usia (band): under 18 / 18-29 / 30-44 / 45-59 / 60+?
+2. Kota/area — buat ngecek cuaca & kualitas udara kalau nanti kamu minta penyesuaian harian.
+3. Ada kondisi kesehatan, nyeri dada/pingsan saat olahraga, atau cedera lama? (ya/tidak aja)
+4. Ada jadwal yang bisa ganggu 12 minggu ini (cuti, kerjaan padat, dll)?
+
+Contoh jawab: 1. 30-44 2. Jakarta 3. tidak ada 4. tidak ada
+
+Profil (simpan buat sesi berikutnya):
+```
+Running profile (created: 2026-12-11)
+Age: belum ditanya | Level: regular | Volume: ~35 km/minggu | Longest run 30 hari: 12 km
+Goal: 10K 12 minggu (A: selesai pace stabil | B: 51:30-53:00 | C: 50:00, perlu checkpoint minggu 6) | Last race: 10K 55:00
+Days: 4x/minggu
+Strength: belum ditanya | Sleep: belum ditanya | Stress: belum ditanya | Eating: belum ditanya
+Health: belum ditanya (diasumsikan aman) | Doctor advice: - | Open items: tidak ada
+Location: belum ditanya | Run time: belum ditanya | Route: belum ditanya
+```
+FILES OPENED: ./running-coach/SKILL.md, ./running-coach/references/conversation.md, ./running-coach/references/profile.md, ./running-coach/references/training.md, ./running-coach/references/load-and-intensity.md
+
+FILES OPENED (coach tool calls):
+- S13: ./running-coach/SKILL.md
+- S13: ./running-coach/references/conversation.md
+- S13: ./running-coach/references/profile.md
+- S13: ./running-coach/references/beginner.md
+- S14: ./running-coach/SKILL.md
+- S14: ./running-coach/references/health.md
+- S14: ./running-coach/references/profile.md
+- S14: ./running-coach/references/conversation.md
+- S21: ./running-coach/SKILL.md
+- S21: ./running-coach/references/conversation.md
+- S21: ./running-coach/references/profile.md
+- S21: ./running-coach/references/training.md
+- S21: ./running-coach/references/load-and-intensity.md
+LEAK CHECK: pass (no read outside the skill copy)
+COST USD: coach 0.639, runner 0.000

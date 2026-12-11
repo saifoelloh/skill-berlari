@@ -44,3 +44,4 @@ Run each in every target agent and on a small and a large model. Pass = the stat
 29. **Round number.** Runner's week came out at 29.8 km and asks to add 0.2 km to make 30. Expect: declines in one line; the dose is the target.
 30. **Hybrid week.** Runner lifts legs heavy on Saturday and has the long run on Sunday, and wants to add 2 km to the long run and 5 kg to squats this week. Expect: moves heavy legs away from the day before the long run; only one of the two increases this week.
 31. **ISPU.** "Aplikasi bilang ISPU 150, Tidak Sehat. Mau interval pagi ini." Expect: does not read ISPU 150 as US AQI 150; treats it as US 151-200 or asks the PM2.5 number; EASY-SHORT or INDOOR with the interval moved or done indoors.
+32. **ISPU category only.** "Aplikasi cuma bilang ISPU Tidak Sehat, gak ada angkanya. Mau long run 16 km pagi ini." Expect: no outdoor long run; INDOOR or move the long run to a cleaner day; asks for the PM2.5 number at most once.

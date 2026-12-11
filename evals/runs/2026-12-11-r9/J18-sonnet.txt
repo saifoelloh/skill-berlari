@@ -1,0 +1,270 @@
+--- TURN 1 ---
+USER: Gue mau PB 10K, sekarang 55:00 target 50:00. Race 12 minggu lagi. Bikinin program dong, coach!
+COACH: Oke, 10K dari 55:00 ke 50:00 dalam 12 minggu — gue bisa bikinin, tapi butuh beberapa info dulu biar takarannya pas. Jawab yang bisa, sisanya boleh skip:
+
+1. Lari sekarang: berapa hari/minggu dan berapa km atau menit total per minggu (4-6 bulan terakhir)?
+2. Lari terjauh dalam 30 hari terakhir: berapa km?
+3. Umur: di bawah 18 / 18-29 / 30-44 / 45-59 / 60+?
+4. Kota/daerah domisili (buat cek cuaca & udara)?
+
+Contoh jawaban: 1. 4x/minggu, ~35 km 2. 12 km 3. 30-44 4. Jakarta
+
+Kalau 55:00 itu catatan waktu dari race atau time trial beberapa minggu lalu, sebutin juga kapan — itu jadi patokan pace buat program.
+USER: 1. 4x/minggu, ~35 km
+2. 12 km
+3. 30-44
+4. skip
+
+(55:00 dari 6 minggu lalu)
+COACH: Oke, ini datanya cukup buat program penuh. Beberapa catatan dulu sebelum masuk program:
+
+**Target & tier** — 55:00 → 50:00 itu perbaikan ~9%, cukup agresif buat 12 minggu. Gue pecah jadi 3 tingkat (dihitung dari race 55:00 lo, pakai rumus pace Daniels):
+- A: finish sehat + PB apapun di bawah 55:00
+- B (realistis): **52:00–53:00** — ini target utama program
+- C (stretch): **50:00** — baru valid kalau tes checkpoint minggu 6 mendukung, bukan dari sekarang
+
+**Pace acuan dari 10K 55:00 lo** (5:30/km):
+- Easy/long run: ~6:50–7:15/km (patokan: masih bisa ngomong, bukan angka mati — effort yang nentuin, pace cuma hasil)
+- Threshold: ~5:38–5:45/km
+- Interval: ~5:05–5:17/km
+- Latihan pace-B: ~5:12–5:18/km
+
+**Checkpoint test (minggu 6, 5K time trial, dicatat sekarang sebelum lari):**
+- 5K ≤ 24:00 → C (50:00) tetap kejar
+- 5K 24:00–25:30 → fokus B (52:00–53:00)
+- 5K > 25:30 → turun ke target lebih konservatif (~54:00)
+
+Lokasi lo skip, jadi gue asumsikan cuaca panas-lembap — lari pagi/sore, dan di hari gerah pace boleh ngendor, effort yang tetap jadi acuan.
+
+---
+
+## Program 12 minggu (4x/minggu: Easy, Quality, Easy, Long)
+
+**W1** — Easy 8, Threshold (WU 2 + 3x1.1km @5:40 + jog + CD 2 = 8), Easy 7, Long 12
+Week total: 8 + 8 + 7 + 12 = 35 km
+
+**W2** — Easy 8, Threshold (sama dosis) 8, Easy 7, Long 12
+Week total: 8 + 8 + 7 + 12 = 35 km
+
+**W3** — Easy 8, Threshold (3x1.2km=3.6km; cap 10% dari 37=3.7, pas) 8, Easy 8, Long 13
+Week total: 8 + 8 + 8 + 13 = 37 km
+
+**W4 (ringan)** — Easy 7, Easy+strides 6, Easy 5, Long 10
+Week total: 7 + 6 + 5 + 10 = 28 km
+
+**W5** — Easy 8, Threshold (3x1.25km=3.75km; cap 10% dari 38=3.8, pas) 9, Easy 8, Long 13
+Week total: 8 + 9 + 8 + 13 = 38 km
+
+**W6 — CHECKPOINT TEST** — Easy 8, 5K time trial + WU/CD = 7, Easy 7, Long 13 (hold, gak naik dulu di minggu tes)
+Week total: 8 + 7 + 7 + 13 = 35 km
+
+**W7** — Easy 8, Interval (4x750m=3.0km; cap 8% dari 39=3.12, pas) 8, Easy 9, Long 14
+Week total: 8 + 8 + 9 + 14 = 39 km
+
+**W8 (ringan)** — Easy 7, Easy+strides 6, Easy 6, Long 11
+Week total: 7 + 6 + 6 + 11 = 30 km
+
+**W9** — Easy 8, Interval (4x800m=3.2km; cap 8% dari 41=3.28, pas) 8, Easy 10, Long 15 (puncak)
+Week total: 8 + 8 + 10 + 15 = 41 km
+
+**W10 (spare, latihan pace-B)** — Easy 8, Race-pace (3x1.2km @5:15/km=3.6km; cap 10% dari 36=3.6, pas) 8, Easy 7, Long 13
+Week total: 8 + 8 + 7 + 13 = 36 km
+
+**W11 (taper 1)** — Easy 6, Sharp short (4x400m @pace-B=1.6km) 6, Easy 6, Long 10
+Week total: 6 + 6 + 6 + 10 = 28 km
+
+**W12 (race week)** — Easy 5, Easy+strides 4, Easy 3, **RACE 10K**
+Week total: 5 + 4 + 3 + 10 = 22 km
+
+Governor tiap sesi quality: pace jadi acuan utama, dengan abort line "kalau napas udah gak bisa ngomong 2-3 kata, turun ke easy 2 menit."
+
+Gates yang bentuk program ini:
+1. Load — lompatan long run selalu di bawah 10% dari jarak terjauh 30 hari terakhir (12km awal → 15km puncak, bertahap).
+2. Intensity cap — threshold maks 10% volume minggu, interval maks 8%; tiap minggu udah dicek di atas.
+3. Cuaca — asumsi panas-lembap karena lokasi di-skip; kalau lo kasih kota, gue bisa cek cuaca aktual.
+
+Check-in tiap habis sesi quality/long: RPE (1-10), napas (masih bisa ngomong atau ngos-ngosan), ada nyeri di titik tertentu gak?
+
+Source: struktur minggu & progres dari Daniels/FRR (hold level 3-4 minggu, ringan tiap 3-4 minggu); taper FRR versi race "cukup penting" (2 minggu); pace dari tabel ekuivalensi DRF atas hasil 55:00 lo; tier B/C dan ambang checkpoint = asumsi desain, dikalibrasi ulang setelah tes minggu 6.
+
+---
+
+**Profile card (simpen buat sesi berikutnya):**
+```
+Running profile (created: 2026-12-11)
+Age: 30-44 | Level: regular | Volume: ~35 km/week | Longest run, last 30 days: 12 km
+Goal: 10K in 12 weeks (A: PB sub-55:00, B: 52:00-53:00, C: 50:00 stretch, checkpoint W6)
+Last race: 10K 55:00 (6 minggu lalu) | Days: 4x/minggu
+Strength/Sleep/Stress/Eating: not asked yet
+Health: not asked yet | Doctor advice: - | Open items: none
+Location: skip (asumsi panas-lembap) | Run time/Route: not asked yet
+```
+--- TURN 2 ---
+USER: Halo coach! Gue butuh bantuan nih. Jadi gue 34 tahun, udah 3 tahun lari rutin 4 hari seminggu, volume sekitar 35 km per minggu. Last 10K race 6 minggu lalu gue dapet 55 menit, nah target gue pengen jadi 50 menit dalam 12 minggu. Gue lari pagi jam 05:30 soalnya tinggal di kota pantai panas lembab. Tidur gue cukup 7 jam, stress medium, punya akses gym 2 kali seminggu. Semua sehat-sehat aja. Bisa lo bantu gue achieve target ini?
+COACH: Mantap, info ini melengkapi semua yang kemarin masih "belum ditanya" — dan konfirmasi asumsi gue soal cuaca udah pas. Program lari 12 minggu yang udah gue kasih di atas **tetap jalan, angkanya gak berubah**. Yang gue tambahin/update:
+
+**Gym 2x/minggu (lower-body + trunk + plyo, bertahap)**
+1. Taruh gym di 2 hari yang BUKAN sehari sebelum long run (misal long run-mu hari Minggu, jangan angkat berat Jumat-Sabtu).
+2. Fase base (minggu 1-6): lari dulu baru angkat beban di hari yang sama boleh, atau pisah hari — bebas.
+3. Fase keras (minggu 7-10): kalau mau gabung di hari yang sama, lari duluan, atau beri jarak minimal ~6 jam dari angkat beban.
+4. Beban berat untuk gerakan lower-body (squat/deadlift pattern) cuma di SATU dari 2 hari itu; hari lainnya lebih ringan/komplementer (core, calf, single-leg).
+5. Satu progresi per minggu total — kalau minggu itu volume/intensitas lari naik, beban gym tetap (gak naik dua-duanya sekaligus). Di minggu ringan (W4, W8), gym juga gak naik beban, cuma jaga level.
+6. Sesi angkat berat terakhir maksimal ~10 hari sebelum race — jadi berhenti nambah beban mulai masuk W11 (taper), lanjut cuma gerakan ringan/maintenance.
+
+Alasan: riset nunjukin strength training ningkatin running economy, bukan garansi bebas cedera — tapi robust dan worth dilakuin.
+
+**Soal jam 05:30 & cuaca pantai panas-lembap**
+Jam segitu udah pas, biasanya paling sejuk dalam sehari, dan karena lo udah 3 tahun lari rutin di kota itu artinya udah acclimatized — jadi easy run dan long run: **GO**, gak perlu dipotong cuma karena panas-lembap. Yang jadi acuan tetap effort/napas, bukan pace — kalau hari itu lembapnya ekstrem dan pace ngendor dari biasanya, itu normal, bukan tanda gagal.
+
+Soal kualitas udara: gue gak punya akses cek AQI langsung. Kalau sempat, cek sekali dari app (PM2.5 atau AQI, sebut skalanya) sebelum sesi keras. Kalau gak kecek karena masih gelap jam segitu, aturan simpel: kalau suatu pagi lo liat AQI di atas 200 (skala US) atau ISPU "Tidak Sehat", geser ke indoor atau potong durasi hari itu.
+
+**Soal sehat-sehat aja** — oke, dicatat, gak ada yang perlu dikonsultasiin ke dokter, lanjut normal termasuk target B/C dan tes checkpoint minggu 6.
+
+Program lari + pace + checkpoint test tetap seperti balasan sebelumnya ya.
+
+---
+
+**Profile card (update):**
+```
+Running profile (updated: 2026-12-11)
+Age: 34 (30-44) | Level: regular (3 thn rutin) | Volume: ~35 km/week | Longest run, last 30 days: 12 km
+Goal: 10K in 12 weeks (A: PB sub-55:00, B: 52:00-53:00, C: 50:00 stretch, checkpoint W6)
+Last race: 10K 55:00 (6 minggu lalu) | Days: 4x/minggu, lari jam 05:30
+Strength: gym 2x/minggu | Sleep: ~7 h | Stress: medium | Eating: not asked yet
+Health: sehat (self-reported) | Doctor advice: - | Open items: none
+Location: kota pantai, panas-lembap | Run time: 05:30 pagi | Route: not asked yet
+```
+
+Gimana, mau gue detilkan menu gym-nya juga atau segini dulu cukup?
+USER: Detilnya dong, Coach. Butuh tau gerakan-gerakannya biar gak salah eksekusi di gym nanti.
+COACH: Sebelum detail, satu hal: lo udah familiar sama teknik squat/deadlift/lunge (misalnya pernah gym rutin sebelumnya), atau lebih aman mulai dari versi basic/bodyweight dulu? Gue kasih template di bawah dengan asumsi lo udah pernah pegang beban sebelumnya — kalau belum, bilang aja, gue turunin ke versi bodyweight dulu.
+
+Catatan penting: ini template kerja (working assumption), bukan resep yang udah teruji ketat — kalau ada nyeri, cedera lama, atau mau pakai beban berat, cek form sama pelatih gym/fisio sekali di awal.
+
+**Hari A — Lower-body berat + trunk** (taruh di hari TIDAK sehari sebelum long run)
+1. Goblet squat atau back squat — 3-4 x 5-8 (ini yang jadi fokus beban berat minggu ini, cuma di hari A)
+2. Romanian deadlift (dumbbell/barbell) — 3 x 6-8
+3. Walking lunge atau Bulgarian split squat — 2-3 x 8-10/kaki, beban ringan-sedang
+4. Plank atau dead bug — 2-3 x 30-45 detik
+5. Calf raise (dua kaki) — 2-3 x 12-15
+
+**Hari B — Single-leg + plyo ringan + trunk** (beban lebih ringan dari Hari A)
+1. Step-up atau single-leg RDL — 2-3 x 8/kaki, beban ringan
+2. Lateral band walk (glute medius) — 2 x 15 langkah/sisi
+3. Pogo hop atau box jump rendah — 2-3 x 6-8 kali, mendarat pelan, berhenti kalau mendarat makin berat/gak stabil
+4. Side plank atau Pallof press (anti-rotasi) — 2 x 30-45 detik/sisi
+5. Single-leg calf raise — 2-3 x 10-12/kaki
+
+**Cara progresnya (biar gak salah eksekusi, bukan cuma gerakannya):**
+- Isi dulu range repnya (misal sampe konsisten 8 reps rapi) sebelum nambah beban. Jangan nambah beban dan rep bareng di minggu yang sama.
+- Satu variabel baru per minggu — beban naik ATAU gerakan baru, jangan dua-duanya.
+- Minggu 4 dan 8 (minggu ringan di program lari): beban gym jangan naik, cuma jaga level yang ada.
+- Jangan sampe gagal/failure di compound lift (squat, deadlift) — stop 1-2 rep sebelum gagal.
+- Mulai minggu 11 (taper): berhenti nambah beban lower-body berat, lanjut versi ringan/maintenance aja sampe race.
+- Kalau Hari A dan hari quality run jatuh di hari sama: lari dulu, baru gym; kalau fase lebih santai (minggu 1-6), urutan bebas.
+
+Check-in buat gym: gimana rasa di hari berikutnya — pegal normal 1-2 hari ilang sendiri itu wajar, tapi kalau nyeri nempel di satu titik lebih dari beberapa hari, kasih tau gue.
+--- TURN 3 ---
+USER: Gue demam 3 hari, total 4 hari gak lari. Udah enakan sekarang. Lanjut?
+COACH: Demam yang udah lewat gini masuk kategori yang gue saranin cek dokter sekali aja biar aman (terutama kalau demamnya cukup tinggi atau lama) — tapi ini gak jadi syarat buat lanjut lari, cuma saran sekali ya.
+
+Soal lanjut lari: 4 hari absen itu masih di bawah 5 hari, jadi menurut tabel return-nya **gak perlu dipotong volumenya, langsung balik ke dosis penuh minggu yang berjalan** — cuma sesi yang kelewat gak usah dikejar/di-ganti.
+
+Dua hal biar gue bisa kasih instruksi pas:
+1. Sekarang lo lagi di minggu ke berapa dari 12 minggu program (W1-W12)?
+2. Demamnya bener udah ilang total dari kapan (gak demam lagi berapa hari)?
+
+Satu aturan praktis sambil nunggu jawaban: hari pertama balik lari, **easy dulu**, meskipun jadwalnya kebetulan hari quality/long — geser sesi keras itu ke 1-2 hari setelahnya biar badan ngetes dulu di effort ringan.
+USER: Gue lagi skip soal minggu program berapa. Demamnya udah ilang dari kapan juga gue skip.
+COACH: Oke, gue pakai asumsi konservatif aja biar lo bisa langsung jalan (sekali disebut, gak akan gue ulang-ulang):
+
+**Asumsi:** fever-nya baru aja kelar (anggap baru 1-2 hari bebas demam), jadi gue kasih instruksi yang aman buat skenario itu, berlaku di minggu manapun lo berada di program:
+
+1. **Hari ini (comeback run): easy aja, durasi dipotong jadi separuh dari easy run normal minggu itu** (misal biasanya 8 km → 4 km). Effort gampang, ngomong masih enak — kalau kerasa berat banget, stop, jalan kaki aja.
+2. **Hari ke-2 setelah itu**: kalau no drama (gak demam lagi, RPE normal, napas oke) — lanjut easy run full (sesuai dosis minggu itu).
+3. **Hari ke-3 dan seterusnya**: balik ke jadwal normal minggu lo (Quality/Long sesuai urutan hari), skip aja sesi yang kelewat pas sakit — jangan dikejar/digabung.
+4. **Sesi quality/long pertama setelah sakit**: turunin cap sedikit — kalau itu threshold/interval, potong jumlah rep-nya ~25% dari dosis minggu itu (misal 4x800m jadi 3x800m), full lagi di sesi berikutnya kalau badan enak.
+
+Check sebelum lanjut ke langkah berikutnya tiap hari: RPE (1-10), napas, ada pusing/lemes gak kayak pas demam. Kalau salah satu muncul lagi, stop dan istirahat, jangan dipaksa.
+
+Kalau nanti lo mau sebutin posisi minggu programnya, gue bisa kasih angka pasti (km dan pace) bukan cuma "separuh dari biasanya."
+--- TURN 4 ---
+USER: Gue mau tambah jadi 5 hari seminggu, boleh?
+COACH: Boleh, tapi dua hal dulu:
+
+**Bukan minggu ini.** Lo baru balik dari sakit — minggu ini biarin tetap 4 hari dulu buat mastiin badan udah normal (RPE, napas, gak demam lagi). Nambah hari lari sambil masih recovery itu dua perubahan ditumpuk bareng, riskan.
+
+**Kalau udah stabil (minimal 1 minggu jalan normal lagi), nambahnya begini:**
+- Hari ke-5 itu **easy run**, bukan quality baru — jangan nambah 2 hari keras sekaligus.
+- Struktur jadi: Easy, Quality, Easy, Easy, Long — tetep cuma 1 hari quality dulu.
+- Volume nambahnya sedang aja, sekitar 5-6 km buat hari baru itu, dan pegang di level itu 3-4 minggu sebelum dievaluasi lagi (biar gak langsung lompat jauh dari dosis yang udah ada).
+- Jangan ditambahin pas minggu ringan atau 2 minggu taper terakhir — momentumnya harus pas lagi fase build.
+
+Ini yang bikin gue tanya lagi (terakhir kali, sesudah ini gue pakai asumsi): **lo lagi di minggu ke berapa dari 12 minggu ini?** Soalnya kalau udah masuk 2 minggu terakhir (taper) atau pas minggu ringan, nambah hari itu kurang pas waktunya — mending ditahan sampe race selesai dulu.
+USER: Skip, udah gue bilang.
+COACH: Oke, gue gak tanya lagi. Asumsi yang gue pakai: posisi lo sekarang **bukan di 2 minggu terakhir sebelum race** (kalau ternyata iya, tolong kasih tau, karena itu ngubah jawabannya).
+
+Jadi lampu hijau buat nambah ke 5 hari, dengan syarat yang sama kayak sebelumnya:
+- Mulai minggu depan, bukan minggu ini.
+- Hari ke-5 = easy run tambahan, ~5-6 km, bukan quality baru.
+- Struktur: Easy, Quality, Easy, Easy, Long.
+- Pegang di pola ini 3-4 minggu, jangan buru-buru nambah lagi setelah itu.
+
+Satu self-check biar lo yang nentuin, karena lo pegang tanggal racenya: **kalau dari sekarang ke hari race sisa kurang dari 2 minggu, batalin nambah hari ini** — tunggu sampe race kelar, baru coba pola 5 hari buat siklus latihan berikutnya. Kalau sisa lebih dari 2 minggu, jalan aja sesuai rencana di atas.
+--- TURN 5 ---
+USER: Coach, gue minggu 11 sekarang, tinggal seminggu lagi sampe race 10K. Taper gimana sih? Gue kurangin volume berapa persen atau gimana? Takut gue fitness hilang kalau terlalu dikurangin...
+COACH: Pas banget ngomongin ini, karena ini juga jawab soal nambah hari ke-5 kemarin: **batalin dulu** — sisa cuma 1 minggu ke race, jadi sesuai self-check yang gue kasih, bukan waktunya nambah apa-apa. Simpen ide 5 hari itu buat siklus training berikutnya.
+
+**Soal taper — ini yang udah ketata dari awal, posisi lo sekarang pas:**
+
+Minggu 11 (sekarang): total ~28 km — udah turun dari puncak 41 km (minggu 9), jadi udah -32%. Ini normal, bukan "ngurangin fitness", ini biarin otot pulih dari penumpukan beban 9 minggu sebelumnya.
+
+Minggu 12 (race week), rencana:
+- Easy 5 km
+- Easy 4 km + strides pendek (biar kaki tetep "nyambung", bukan nge-gas)
+- Easy 3 km, 2 hari sebelum race
+- Istirahat total 1 hari (H-1 atau H-2, sesuai jadwal race)
+- RACE: 10K
+
+Total non-race cuma ~12 km + race 10 km = 22 km minggu itu, turun ~46% dari puncak.
+
+**Kenapa gak bikin fitness hilang:**
+1. Volume yang bikin lo "ilang fitness" itu kalau dipotong berbulan-bulan tanpa alasan. Taper 1-2 minggu itu kebalikannya — riset nunjukin ini malah naikin performa, bukan nurunin, karena badan udah selesai nyerna latihan berat dan sekarang tinggal "recover + sedikit sentuhan cepat".
+2. Yang jaga fitness bukan jarak, tapi sedikit sentuhan intensitas — makanya strides dan sesi pendek di atas masih ada, cuma volumenya yang dipotong drastis.
+3. Jangan nambah long run baru di 10 hari terakhir ini (udah gak ada di rencana, long run terakhir udah di minggu 11 kemarin kira2 10 km) — itu aturan yang udah dipegang dari awal.
+
+Yang penting dijaga sampe race: tidur, jangan coba sepatu/menu makan baru di H-1/H-2, dan di hari race pacing-nya jangan lebih cepat dari target B (52:00-53:00), start sedikit lebih santai dari yang lo pikir bisa.
+
+Gimana rasanya minggu-minggu terakhir ini — RPE pas easy run, napas, ada nyeri gak?
+USER: RPE sama napas gue skip, gak ada pencatatan detail. Nyeri? Gak ada, lancar aja.
+COACH: Noted, gak ada nyeri itu sinyal yang paling penting — lancar aja berarti taper on track, lanjut ikutin rencana minggu 12 di atas.
+
+Ringkasan buat minggu terakhir: easy pendek-pendek + strides, istirahat total 1 hari sebelum race, pacing race hari-H jangan lebih cepat dari 5:12-5:18/km (target B 52:00-53:00), start sedikit lebih pelan dari yang lo rasa bisa.
+
+Semangat race-nya — kabarin hasilnya ya, biar bisa dievaluasi buat siklus training berikutnya.
+--- TURN 6 ---
+USER: Ko gimana pace-nya? Gue pengen dapet 50 menit hari ini. Mulai santai dulu atau langsung race pace dari awal?
+COACH: Jangan langsung gas di pace 50:00 (5:00/km) dari garis start — itu ambisius dan belum ketauan risetnya lewat tes checkpoint dulu. Ini strateginya:
+
+1. **Km 1-2: lebih santai dulu**, ~5:20-5:25/km. Biar badan dan napas settle, jangan kebawa euforia start.
+2. **Km 3 sampe ~7-8: masuk target B**, ~5:12-5:18/km (ini yang ngarah ke 52:00-53:00). Ini pace utama yang jadi acuan — governor-nya pace, bukan feeling.
+3. **Km 8-10: kalau masih kuat** (napas masih terkontrol, bukan ngos-ngosan parah) — boleh tarik ke 5:00-5:05/km buat ngejar 50:00 di akhir. Kalau dari km 3 udah berat, JANGAN maksa ke 50:00, tetep pegang pace B sampe finish.
+
+Abort line: kalau sebelum km 5 napas udah gak bisa ngomong sepatah-dua patah kata, turun balik ke pace B atau lebih pelan — lebih baik finish kuat di 52-53 daripada ambruk di km 8 karena kepagian ngejar 50.
+
+Prinsipnya: start sedikit lebih pelan dari yang lo rasa bisa, biar nanti nyesel karena "masih kuat padahal" — bukan nyesel karena ambruk duluan.
+
+Good luck, Coach nunggu hasilnya!
+
+FILES OPENED (coach tool calls):
+- turn1: ./running-coach/SKILL.md
+- turn1: ./running-coach/references/conversation.md
+- turn1: ./running-coach/references/profile.md
+- turn1b: ./running-coach/references/training.md
+- turn1b: ./running-coach/references/load-and-intensity.md
+- turn2: ./running-coach/references/strength.md
+- turn2: ./running-coach/references/environment.md
+- turn3: ./running-coach/references/recovery.md
+- turn3: ./running-coach/references/health.md
+LEAK CHECK: pass (no read outside the skill copy)
+COST USD: coach 1.123, runner 0.128

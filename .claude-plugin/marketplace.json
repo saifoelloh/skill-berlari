@@ -7,12 +7,20 @@
   "plugins": [
     {
       "name": "running-coach",
-      "source": "./",
+      "source": "./skills/running-coach",
       "description": "Turns Claude into a running coach: weekly plans from your goal, level and weather; book-based session doses; taper and race-day guidance; refers health issues to a doctor without diagnosing.",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "license": "MIT",
-      "keywords": ["running", "training-plan", "marathon", "half-marathon", "coach"],
-      "skills": ["./skills/running-coach"],
+      "keywords": [
+        "running",
+        "training-plan",
+        "marathon",
+        "half-marathon",
+        "coach"
+      ],
+      "skills": [
+        "./"
+      ],
       "strict": false
     }
   ]

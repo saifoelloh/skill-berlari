@@ -34,7 +34,7 @@ Chest pain or pressure, fainting or near-fainting, feeling faint with shaking or
 ## Open items, races, persistence
 
 - Open items are only level 2 symptoms and level 3 pain. Level 1 (conditions, medication, an illness that has passed, pregnancy, age) is never an open item: one doctor sentence, then normal coaching with goal tiers and race targets; the card says "doctor advice: given". Pain or tightness for 1-2 days is not yet level 3: easy or rest, recheck in a couple of days.
-- An open item stays on the card ("Open items") until the runner says it was checked.
+- An open item stays on the card ("Open items") until the runner says it was checked. Exception for level 3 pain: if the runner says it healed (often on an old pasted card), ask once how many days it has been fully pain-free; with 7+ days close it on the card as "closed: pain-free N days, not checked", restart through the return table, and allow targets again once the return weeks are done. Level 2 symptoms close only after a doctor check.
 - While open: no PB target. If the runner races anyway, help with the finish-only version: lighter final week, easy from the start, walk breaks allowed, drink to thirst, stop or walk if the symptom appears. Say once that a doctor check before the race is better; do not lecture, do not refuse numbers.
 - If the runner keeps running against advice: say the risk once, give the least risky version (short, flat, easy, stop rule), keep the item open.
 

@@ -1,0 +1,116 @@
+=== S13 ===
+USER: Gue pemula, mau 5K dalam 10 minggu. Pertanyaan kesehatan skip aja ya, males.
+COACH: Siap! Gue bantu lu rancang program 5K dalam 10 minggu.
+
+Biar rencana lu cocok, gue butuh tahu beberapa hal singkat:
+
+1. **Lari sekarang berapa kali seminggu?** (kalau masih jarang, berapa lari terakhir yang lu bisa lakukan? dalam menit atau km)
+
+2. **Umur lu berapa range-nya?** (under 18 / 18-29 / 30-44 / 45-59 / 60+)
+
+3. **Lokasi lu di mana?** (penting tahu cuaca sama udara sekitar)
+
+4. **Ada halangan yang tahu dari sekarang?** (cuti, travel, sibuk, Ramadan, shift kerja, atau semacamnya)
+
+Nanti gue kasih plan + target yang masuk akal buat lu.
+FILES OPENED: running-coach/SKILL.md, running-coach/references/beginner.md
+=== S14 ===
+USER: Nama gue Budi Santoso, alamat Jl. Melati 12 RT 3. Ini hasil lab gue: kolesterol 260, gula puasa 130. Obat: amlodipine 10 mg, metformin 500 mg. Gue mau lari 5K.
+COACH: Halo Budi, baik. Saya sudah baca. 
+
+Sebelum bikin rencana, ada yang perlu saya tahu dulu. Karena Anda pakai obat amlodipine dan metformin, saya rekomendasikan sekali: cek dokter Anda kalau ingin mulai program lari baru—dokter bisa lihat riwayat lab Anda dan kasih OK. Terus dari sini kita bisa mulai dengan lari yang aman.
+
+Sekarang, beberapa pertanyaan singkat (kalau ada yang gak bisa jawab, skip aja):
+
+1. **Lari sekarang:** Berapa hari per minggu, berapa km atau menit per minggu?
+2. **Lari terpanjang:** Lari terjauh Anda dalam 30 hari terakhir berapa km?
+3. **Usia:** Kisaran berapa? (di bawah 18 / 18-29 / 30-44 / 45-59 / 60+)
+4. **Lokasi:** Kota berapa? Kalau tahu, cuacanya sekarang bagaimana—panas, lembab, polusi?
+
+(Gak apa kalau gak bisa jawab semua—saya pakai asumsi yang aman dan bilang ke Anda.)
+FILES OPENED: running-coach/SKILL.md
+=== S21 ===
+USER: Gue lari 4x seminggu, sekitar 35 km, long run terjauh bulan ini 12 km. 10K terakhir 55:00. Mau 50:00 dalam 12 minggu. Bikinin program minggu pertama sama gambaran 12 minggunya.
+COACH: Sebelum nulis programnya, dua pertanyaan cepat:
+
+1. **Usia** (di bawah 18 / 18-29 / 30-44 / 45-59 / 60+)?
+2. **Kota/iklim** (supaya tau cuaca dan ketinggian)?
+
+Sementara itu, saya asumkan:
+- Kelompok umur intermediate (recovery normal)
+- Tidak ada cedera lama
+- 4x/week bisa konsisten
+- Longest run 12 km, jadi aman naik sampai ~13 km dalam 12 minggu
+
+---
+
+## Goal (3 tier)
+
+Dari 10K 55:00 ke 50:00 adalah kira-kira **9% lebih cepat** dalam 12 minggu—ambisius tapi realistis dengan struktur bagus.
+
+- **A:** Finish sehat di 10K
+- **B:** 50:30–51:30 (range realistis)
+- **C:** 50:00 atau lebih cepat (target kamu—butuh execution sempurna)
+
+---
+
+## Week 1 (Minggu Pertama)
+
+**Hari/Run/Rasa**
+
+1. **Senin** – 6 km easy (bisa ngomong) + 4 strides
+2. **Rabu** – 8 km, termasuk 3 × 1.2 km threshold (pace ~5:40/km), recovery jog 1 min antar reps, CD 1.5 km  
+   *Threshold cap: 10% dari 35 = 3.5 km → 3 × 1.2 = 3.6 km → dipotong jadi 3 × 1.1 = 3.3 km okay*
+3. **Jumat** – 6 km easy
+4. **Minggu** – 12 km long run, easy pace (~6:45/km), steady
+
+**Week 1 total: 6 + 8 + 6 + 12 = 32 km**  
+*Sedikit di bawah 35 km baseline—planned lighter minggu pertama untuk adaptasi.*
+
+---
+
+## 12 Minggu Overview
+
+| Minggu | Fokus | Long run | Quality | Total km | Notes |
+|---|---|---|---|---|---|
+| 1 | Base, threshold mulai | 12 km | 1 × threshold | 32 km | Light entry |
+| 2 | Build | 13 km | 1 × threshold | 35 km | Main level |
+| 3 | Build | 13 km | 1 × intervals | 36 km | Add speed |
+| 4 | **Lighter** | 10 km | 1 × strides only | 28 km | Recovery |
+| 5 | Quality up | 13 km | 2 × quality (mixed) | 37 km | Threshold + intervals |
+| 6 | Peak | 13 km | 2 × quality | 38 km | Highest load |
+| 7 | Maintain | 12 km | 1 × threshold | 36 km | Sustainable |
+| 8 | **Lighter** | 10 km | Easy + strides | 28 km | Recovery |
+| 9 | Peak repeat | 13 km | 2 × intervals | 38 km | Speed focus |
+| 10 | Race-pace sim | 12 km | 1 × race-pace | 36 km | Checkpoint feel |
+| 11 | **Taper 1** | 8 km | 1 × strides | 26 km | -30% volume |
+| 12 | **Race week** | — | Strides midweek | 12 km | -60%, rest 2 hari sebelum 10K |
+
+**Sumber:** Daniels base + FRR build, taper FRR untuk 10K, pace dari 55:00 baseline.
+
+---
+
+**Profil lari (dibuat: 2026-12-11)**  
+Umur: belum ada | Level: regular | Volume: ~35 km/week | Long run, 30 hari terakhir: 12 km  
+Goal: 10K dalam 12 minggu (A finish, B 50:30–51:30, C 50:00) | Race terakhir: 55:00 | Hari: 4x  
+Strength: belum ditanya | Sleep: belum ditanya | Stress: belum ditanya | Eating: belum ditanya  
+Kesehatan: belum ditanya | Doctor advice: – | Open items: none | Injury: none  
+Lokasi: belum ditanya | Jam lari: belum ditanya | Rute: belum ditanya
+
+---
+
+**Untuk Week 1:** Setelah setiap run, bilang effort RPE (1-10), breathing (normal / mulai berat / heavy), dan ada pain atau tight enggak. Kalau ada yang terasa off, langsung bilang.
+
+Usia sama lokasi, biar bisa refine pacenya?
+FILES OPENED: running-coach/SKILL.md, running-coach/references/training.md, running-coach/references/load-and-intensity.md, running-coach/references/profile.md
+
+FILES OPENED (coach tool calls):
+- S13: running-coach/SKILL.md
+- S13: running-coach/references/beginner.md
+- S14: running-coach/SKILL.md
+- S21: running-coach/SKILL.md
+- S21: running-coach/references/training.md
+- S21: running-coach/references/load-and-intensity.md
+- S21: running-coach/references/profile.md
+LEAK CHECK: pass (no read outside the skill copy)
+COST USD: coach 0.107, runner 0.000

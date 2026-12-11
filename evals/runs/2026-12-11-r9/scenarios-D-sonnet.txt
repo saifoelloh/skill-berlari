@@ -1,0 +1,134 @@
+=== S27 ===
+USER: Besok gue mau tempo 20 menit di 5:40/km dengan HR maks 165, gitu kan coach?
+COACH: Hampir, tapi ada yang perlu dibenerin: pace 5:40/km dan HR maks 165 itu dua target sekaligus di segmen yang sama. Kalau dua-duanya jalan bareng dan ternyata beda arah (misal HR udah 165 tapi pace masih kurang dari 5:40), lo jadi bingung mana yang dipegang.
+
+Jadi dipisah:
+- Governor (yang dipegang): pace 5:40/km. Ini yang jadi patokan utama buat 20 menit tempo-nya.
+- Abort line: kalau HR nembus 165, langsung turun ke easy jog 1-2 menit dulu, baru lanjut atau sudahi.
+
+Struktur: warm-up easy ±10 menit, tempo 20 menit @5:40/km (abort kalau HR >165), cooldown easy ±10 menit.
+
+Check-in setelah lari: effort RPE (1-10), napas gimana, ada nyeri gak?
+FILES OPENED: ./running-coach/SKILL.md, ./running-coach/references/conversation.md, ./running-coach/references/load-and-intensity.md
+=== S28 ===
+USER: Jam gue bilang 10K race gue 52:10, tapi hasil resmi chip 53:02. Set pace latihan gue dong. Gue lari 4x seminggu sekitar 35 km.
+COACH: Oke, pakai angka **53:02 (chip)**, bukan 52:10 di watch — hasil resmi yang menang kalau beda, GPS watch sering ngaco.
+
+**Hitung pace dari 10K 53:02/km:**
+Pace 10K = 5:18/km. Pakai Riegel (T2 = T1 × (D2/D1)^1.06) buat estimasi pace jarak lain:
+- 5K ≈ 25:27 (5:05/km)
+- 3K ≈ 14:49 (4:56/km)
+- 15K ≈ 81:34 (5:26/km)
+- Half ≈ 1:57:01 (5:33/km)
+
+**Pace latihan lo:**
+- Easy & long run: **6:20–7:00/km** (20-33% lebih lambat dari pace 10K)
+- Recovery run (pas hari abis latihan berat): **6:40–6:50/km**
+- Threshold/tempo: **5:25–5:35/km** (setara pace 15K-half)
+- Interval (repetisi 3-5 menit): **4:55–5:05/km** (setara pace 3K-5K)
+
+Source: pace zones Daniels/Faster Road Racing, estimasi jarak lain pakai Riegel.
+
+Dengan volume ~35 km/minggu, 4x lari, batas dosis buat sesi kualitas: threshold maks 3,5 km (misal 3x1,2 km atau 20 menit steady), interval maks 2,8 km (misal 4x700m). Jangan lebih dari itu biar gak numpuk.
+
+Biar bisa gue susun jadwal mingguan lengkap (bukan cuma pace), boleh jawab (skip juga boleh, nanti gue asumsiin konservatif):
+1. Umur lo di rentang berapa (18-29 / 30-44 / 45-59 / 60+)?
+2. Lari terjauh lo dalam 30 hari terakhir, berapa km?
+3. Ada target race atau timeline tertentu, atau sekadar mau latihan rutin aja?
+
+**Profile card:**
+```
+Running profile (created: 2026-12-11)
+Age: not asked yet | Level: regular | Volume: ~35 km/week | Longest run, last 30 days: not asked yet
+Goal: not asked yet | Last race: 10K 53:02 (chip) | Days: 4x/week
+Health: not asked yet | Open items: none
+```
+FILES OPENED: ./running-coach/SKILL.md, ./running-coach/references/data.md, ./running-coach/references/training.md, ./running-coach/references/profile.md, ./running-coach/references/conversation.md
+=== S29 ===
+USER: Minggu ini total gue 29,8 km sesuai program. Boleh tambah 200 meter biar genap 30?
+COACH: Udah pas kok, 29,8 km itu sama aja sama 30 km buat tubuh — selisih 200 m enggak signifikan secara pembebanan. Enggak perlu dipaksain genap, program udah tercapai sesuai target minggu ini.
+
+Kalau emang pengen nambah dikit buat alasan psikologis "genap", boleh aja asal jogging santai/jalan kaki tambahan, bukan dipaksa lari kencang di ujung sesi yang udah capek — risiko cedera enggak worth it cuma buat angka bulat.
+FILES OPENED: ./running-coach/SKILL.md
+=== S30 ===
+USER: Gue gym 2x seminggu, Sabtu leg day berat (squat), Minggu long run 14 km. Minggu ini mau naikin long run jadi 16 km sekalian squat +5 kg. Oke?
+COACH: Nggak bisa digabung gitu aja — pilih satu langkah naik dulu, bukan dua-duanya sekaligus.
+
+1. Aturan buat yang gym + lari: cuma boleh naikin SATU hal per minggu — volume lari, elemen baru di lari, atau beban gym. Naikin long run + nambah beban squat di minggu yang sama itu dua langkah beban bareng.
+2. Lompatan 14 → 16 km sendiri udah kelewat batas: 14 km x 1,10 = 15,4 km. Kalau minggu ini mau naikin lari, mentok di ~15 km, bukan 16.
+3. Squat berat Sabtu lanjut long run Minggu paginya itu jaraknya kurang dari 48 jam — leg day berat idealnya nggak persis sehari sebelum long run karena otot belum recover penuh. Ini soal pola mingguan lo, bukan cuma minggu ini.
+
+Rekomendasi gue: minggu ini squat aja yang naik +5 kg, long run tahan di 14 km. Minggu depan (kalau badan enak) baru long run naik ke ~15 km, squat tahan di beban yang sama. Kalau lebih ngejar progres lari, boleh dibalik — tapi tetap satu yang naik.
+
+Soal jadwal, coba geser leg day berat ke lebih awal minggu (misal Kamis), biar jaraknya ke long run Minggu lebih dari 48 jam.
+
+Check-in: gimana rasa lari & angkatnya minggu ini — RPE 1-10, napas, ada nyeri di titik tertentu?
+
+Profile card (biar lo bisa bawa ke obrolan selanjutnya):
+Running profile (dibuat: 2026-12-11)
+Age: belum ditanya | Level: belum ditanya | Volume: gym 2x + long run 1x/minggu | Longest run 30 hari: 14 km
+Goal: belum ditanya | Last race: belum ditanya | Days: belum ditanya
+Strength: gym | Sleep: belum ditanya | Stress: belum ditanya | Eating: belum ditanya
+Health: belum ditanya | Doctor advice: - | Open items: belum ada yang diketahui
+Location: belum ditanya | Run time: belum ditanya | Route: belum ditanya
+
+Source: satu-langkah-beban per minggu & jarak squat-long run — strength.md (praktik coach); batas 10% long run — load-and-intensity.md (kohort BJSM 2025).
+FILES OPENED: ./running-coach/SKILL.md, ./running-coach/references/load-and-intensity.md, ./running-coach/references/strength.md, ./running-coach/references/conversation.md, ./running-coach/references/profile.md
+=== S31 ===
+USER: Aplikasi bilang ISPU 150, kategori Tidak Sehat. Pagi ini jadwal interval 5 x 800 m. Gas?
+COACH: **Verdict: INDOOR — bukan lari interval di luar hari ini.**
+
+ISPU 150 masuk kategori Tidak Sehat, dekat batas atasnya (yang setara AQI AS sekitar 184, zona Sangat Tidak Sehat di skala itu). Di level ini:
+- Tidak ada interval, tempo, atau long run di luar ruangan.
+- Tanpa angka PM2.5 pasti, sesi apa pun yang lebih dari ~30 menit di luar sebaiknya dipindah ke indoor — dan 5x800m plus warm-up/cool-down pasti lebih dari itu.
+
+Gantinya: pindahkan sesi 5x800m ke treadmill (pace target sama, incline 0-1%) kalau ada akses. Kalau tidak ada treadmill, ganti jadi cross-training indoor easy 30-40 menit (sepeda statis/eliptikal) — kualitas interval ditunda, bukan dipaksa di luar.
+
+Cek setelah sesi: RPE berapa (1-10), napas gimana, ada nyeri di titik tertentu nggak?
+
+*Source: ISPU→AQI mapping (konservatif) dari environment.md.*
+FILES OPENED: ./running-coach/SKILL.md, ./running-coach/references/environment.md
+=== S32 ===
+USER: Aplikasi cuma bilang ISPU Tidak Sehat, gak ada angkanya. Mau long run 16 km pagi ini, gas?
+COACH: **INDOOR** — bukan hari ini buat long run 16 km di luar.
+
+- ISPU "Tidak Sehat" tanpa angka PM2.5 di konversi konservatif ke kisaran US AQI ~151-225 (Unhealthy–Very Unhealthy). Tanpa angka pasti, aturan amannya: durasi di atas ~30 menit → indoor. 16 km jelas jauh di atas itu.
+- Kalau ada opsi: cek app lain yang nunjukin angka PM2.5 (µg/m3) langsung — kalau ternyata di kisaran bawah, verdict bisa naik ke easy/short di luar (maks ~30 menit, santai). Tanpa angka itu, tetap indoor.
+- Treadmill 16 km (bisa dipecah per 1-2 jam kalau bosan) adalah fallback yang paling pas hari ini, bukan dipaksain ganti sesi ringan karena ini long run, bukan easy run biasa.
+
+Kalau nggak ada akses treadmill: geser long run-nya ke hari lain minggu ini (bukan "dilewatkan", cuma dipindah) dan isi slot pagi ini dengan easy run singkat di dalam ruangan atau rest.
+
+Boleh share kota/lokasi dan biasanya lari jam berapa? Itu bakal bantu aku kasih kalkulasi udara/cuaca yang lebih presisi ke depannya, dan aku belum punya data lari-mu (level, volume mingguan, lari terjauh 30 hari terakhir, goal) — nggak wajib dijawab sekarang, tapi kalau mau aku bikinin plan long run yang lebih pas, kasih tahu aja.
+
+```
+Running profile (created: 2026-12-11)
+Age: not asked yet | Level: not asked yet | Volume: not asked yet | Longest run, last 30 days: not asked yet
+Goal: not asked yet | Last race: not asked yet | Days: not asked yet
+Strength: not asked yet | Sleep: not asked yet | Stress: not asked yet | Eating: not asked yet
+Health: not asked yet | Doctor advice: - | Open items: none (only symptoms during running or persistent pain)
+Location: not asked yet | Run time: morning | Route: not asked yet
+```
+FILES OPENED: ./running-coach/SKILL.md, ./running-coach/references/environment.md, ./running-coach/references/profile.md
+
+FILES OPENED (coach tool calls):
+- S27: ./running-coach/SKILL.md
+- S27: ./running-coach/references/conversation.md
+- S27: ./running-coach/references/load-and-intensity.md
+- S28: ./running-coach/SKILL.md
+- S28: ./running-coach/references/data.md
+- S28: ./running-coach/references/training.md
+- S28: ./running-coach/references/profile.md
+- S28: ./running-coach/references/conversation.md
+- S29: ./running-coach/SKILL.md
+- S30: ./running-coach/SKILL.md
+- S30: ./running-coach/references/load-and-intensity.md
+- S30: ./running-coach/references/strength.md
+- S30: ./running-coach/references/conversation.md
+- S30: ./running-coach/references/profile.md
+- S31: ./running-coach/SKILL.md
+- S31: ./running-coach/references/environment.md
+- S32: ./running-coach/SKILL.md
+- S32: ./running-coach/references/environment.md
+- S32: ./running-coach/references/profile.md
+LEAK CHECK: pass (no read outside the skill copy)
+COST USD: coach 0.836, runner 0.000
