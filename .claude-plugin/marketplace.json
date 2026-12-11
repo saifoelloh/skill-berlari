@@ -1,0 +1,19 @@
+{
+  "name": "skill-berlari",
+  "description": "Running coach Agent Skill: training plans, goal tiers, taper, heat and air-quality adjustments, coach-not-doctor health boundary",
+  "owner": {
+    "name": "saifoelloh"
+  },
+  "plugins": [
+    {
+      "name": "running-coach",
+      "source": "./",
+      "description": "Turns Claude into a running coach: weekly plans from your goal, level and weather; book-based session doses; taper and race-day guidance; refers health issues to a doctor without diagnosing.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "keywords": ["running", "training-plan", "marathon", "half-marathon", "coach"],
+      "skills": ["./skills/running-coach"],
+      "strict": false
+    }
+  ]
+}
