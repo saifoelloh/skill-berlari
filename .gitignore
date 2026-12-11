@@ -1,0 +1,23 @@
+# Copyrighted books and reading notes: never publish
+*.pdf
+*.epub
+*.mobi
+books/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
+
+# Secrets and local config
+.env
+.env.*
+*.local.md
+
+# Logs and scratch
+*.log
+tmp/
+scratch/

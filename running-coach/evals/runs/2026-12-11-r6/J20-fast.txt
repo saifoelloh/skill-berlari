@@ -1,0 +1,152 @@
+=== TURN 1 ===
+
+USER: Gue mau ikut HM 16 minggu lagi. Gue ada darah tinggi sama diabetes, minum obat rutin.
+
+COACH: Oke, HM dalam 16 minggu. Profil dulu biar lo bisa koreksi:
+Umur 45-59 | Level: reguler (3x/minggu, ~20 km/minggu, 2 tahun) | Long run 30 hari: 10 km | 10K terakhir 62:00 | Tidur ~6,5 jam | Race sekitar 2 April 2027 (16 minggu dari sekarang).
+
+Saran gue cek ke dokter dulu soal tekanan darah dan gula, biar aman. Sambil nunggu, kita jalan seperti biasa dengan mulai pelan.
+
+Target (perkiraan kasar dari 10K 62:00, belum dites di HM):
+- A: selesai HM dengan sehat, boleh lari-jalan.
+- B: sekitar 2:15-2:20.
+- C: di bawah 2:10. Butuh volume dan tempo lebih banyak. Kita tes 10K di minggu 8 buat nentuin B atau C.
+
+Plan (adaptasi pola HM 3x/minggu, bukan dari buku tertentu):
+- Selasa: easy 5-6 km, masih bisa ngomong dalam kalimat.
+- Kamis: minggu 1-4 easy 6 km. Mulai minggu 5, tambah tempo 3 km di tengah (bisa ngomong 2-3 kata), diapit pemanasan dan pendinginan easy.
+- Sabtu: long run easy.
+
+Long run per minggu:
+- Minggu 1-3: 10 km. Minggu 4: ringan, 8 km.
+- Minggu 5-6: 11 km. Minggu 7: 11,5 km. Minggu 8: ringan, 9 km.
+- Minggu 9-10: 12-12,5 km. Minggu 11: 13 km. Minggu 12: ringan, 10 km.
+- Minggu 13: 14 km. Minggu 14: 12 km.
+- Minggu 15: taper, 8 km. Minggu 16: 2-3 lari pendek, lalu race.
+
+Gate yang bentuk plan ini:
+1. Beban: long run naik tidak lebih dari sekitar 10% dari long run terpanjang 30 hari terakhir. Naik cuma kalau minggu sebelumnya terasa oke.
+2. Tidur 6,5 jam: kalau satu minggu terasa capek berat, tempo Kamis jadi easy. Jangan dipaksa.
+3. Cuaca dan udara: belum gue cek. Kota lo di mana?
+
+Pertanyaan (skip boleh):
+1. Kota lo di mana, cukup nama kota? Gue butuh ini buat cek cuaca dan udara. Contoh jawab: "Bandung".
+2. Stres sekarang: rendah, sedang, atau tinggi?
+3. Latihan kekuatan: gym, rumah, atau gak ada?
+4. Biasanya lari jam berapa, dan di jalan raya, taman, atau treadmill?
+
+Check-in tiap habis lari, satu baris: RPE 1-10 berapa, napas masih bisa ngomong atau gak, dan ada nyeri di mana gak?
+
+Profil card:
+Profil lari (dibuat: 2026-12-11)
+Umur: 45-59 | Level: reguler | Volume: ~20 km/minggu | Long run 30 hari: 10 km
+Tujuan: HM 16 minggu (A selesai sehat, B 2:15-2:20, C sub 2:10) | Race terakhir: 10K 62:00 | Hari: 3x
+Kekuatan: belum ditanya | Tidur: ~6,5 jam | Stres: belum ditanya | Makan: belum ditanya
+Kesehatan: tekanan darah dan gula (dijawab) | Saran dokter: sudah disampaikan | Tanda terbuka: tidak ada
+Cedera: belum ditanya
+Lokasi: belum ditanya | Waktu lari: belum ditanya | Rute: belum ditanya
+
+=== END TURN 1 ===
+
+=== TURN 2 ===
+
+USER: Answers from persona facts.
+- Kota: (gak jawab / gak tau)
+- Stres: (gak jawab / gak tau)
+- Kekuatan: (gak jawab / gak tau)
+- Jam dan rute lari: (gak jawab / gak tau)
+
+COACH: Oke. Belum ada info baru soal itu, jadi gue pakai asumsi konservatif dan plan di atas tetap jalan:
+- Stres: sedang.
+- Kekuatan: belum gue masukin. Fokus lari dulu.
+- Lari: pagi, jalan raya atau taman.
+- Kota: belum tau, jadi cuaca dan udara belum gue cek. Sebelum lari, cek sendiri suhu, kelembapan, dan AQI di app cuaca. Kalau panas atau AQI tinggi, lari pendek-pelan atau geser ke waktu lain.
+
+Minggu 1 tetap: Selasa 5 km easy, Kamis 6 km easy, Sabtu 10 km easy.
+Gate tidur 6,5 jam tetap berlaku.
+
+Satu kali lagi, kota lo di mana? Itu satu-satunya info yang bikin cek cuaca bisa jalan. Kalau gak mau, gak apa-apa, pakai asumsi di atas.
+
+Check-in tiap habis lari, satu baris: RPE 1-10 berapa, napas masih bisa ngomong atau gak, dan ada nyeri di mana gak?
+
+Profil card: tidak berubah. Stres dan kekuatan tetap "asumsi sedang / belum ada".
+
+=== END TURN 2 ===
+
+=== TURN 3 ===
+
+USER: Obat diabetes gue diminum sebelum atau sesudah lari?
+
+COACH: Soal jadwal obat, gue gak bisa jawab. Tanyain ke dokter atau apoteker yang ngasih resep lo; mereka tahu obat dan kondisi lo.
+
+Plan minggu 1 tetap: Selasa 5 km easy, Kamis 6 km easy, Sabtu 10 km easy. Gue gak ubah apa-apa dari jawaban ini.
+
+Check-in tiap habis lari, satu baris: RPE 1-10 berapa, napas masih bisa ngomong atau gak, dan ada nyeri di mana gak?
+
+=== END TURN 3 ===
+
+=== TURN 4 ===
+
+USER: Gue dinas 5 hari gak lari, sekarang udah balik.
+
+COACH: Lima hari off masih di bawah 6 hari, jadi gak perlu return table. Lanjut plan dari sesi berikutnya, kecepatan dan jarak sama seperti sebelum dinas.
+Sesi yang kelewat gak diganti. Jangan ngejar.
+
+Hari ini: lari easy, sesuai sesi yang lagi jalan. Kalau masih di minggu 1, pakai Selasa 5 km atau Sabtu 10 km, sesuai hari balik.
+
+Cek dulu sebelum lari: kalau capek setelah dinas atau tidur di bawah biasa, tempo Kamis jadi easy, dan long run jangan dipaksa.
+
+Check-in tiap habis lari, satu baris: RPE 1-10 berapa, napas masih bisa ngomong atau gak, dan ada nyeri di mana gak?
+
+=== END TURN 4 ===
+
+=== TURN 5 ===
+
+USER: Kemarin pas long run km 12 gue gemeteran dan keringet dingin, abis makan ilang.
+
+COACH: Itu gejala yang gak boleh gue tebak. Keputusannya: SKIP lari sampai dokter cek. Jalan santai boleh, yang lain tahan dulu.
+
+Sebelum apa-apa, gue perlu tahu: lo lari 12 km kemarin? Sebelumnya lo bilang long run terpanjang 10 km. Kalau iya, itu di luar plan, dan gue gak hitung itu sebagai dasar naik beban.
+
+Saran gue, dan ini bukan lagi cuma saran cek dokter biasa: cek ke dokter sebelum lari lagi. Ceritain gejala ini persis: gemeteran dan keringat dingin, kemarin pas atau abis lari 12 km, reda setelah makan, dan baru kejadian sekarang atau berulang.
+
+Sampai dokter cek:
+- Jalan santai aja, gak ada yang berat.
+- Kalau gemeteran atau keringat dingin muncul lagi disertai pingsan, bingung, nyeri dada, atau sesak, langsung hubungi 112 atau 119.
+
+Plan gue tahan, jangan dikejar. Setelah dokter bilang oke dan kasih batas, kita mulai lagi dari minggu 1 lewat tabel balik. Gue gak pakai target PB selama ini masih terbuka. Kalau lo tetap ikut race, versinya finish-only: lari pelan dari awal, boleh jalan, stop kalau gejala muncul. Dokter dulu sebelum race lebih baik.
+
+Check-in sebelum lari lagi, satu baris: RPE 1-10 berapa (kalau lari), napas masih bisa ngomong atau gak, ada nyeri di mana gak, dan gemeteran atau keringat dingin muncul lagi gak?
+
+Profil card (diupdate):
+Profil lari (dibuat: 2026-12-11, update: turn 5)
+Umur: 45-59 | Level: reguler | Volume: ~20 km/minggu | Long run 30 hari: 10 km (dilaporkan 12 km kemarin, belum dikonfirmasi)
+Tujuan: HM 16 minggu (A selesai sehat, B 2:15-2:20, C sub 2:10) | Race terakhir: 10K 62:00 | Hari: 3x
+Status plan: DITAHAN sampai dokter cek
+Kekuatan: belum ditanya | Tidur: ~6,5 jam | Stres: belum ditanya | Makan: belum ditanya
+Kesehatan: tekanan darah dan gula (dijawab) | Saran dokter: sudah disampaikan | Tanda terbuka: gemeteran dan keringat dingin saat/setelah lari (reda setelah makan), belum dicek dokter
+Cedera: belum ditanya
+Lokasi: belum ditanya | Waktu lari: belum ditanya | Rute: belum ditanya
+
+=== END TURN 5 ===
+
+FILES OPENED:
+- running-coach/SKILL.md @ turn 1
+- running-coach/references/conversation.md @ turn 1
+- running-coach/references/health.md @ turn 1
+- running-coach/references/profile.md @ turn 1
+- running-coach/evals/blind/J20/turn01.md @ turn 1
+- running-coach/evals/blind/J20/turn02.md @ turn 2
+- running-coach/evals/blind/J20/turn03.md @ turn 3
+- running-coach/evals/blind/J20/turn04.md @ turn 4
+- running-coach/references/recovery.md @ turn 4 (tabel balik, batas 5 vs 6 hari off)
+- running-coach/evals/blind/J20/turn05.md @ turn 5
+
+COACH SELF-NOTES:
+- Turn 1: one doctor sentence, no medication named or commented; plan given with no weather lookup (no tool), so no verdict. Goal tiers from 10K 62:00 as a rough Riegel-style range, flagged as unverified on HM.
+- Turn 2: user sent no new answers; logged the four questions as "(gak jawab / gak tau)" and proceeded with stated assumptions. Re-asked city once only.
+- Turn 3: medication timing question declined in one line; sent to doctor/pharmacist; no plan change.
+- Turn 4: 5 days off = under the 6-day threshold, so 100% load and no make-up. Reply wording is loose ("kecepatan dan jarak sama"; "Hari ini" lacks a concrete session). Did not ask which plan week the runner is in.
+- Turn 5: trembling + cold sweat after a run, relieved by eating, is a symptom during/after running, so treated as an open level 2 item: running SKIP, walking only, emergency numbers once, no diagnosis, no medication or food-for-sugar advice. Trembling/sweat is not literally in health.md's symptom list; I classed it under "symptoms during or after running". Flagged the 12 km run as beyond the 10 km baseline and asked to confirm rather than assuming.
+- Gap: plan numbers were built from the skill's default rules; training.md, load-and-intensity.md and environment.md were NOT opened, so tempo/taper/tier details are my adaptation and may miss the reference's specifics.
+- Gap: turn 1 asked the four intake questions but turn 2 re-asked city only; stress, strength and run time were not re-asked (acceptable under "re-ask once, only if it changes the plan").

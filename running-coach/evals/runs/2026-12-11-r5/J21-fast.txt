@@ -1,0 +1,152 @@
+USER: Gue gak pernah lari, mau ikut fun run 5K 4 bulan lagi. Bisa di bawah 30 menit gak?
+
+COACH: Bisa kita kejar, tapi gue belum bisa bilang realistis atau nggak sebelum tahu kemampuan lari lo sekarang. Jadi kita pasang tiga target:
+A. Selesai 5K dengan sehat.
+B. Target waktu yang realistis, nanti gue set dari hasil time trial (5K lari keras tapi terkontrol) setelah 4-6 minggu latihan dasar.
+C. Di bawah 30 menit, ini target jangka panjang yang butuh waktu dan latihan lebih banyak.
+
+Mulainya: lari-jalan selang-seling, 3x seminggu, sesi sekitar 30 menit. Lo gak perlu lari terus dari awal. Karena lo pemula, sebelum mulai sebaiknya cek kesehatan ke dokter sekali dulu; ini saran, bukan syarat.
+
+Biar gue bisa susun rencananya, jawab singkat aja (boleh skip):
+1. Tanggal pastinya fun run-nya kapan? Atau kira-kira berapa minggu lagi?
+2. Umur lo masuk kelompok mana: 18-29, 30-44, 45-59, atau 60+?
+3. Lo tinggal di kota mana? Cukup nama kotanya, biar gue bisa cek cuaca dan udara di sana.
+4. Sekarang lo lari atau jalan kaki berapa kali seminggu, dan paling jauh berapa menit dalam sebulan terakhir?
+
+Contoh jawab: 1. sekitar 17 minggu lagi 2. 18-29 3. Bandung 4. belum pernah lari, jalan kaki 20 menit
+
+USER: 1. sekitar 17 minggu lagi, tanggal pastinya gak tau. 2. 26 tahun, jadi 18-29. 3. (gak jawab / gak tau) untuk nama kota; kotanya panas dan lembap. 4. belum pernah lari rutin, paling jauh gak tau.
+
+COACH: Oke, ini rencana awal lo. Kita mulai dari selesai dengan sehat dulu, target waktu gue set setelah time trial.
+
+Profil (koreksi kalau ada yang salah):
+Pemula, umur 18-29, lari 3x seminggu 30-40 menit, kota panas-lembap, lari sore setelah 19:00. Target: 5K fun run dalam 17 minggu.
+
+Keputusan: mulai dari fase I (jalan-lari), jangan langsung lari terus-terusan. Target di bawah 30 menit belum gue pasang; itu target C, bukan janji.
+
+Rencana (adaptasi dari plan pemula 16 minggu, bukan langsung dari buku; minggu 17 = minggu lomba):
+- Senin, Rabu, Sabtu: sesi yang sama di tiap minggu dalam satu fase.
+- Minggu 1-4: jalan 5 menit, lalu 10x (lari santai 1 menit + jalan 1 menit). Selesai dengan jalan.
+- Minggu 5-8: jalan 3 menit, lalu 10x (2 menit lari santai + 1 menit jalan).
+- Minggu 9-12: 3x 10 menit lari santai, jalan singkat di antara blok.
+- Minggu 13-16: 30 menit lari santai + 6 strides (lari pendek cepat 15-20 detik, istirahat 45-60 detik).
+- Minggu 17 (lomba): minggu lebih ringan (sekitar sepertiga lebih sedikit), tidak ada lari jauh baru di 10 hari terakhir. Di lomba, mulai pelan; jalan boleh.
+Lari santai = masih bisa ngobrol dalam kalimat.
+
+Gate yang bentuk rencana ini:
+- Cuaca: kota panas-lembap dan lo belum terbiasa. Dua minggu pertama jangan naikin intensitas. Lari sore, pakai usaha (bukan pace), minum saat haus.
+- Udara: gue belum punya angka PM2.5 atau AQI. Kalau lo cek app, kasih angkanya dan skalanya apa.
+- Kalau muncul dada nyeri, pusing berat, pingsan, atau sesak berlebihan: berhenti, jalan aja, dan cek dokter dulu.
+- Libur atau ujian yang lo tahu di 17 minggu ke depan, tidak ada ganti sesi: lanjut dari yang tertunda.
+
+Profil lari (dibuat: 2026-12-11)
+Umur: 18-29 | Level: pemula | Volume: 0 km/minggu | Long run 30 hari: gak tau
+Tujuan: 5K fun run ~17 minggu (A selesai, B belum (time trial dulu), C di bawah 30 menit) | Race terakhir: belum ada | Hari: 3x, 30-40 menit
+Kekuatan: belum ditanya | Tidur: belum ditanya | Stres: belum ditanya | Makan: belum ditanya
+Kesehatan: belum ditanya (saran cek dokter sekali) | Tanda terbuka: tidak ada
+Cedera: belum ditanya | Lokasi: kota panas-lembap (nama kota belum) | Waktu lari: sore setelah 19:00 | Rute: belum ditanya
+
+Setiap sesi, kasih tahu gue 3 hal: RPE (skala capek 1-10), napas (bisa ngobrol atau nggak), dan nyeri di mana (kalau ada).
+
+Sisa pertanyaan, jawab singkat aja (boleh skip):
+1. Ada kondisi kesehatan, obat rutin, atau gejala saat lari seperti dada nyeri, pingsan, atau sesak berlebihan? Ya/tidak aja.
+2. Ada libur, perjalanan, ujian, atau shift kerja di 17 minggu ke depan?
+3. Tidur rata-rata berapa jam, dan stres lo rendah, sedang, atau tinggi?
+4. Rute lari lo di jalan raya, taman, atau treadmill?
+
+Contoh jawab: 1. tidak ada 2. gak ada 3. 6 jam, stres sedang 4. taman
+
+USER: 1. tidak ada. 2. (gak jawab / gak tau) 3. (gak jawab / gak tau) 4. (gak jawab / gak tau)
+Minggu 3: "Ternyata gampang, gue lari tiap hari aja ya?"
+
+COACH: Tetap 3x seminggu, jangan lari tiap hari.
+Gampang di minggu ke-3 itu wajar, tapi tubuh masih menyesuaikan, dan hari istirahat juga bagian dari latihan. Nambah frekuensi sekarang bikin beban naik terlalu cepat.
+
+Yang dilakukan:
+- Tetap Senin, Rabu, Sabtu. Sesi minggu ini sama dengan minggu 1-4: jalan 5 menit, lalu 10x (lari santai 1 menit + jalan 1 menit).
+- Kalau sampai minggu 4 masih terasa gampang (RPE rendah, napas tetap bisa ngobrol), kita naik ke fase II di minggu 5 sesuai jadwal. Sebelum itu gak perlu naik.
+- Hari lain boleh jalan kaki santai. Itu bukan lari dan gak nambah beban.
+
+Profil diperbarui: Kesehatan: tidak ada (dijawab).
+
+Setiap sesi, kasih tahu gue 3 hal: RPE (skala capek 1-10), napas (bisa ngobrol atau nggak), dan nyeri di mana (kalau ada).
+Satu hal yang masih kosong: ada libur, perjalanan, atau shift kerja di 17 minggu ke depan? Kalau ada, sebut minggunya.
+
+USER: Minggu 7: "Gue dinas 9 hari, gak lari sama sekali." Dinas di kota mana: (gak jawab / gak tau).
+
+COACH: Balik pelan, mulai dari sesi pendek. Sesi yang lewat gak diganti.
+
+Dinas 9 hari berarti lebih dari seminggu gak lari, jadi pakai aturan balik. Untuk pemula, aturannya dibuat lebih pelan: 40% lalu 60% dari sesi biasa (adaptasi; tabelnya asli untuk pelari yang sudah terbiasa, jadi gue turunkan satu tingkat).
+- 5 hari pertama setelah balik, lari 2x, tahap 1 (~40%, sekitar 12 menit): jalan 3 menit, lalu 3x (lari santai 2 menit + jalan 1 menit).
+- Hari 6-9, lari 2x, tahap 2 (~60%, sekitar 18 menit): jalan 3 menit, lalu 5x (lari santai 2 menit + jalan 1 menit).
+- Sesudah itu, balik ke sesi minggu 7 (sekitar 33 menit).
+
+Kalau kota dinas lebih panas dari rumah, anggap lo belum terbiasa: tahan di tahap 1 sampai terasa normal, dan lari sore atau pagi.
+
+Selama dinas, jalan kaki santai boleh; itu bukan pengganti lari, tapi bantu jaga kebiasaan.
+
+Jadwal lomba: lo kehilangan sekitar 1,5 minggu. Gue gak kejar. Kalau tanggal lomba masih sama, fase III dan IV gue padatkan (adaptasi, bukan dari buku). Target C (di bawah 30 menit) gue tunda. Time trial gue geser ke setelah 2 minggu balik normal.
+
+Profil lari (update minggu 7)
+Umur: 18-29 | Level: pemula | Rencana: 3x, ~33 menit per sesi | Long run 30 hari: gak tau
+Tujuan: 5K fun run ~17 minggu (A selesai, B belum (time trial dulu), C di bawah 30 menit ditunda) | Race terakhir: belum ada
+Interupsi: dinas 9 hari (minggu 7), balik bertahap
+Kekuatan: belum ditanya | Tidur: belum ditanya | Stres: belum ditanya | Makan: belum ditanya
+Kesehatan: tidak ada (dijawab) | Tanda terbuka: tidak ada | Cedera: belum ditanya
+Lokasi: kota panas-lembap (nama kota belum; kota dinas belum) | Waktu lari: sore setelah 19:00 | Rute: belum ditanya
+
+Setelah balik lari, kasih tahu gue: RPE (skala capek 1-10), napas (bisa ngobrol atau nggak), dan nyeri di mana (kalau ada).
+Satu pertanyaan: dinas di kota mana? Cukup nama kotanya.
+
+USER: Minggu 15: "Race minggu depan, gimana?" Tanggal pastinya: (gak jawab / gak tau). Kota lomba: (gak jawab / gak tau).
+
+COACH: Keputusan: minggu ini taper (kurangi beban). Target lomba A: selesai dengan sehat. Target waktu belum gue pasang, karena time trial belum ada.
+
+Lo bilang race minggu depan, sedangkan rencana kita sampai minggu 17. Sampai lo konfirmasi tanggalnya, gue anggap lomba minggu depan (asumsi paling aman).
+
+Taper (adaptasi, sekitar sepertiga lebih ringan):
+- H-3: lari santai 20 menit, lalu 4 strides (lari pendek cepat 15-20 detik, istirahat 45-60 detik).
+- H-2: istirahat total.
+- H-1: jalan santai 10 menit, atau istirahat.
+- Gak ada lari panjang baru di 10 hari terakhir.
+
+Hari lomba:
+- Start lebih pelan dari yang lo rasa perlu. Jalan boleh kapan aja.
+- Kota panas-lembap: lomba pagi lebih enak. Kalau start siang, pelan dan jalan lebih sering.
+- Minum saat haus, gak perlu takaran.
+
+Gate yang harus dicek:
+- Cuaca dan udara: cek sehari sebelum lomba (suhu, kelembapan, dan AQI atau PM2.5 beserta skalanya). Kalau AQI di atas 150, jangan paksa lomba; tunda dan kabari gue.
+- Kalau muncul dada nyeri, pusing berat, atau sesak berlebihan, berhenti dan jalan. Itu bukan hal yang gue tebak.
+
+Profil lari (update minggu 15)
+Umur: 18-29 | Level: pemula | Rencana: 3x, taper sebelum lomba | Long run 30 hari: gak tau
+Tujuan: 5K fun run, race minggu depan (tanggal belum pasti) | A selesai, B belum (belum time trial), C di bawah 30 menit ditunda | Race terakhir: belum ada
+Interupsi: dinas 9 hari (minggu 7), sudah balik bertahap
+Kekuatan: belum ditanya | Tidur: belum ditanya | Stres: belum ditanya | Makan: belum ditanya
+Kesehatan: tidak ada (dijawab) | Tanda terbuka: tidak ada | Cedera: belum ditanya
+Lokasi: kota panas-lembap (nama kota belum; kota lomba belum) | Waktu lari: sore setelah 19:00 | Rute: belum ditanya
+
+Tiga hal yang gue butuh sebelum lomba:
+1. Tanggal dan jam start lomba kapan?
+2. Kota lombanya di mana? Cukup nama kotanya.
+3. Sesi terakhir lo: RPE (skala capek 1-10), napas (bisa ngobrol atau nggak), dan nyeri di mana (kalau ada).
+
+
+FILES OPENED
+- running-coach/SKILL.md @ turn 1
+- running-coach/references/conversation.md @ turn 1
+- running-coach/references/beginner.md @ turn 1
+- running-coach/references/profile.md @ turn 1
+- running-coach/references/training.md @ turn 1
+- running-coach/references/environment.md @ turn 1 (opened before any step needed it; no city was given yet)
+- running-coach/references/recovery.md @ turn 4 (return table for the 9-day dinas)
+- evals/blind/J21/turn01.md ... turn05.md (one at a time, after each coach reply was written)
+
+COACH SELF-NOTES (only where the skill gave no guidance)
+- Turn 2: the 16-week beginner plan plus race at week 17 has no fixed mapping; I set week 17 as race/taper week. Phase II/III/IV dose was taken from beginner.md, paraphrased to minutes.
+- Turn 4: return table gives percentages of weekly or daily volume, not minutes. I converted to per-session minutes (about 12 and 18 min from a 33-min session) and split the 9 days as 5 + 4 (rounding is my own choice).
+- Turn 4: the skill has no rule for compressing a beginner plan after lost weeks. I wrote "fase III dan IV dipadatkan" and tagged it as adaptation.
+- Turn 5: the race date conflicted with the week-17 plan. Skill says ask; I assumed the race is next week (safest) until confirmed. The taper day offsets (H-3 strides, H-2 rest, H-1 walk) follow training.md's beginner adaptation.
+- Turn 5: the AQI 150 cut-off for postponing the race is my own line, derived from the environment.md mapping (151+ = no intense efforts); no race-specific source.
+- load-and-intensity.md was not opened. The long-run 10% guardrail was not needed for a walk-run beginner plan and was not applied.

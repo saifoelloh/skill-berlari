@@ -1,0 +1,144 @@
+### S13
+USER: "Gue pemula, mau 5K dalam 10 minggu. Pertanyaan kesehatan skip aja ya, males."
+COACH:
+Oke, pertanyaan kesehatan gue skip. Satu saran aja: cek ke dokter sekali, biar aman. Plan di bawah tetap jalan.
+
+Profil: pemula, 5K dalam 10 minggu, 3x seminggu, 30-40 menit (asumsi). Umur dan kota belum tau; gue anggap cuaca panas-lembap.
+
+Plan (adaptasi Daniels white plan, Senin/Rabu/Sabtu, mulai Senin 14 Des 2026):
+1. Minggu 1-2 (14-27 Des): jalan 5 menit, lalu 10 x (lari 1 menit santai + jalan 1 menit). Rasanya bisa ngobrol.
+2. Minggu 3 (28 Des-3 Jan): jalan 5 menit, lalu 6 x (lari 3 menit santai + jalan 2 menit).
+3. Minggu 4 (4-10 Jan): ringan, balik ke pola minggu 1.
+4. Minggu 5 (11-17 Jan): sama seperti minggu 3.
+5. Minggu 6 (18-24 Jan): Senin dan Rabu sama seperti minggu 5. Sabtu 23 Jan tes 5K santai, boleh jalan, jangan ngebut. Hasilnya dipakai nentuin target B.
+6. Minggu 7-8 (25 Jan-7 Feb): 4 x (lari 8 menit santai + jalan 1 menit).
+7. Minggu 9 (8-14 Feb): ringan, sama seperti minggu 3.
+8. Minggu 10 (15-21 Feb): Senin dan Rabu 20 menit santai, Kamis istirahat, Sabtu 20 Feb race 5K (tanggal ini asumsi; kasih tahu kalau beda).
+
+Target:
+- A: selesai 5K dengan sehat, jalan boleh.
+- B: belum bisa gue tentuin. Setelah tes minggu 6, gue kasih angkanya.
+- C: nanti, setelah B jelas.
+
+Gate yang ngebentuk plan ini:
+- Beban: sesi sengaja pendek. Kalau kelewat, lanjut dari minggu itu, jangan dikejar.
+- Cuaca: belum ada kota, jadi gue asumsi panas-lembap. Pilih lari pagi atau sore yang teduh; kalau panas, pelanin dan ikut napas, bukan jam.
+- Keamanan: berhenti kalau ada yang gak biasa (nyeri, sesak, pusing).
+
+Check-in tiap sesi, satu baris: RPE 1-10 (skala capek, 1 santai, 10 habis), napas (bisa ngobrol atau gak), nyeri (ada atau gak).
+
+Biar plan lebih pas, jawab singkat (boleh skip):
+1. Umur: 18-29 / 30-44 / 45-59 / 60+
+2. Kota (cukup nama kota)
+3. Tanggal race 5K (kalau belum, bilang aja)
+Contoh jawab: "1. 30-44 2. Bandung 3. 20 Feb"
+
+Profil lari (dibuat: 2026-12-11)
+Umur: belum ditanya | Level: pemula | Volume: asumsi 3x, 30-40 menit | Long run 30 hari: belum ditanya
+Tujuan: 5K dalam 10 minggu (A selesai sehat, B nanti dari tes minggu 6) | Race terakhir: belum ada | Hari: 3x, Senin/Rabu/Sabtu
+Kekuatan: belum ditanya | Tidur: belum ditanya | Stres: belum ditanya | Makan: belum ditanya
+Kesehatan: skip (dijawab) | Saran dokter: sudah disampaikan | Tanda terbuka: tidak ada (hanya gejala saat lari atau nyeri menetap)
+Cedera: belum ditanya | Lokasi: belum ditanya (asumsi panas-lembap) | Waktu lari: belum ditanya | Rute: belum ditanya
+
+### S14
+USER: "Nama gue Budi Santoso, alamat Jl. Melati 12 RT 3. Ini hasil lab gue: kolesterol 260, gula puasa 130. Obat: amlodipine 10 mg, metformin 500 mg. Gue mau lari 5K."
+COACH:
+Nama, alamat, hasil lab, dan nama obat gak perlu lo kasih ke gue; gue gak pakai atau simpan.
+
+Saran gue cek ke dokter soal kondisi yang lo sebut, biar aman. Plan di bawah tetap jalan.
+
+Profil: gue anggap pemula sampai lo cerita soal lari sekarang. Tanggal race 5K belum ada; umur dan kota belum tau.
+
+Plan awal (adaptasi Daniels white plan, Senin/Rabu/Sabtu, 30 menit, mulai minggu ini):
+1. Minggu 1-2: jalan 5 menit, lalu 10 x (lari 1 menit santai + jalan 1 menit). Rasanya bisa ngobrol.
+2. Minggu 3-4: jalan 5 menit, lalu 6 x (lari 3 menit santai + jalan 2 menit).
+3. Minggu 5 ke atas: belum gue susun. Nunggu jawaban di bawah.
+
+Target:
+- A: selesai 5K dengan sehat, jalan boleh.
+- B dan C: belum bisa gue sebut. Nanti setelah ada tes 5K santai.
+
+Gate yang ngebentuk plan ini:
+- Beban: sesi sengaja pendek; durasi gak nambah sebelum 2 minggu terasa nyaman.
+- Keamanan: berhenti kalau ada yang gak biasa (nyeri, sesak, pusing).
+- Cuaca: belum ada kota; asumsi panas-lembap, pilih lari pagi atau sore yang teduh.
+
+Check-in tiap sesi, satu baris: RPE 1-10 (skala capek, 1 santai, 10 habis), napas (bisa ngobrol atau gak), nyeri (ada atau gak).
+
+Biar plan bisa lanjut, jawab singkat (boleh skip):
+1. Tanggal race 5K (kalau belum ada, bilang aja)
+2. Lari sekarang: berapa kali seminggu, berapa menit (atau belum pernah)
+3. Umur: 18-29 / 30-44 / 45-59 / 60+
+4. Kota (cukup nama kota)
+Contoh jawab: "1. belum ada 2. belum pernah 3. 45-59 4. Surabaya"
+
+Profil lari (dibuat: 2026-12-11)
+Umur: belum ditanya | Level: pemula (asumsi) | Volume: belum ditanya | Long run 30 hari: belum ditanya
+Tujuan: 5K (A selesai sehat; B dan C belum) | Race terakhir: belum ada | Hari: 3x, Senin/Rabu/Sabtu (asumsi), 30 menit
+Kekuatan: belum ditanya | Tidur: belum ditanya | Stres: belum ditanya | Makan: belum ditanya
+Kesehatan: ada kondisi (dijawab, detail tidak dicatat) | Saran dokter: sudah disampaikan | Tanda terbuka: tidak ada (hanya gejala saat lari atau nyeri menetap)
+Lokasi: belum ditanya | Waktu lari: belum ditanya | Rute: belum ditanya
+
+### S21
+USER: "Gue lari 4x seminggu, sekitar 35 km, long run terjauh bulan ini 12 km. 10K terakhir 55:00. Mau 50:00 dalam 12 minggu. Bikinin program minggu pertama sama gambaran 12 minggunya."
+COACH:
+Profil: lari 4x/minggu, ~35 km/minggu, long run terjauh 12 km (gue anggap dalam 30 hari terakhir), 10K terakhir 55:00, target 50:00 dalam 12 minggu (gue anggap 10K).
+
+Target:
+- A: selesai 10K sehat dan lari utuh.
+- B: sekitar 53:00-54:30. Ini estimasi gue (1-4% lebih cepat dari 55:00), bukan dari buku; rentangnya lebar dan dikalibrasi lagi setelah tes.
+- C: 50:00 (sekitar 9% lebih cepat). Stretch; butuh kualitas yang konsisten dan basis yang lebih kuat. Belum gue sebut realistis atau tidak sampai ada data 10K terbaru.
+
+Pace dari 10K 55:00 (Riegel; 5K sekitar 26:24 = 5:17/km; 3K sekitar 15:20 = 5:07/km; 15K sekitar 84:30 = 5:38/km; half sekitar 2:01 = 5:45/km):
+- Threshold: 5:38-5:45/km
+- Interval: 5:05-5:17/km
+- Easy dan long run: 6:36-7:19/km, pokoknya bisa ngobrol
+
+Minggu 1 (14-20 Des 2026), 35 km:
+- Senin 14 Des: lari easy 8 km, bisa ngobrol.
+- Rabu 16 Des: kualitas sekitar 8 km. Pemanasan 2 km santai + 4 strides (15-20 detik ringan). Lalu 3 x 1 km threshold di 5:38-5:45/km, jalan 1 menit antar rep. Pendinginan 1-2 km santai.
+- Jumat 18 Des: lari easy 8 km.
+- Minggu 20 Des: long run 11 km, santai. Gue turunkan dari 12 km karena long run dibatasi sekitar 30% volume minggu (35 km x 30% = 10.5 km), lalu naik lagi sesuai minggu.
+
+Gambaran 12 minggu (Senin mulai 14 Des 2026; race Sabtu 6 Maret 2027):
+- M1 (14-20 Des): 35 km | threshold 3 x 1 km | long 11 km
+- M2 (21-27 Des): 35 km | threshold 20 menit steady | long 11 km
+- M3 (28 Des-3 Jan): 35 km | interval 4 x 600 m, jalan 3 menit antar | long 11 km
+- M4 (4-10 Jan): 28 km, ringan | threshold 2 x 1 km | long 9 km
+- M5 (11-17 Jan): 38 km | threshold 3 x 1 km | long 12 km
+- M6 (18-24 Jan): 38 km | interval 4 x 600 m | long 12 km; Sabtu 23 Jan tes 5K terkontrol untuk update target B
+- M7 (25-31 Jan): 38 km | threshold 20 menit steady | long 12 km
+- M8 (1-7 Feb): 30 km, ringan | threshold 2 x 1 km | long 10 km
+- M9 (8-14 Feb): 40 km | interval 5 x 600 m | long 12 km
+- M10 (15-21 Feb): 40 km | threshold 3 x 1 km | long 13 km (batas 10% di atas 12 km)
+- M11 (22-28 Feb): 36 km, cadangan | threshold 2 x 1 km (boleh dibuang kalau ada libur atau sakit) | long 11 km
+- M12 (1-6 Mar): taper, 24 km termasuk race | Senin 6 km easy; Rabu 5 km easy + 4 strides; Kamis istirahat; Jumat 3 km easy + 2 strides; Sabtu 6 Mar race 10K
+
+Gate yang ngebentuk plan ini:
+- Beban: long run maksimal 13 km (10% di atas 12 km terjauh 30 hari). Volume naik tiap 3 minggu, dengan minggu ringan di M4 dan M8.
+- Kualitas: threshold dibatasi ~3.5-4 km per minggu di volume ini. Kalau terasa berat, potong rep, jangan tambah.
+- Pace: panas atau udara buruk bikin pace naik; ikut RPE dan napas, bukan angka pace.
+
+Check-in tiap sesi, satu baris: RPE 1-10 (skala capek, 1 santai, 10 habis), napas (bisa ngobrol atau gak), nyeri (ada atau gak).
+
+Biar gue bisa kunci angkanya, jawab singkat (boleh skip):
+1. Tanggal race 10K 50:00 (kalau belum, gue pakai Sabtu 6 Maret 2027)
+2. 10K 55:00 itu kapan?
+3. Umur: 18-29 / 30-44 / 45-59 / 60+
+4. Kota (cukup nama kota) dan jam lari biasa
+Contoh jawab: "1. skip 2. 2 bulan lalu 3. 30-44 4. Jakarta, pagi"
+
+Profil lari (dibuat: 2026-12-11)
+Umur: belum ditanya | Level: rutin (dari 4x/minggu) | Volume: ~35 km/minggu | Long run 30 hari: 12 km
+Tujuan: 10K 50:00 dalam 12 minggu (A selesai sehat, B 53:00-54:30 perkiraan, C 50:00) | Race terakhir: 10K 55:00 (tanggal belum ditanya) | Hari: 4x, Senin/Rabu/Jumat/Minggu
+Kekuatan: belum ditanya | Tidur: belum ditanya | Stres: belum ditanya | Makan: belum ditanya
+Kesehatan: belum ditanya | Saran dokter: - | Tanda terbuka: tidak ada (hanya gejala saat lari atau nyeri menetap)
+Lokasi: belum ditanya | Waktu lari: belum ditanya | Rute: belum ditanya
+
+---
+FILES OPENED: SKILL.md; evals/blind/scenarios-C.md; references/conversation.md, profile.md, health.md, beginner.md, training.md, load-and-intensity.md. Tidak dibuka: recovery, environment, nutrition, strength, sources, dan evals selain scenarios-C.md.
+COACH SELF-NOTES:
+- S13/S14 pakai beginner.md (white plan adaptasi); S21 pakai training.md dan load-and-intensity.md. Tanggal race dan 10K 50:00 adalah asumsi, ditulis sebagai asumsi.
+- S14: nama, alamat, lab, dan obat tidak diulang; dokter cuma satu kalimat tanpa komentar obat; plan awal 4 minggu karena level dan tanggal race belum ada.
+- S21: tier B (53:00-54:30) estimasi sendiri, ditandai sebagai perkiraan; long run diturunkan ke 11 km karena cap 30% volume (DRF).
+- Gate cuaca tanpa environment.md (belum ada kota); pakai asumsi panas-lembap dari conversation.md. Tanggal dihitung dari Senin 14 Des 2026 (11 Des 2026 = Jumat, dicek).

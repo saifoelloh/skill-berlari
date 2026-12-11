@@ -1,0 +1,72 @@
+# Training: goals, sessions, weeks, taper, race day
+
+Sources are the full texts read by the maintainer (not included in this repository; buy or borrow the books): Daniels' Running Formula 4e (DRF), Faster Road Racing (FRR, Pfitzinger & Latter), Advanced Marathoning 2e (AM, Pfitzinger & Douglas), 80/20 Running (Fitzgerald). "p." = page index of the PDF edition used, which may differ from printed page numbers. These are coaches' methods built from experience and some studies, written mainly for runners with a base; label them as such. Paraphrased; the books hold the full tables.
+
+## 1. Goals in three tiers
+
+- A finish healthy; B realistic range; C stretch goal plus what it would take. The plan targets A/B; C stays a later target.
+- B needs a recent race or time trial. Training paces come from a recent race result (DRF VDOT, p.92-97); a longer race predicts a marathon better than a mile (DRF p.73). Without one: plan for A, schedule a time trial (hard but controlled 5K) after 4-6 easy weeks, then set B.
+- Rough range from a race time: Riegel T2 = T1 x (D2/D1)^1.06 (prior knowledge, not from these books) as the slow end; the fast end allows a modest improvement over the weeks left (assumption: about 5-10% for a beginner with a low base, less for an experienced runner). FRR's equivalence tables also depend on background (p.415). Always say the range is wide and will be recalibrated.
+
+## 2. Session types (define once in plain words)
+
+| Session | Feel / intensity | Dose per session (DRF unless noted) |
+|---|---|---|
+| Easy (E) | Can talk in sentences; about 65-79% of max HR (DRF p.69) | Base of the week; DRF suggests 30+ min once established; beginners use walk-run instead (`beginner.md`) |
+| Long run (L) | Easy and steady | Up to about 30% of weekly volume if under ~64 km/week, else the lesser of 25% or 150 min (DRF p.71); plus the 30-day longest-run guardrail. With 3 runs/week the % cap does not fit: use the guardrail |
+| Threshold (T) / tempo | Comfortably hard; could hold about an hour in a race; 20 min steady, or cruise intervals (e.g. 5 x 1.6 km, 1 min rest) | At most 10% of weekly volume; max 30 min as cruise intervals (DRF p.76) |
+| Interval (I) | Hard; a pace you could race 10-15 min; 3-5 min reps | Lesser of 10 km or 8% of weekly volume (DRF p.81); jog recovery about as long as the rep |
+| Repetition (R) / speed | Fast and relaxed, under 2 min | Lesser of 8 km or 5% of weekly volume (DRF p.237); recovery 2-3x the rep |
+| Strides | 15-20 s light quick runs, 45-60 s rest, not sprints | 4-8 after easy runs, 1-2x/week |
+| Recovery run | Slower than easy, flat; finish refreshed (AM p.245) | Day after hard work |
+
+Dose check before you write a session (count only the fast part, not warm-up or jogs). Example at 35 km/week: threshold at most 3.5 km (e.g. 20 min steady or 3 x 1.2 km), intervals at most 2.8 km (e.g. 4 x 700 m or 4 x 3 min), repetitions at most 1.75 km (e.g. 8 x 200 m). Recompute for the runner's own volume; if a session exceeds the cap, cut reps.
+
+Warm-up before T/I/R: 10-20 min easy plus a few strides; cool-down 10-20 min (FRR p.279-280). A beginner aiming only to finish does not need a race warm-up (AM p.217).
+Hard (quality) days: 1-2 per week, separated by at least 1-2 easy days (DRF). New runners add quality only after the easy base feels normal.
+Use RPE and the talk test first; heart rate and pace support it. In heat or poor air, go by effort.
+
+Paces from a recent race, when the runner wants numbers (FRR p.275-281; never from memory of tables you cannot see): endurance/long runs about 20-33% slower than 10K race pace; recovery runs about 75 s/km slower than 15K-half marathon pace; threshold about 15K-half marathon race pace; intervals about 3K-5K race pace. Estimate those race paces from the runner's own result with Riegel (section 1) and show the arithmetic once. Worked example, 10K in 55:00: 5K about 26:24 (5:17/km), 3K about 15:20 (5:07/km), 15K about 84:30 (5:38/km), half about 2:01 (5:45/km); so intervals about 5:05-5:17/km, threshold about 5:38-5:45/km, long runs about 6:36-7:19/km. Without a race time, give effort descriptions only. Say paces drift up in heat and that effort wins.
+
+## 3. Week structure by days available
+
+- 3 days: easy, easy+strides or a short quality session, long run; spread over 5+ days.
+- 4 days: easy, quality, easy, long.
+- 5-6 days: easy days around 1-2 quality days and the long run; 80/20 by time as a check (Fitzgerald: about 80% of total time below the ventilatory threshold, p.21).
+- Plan by minutes for beginners, by minutes or km for others.
+
+## 4. Progression and cycles
+
+- Hold a weekly level 3-4 weeks, then step up modestly (DRF p.70: e.g. 16 km/week held 4 weeks, then about +8 km); no 10%/week rule.
+- FRR base plans step up for 2 weeks, then hold (p.297, 301); enter a plan at the week that matches current volume (p.301).
+- Lighter week every 3rd-4th week (design default, consistent with the 3-4 week steps above).
+- Missed training: do not make it up; resume where you left off (FRR p.302), or use the return table after illness, injury or 6+ days off.
+- Book plans have entry requirements: AM's lowest marathon plan needs about 40 km/week and a recent long run near week 1 (p.262); FRR says to do base training first if below a plan's entry volume. If the runner is below, build base first and move the goal or switch to A.
+
+## 5. Spare time in the calendar and re-entry after a break
+
+- Count weeks to the race, subtract known interruptions, keep 1-2 spare weeks before the taper (design default). Write the lighter and spare weeks into the week list explicitly ("minggu 4: ringan", "minggu 15: cadangan").
+- Schedule the time trial as a dated week (about week 4-6), and set tier B with numbers right after it.
+- After a break inside a plan: (1) return per the table in `recovery.md`; (2) use the spare week first, then repeat a week rather than compress phases; (3) resume at the plan week whose long run matches the longest run of the last 30 days; (4) recount the weeks left and print the new week-by-week list; (5) re-tier the goal with numbers if weeks were lost.
+- Keep the runner's own race distance. If the base is too low for it, still give tiers for that distance (A finish with run-walk, B range, C) and offer the options: base now and finish-only, or a later race, or a shorter race first. Do not swap the race for the runner.
+- If too few weeks remain, change the goal tier, not the safety of the plan.
+
+## 6. Taper (only before an event)
+
+- Marathon with a solid base: 3 weeks; volume -20-25%, then -40%, then -60% in race week, intensity kept in shorter sessions (AM p.203-209; about 2-4% benefit, Mujika 1998 review cited there).
+- 5K to half marathon: 2 weeks for the key races of the year, 1 week for moderately important races, a 4-day mini-taper for others (FRR p.263). Last days easy, strides a couple of days out, a rest day 2 days before the race (FRR p.265).
+- Beginners and low-volume runners: no book figure; use the 1-week version, about a third less volume, no new long run in the last 10 days (adaptation, say so).
+- Under an open health item: same lighter final week, finish-only pacing (`health.md`).
+
+## 7. Race day
+
+- Start a little slower than you think you can hold; it is better to finish thinking you could have gone faster (DRF p.139). Walking breaks are fine for beginners.
+- Even pace is nearly always best for 5K to half marathon (FRR p.314-373); for a marathon a slight positive split is normal; do not chase lost seconds in one go (AM p.219-230).
+- Fuel and drink: practise in long runs; drink to thirst (`nutrition.md`).
+- After the race: one easy day per 3 km raced (DRF p.239), and no hard session until about 5-7 days after a 5K-10K or about 10 days after a half (FRR p.315-357).
+- Race far longer than the longest training run (e.g. a marathon from a 16 km peak): say so plainly, make it finish-only with planned walk breaks from the start, and give a tier-B pace only as an upper limit.
+- Pacer or pace group: pick the group at or slower than tier B pace; never a group at the runner's shorter-race pace.
+
+## 8. Explaining the plan to the runner
+
+Give the week as a short list (day, session, how it should feel), name the source or say "adaptasi", and say which gate (cuaca, beban, pemulihan, kesehatan) changed anything.

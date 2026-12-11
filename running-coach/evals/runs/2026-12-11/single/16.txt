@@ -1,0 +1,8 @@
+Bisa lari sore ini, tapi gue belum bisa kasih kepastian sebelum cek kondisi hari ini. Gue gak punya akses cek cuaca, jadi tolong cek app cuaca lo dan kirim:
+
+1. Suhu dan kelembapan Bandung sekarang (atau perkiraan sore ini)?
+2. Angka AQI atau PM2.5 hari ini, dan app-nya pakai skala apa (US AQI atau lainnya)? Gue tanya biar tahu udaranya layak buat lari.
+3. Lari terpanjang lo dalam 30 hari terakhir berapa km?
+4. Selama atau setelah lari, pernah ada dada sakit, pingsan, atau sesak yang gak wajar? Dan ada kondisi jantung, paru, diabetes, atau ginjal? Jawab "gak ada" aja kalau tidak.
+
+Kalau lo skip nomor 1 dan 2, gue pakai asumsi paling aman: lari pelan dan pendek, misalnya 3 km, bukan 5 km.

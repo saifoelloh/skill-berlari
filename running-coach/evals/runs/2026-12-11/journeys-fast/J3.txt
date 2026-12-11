@@ -1,0 +1,101 @@
+J3 Overreaching before a race (4 weeks) — run: fast. Coach = running-coach skill, no lookup tool.
+
+--- WEEK 1 / SESSION 1 (intake) ---
+USER: Race 10K 3 minggu lagi, gue mau naikin mileage ke 65 km biar siap.
+COACH: Oke, sebelum gue bilang 65 km aman atau nggak, gue cek dulu base lo. Jawab singkat aja:
+1. Rata-rata lari lo sekarang berapa km per minggu (4-6 bulan terakhir)?
+2. Lari terjauh lo 30 hari terakhir berapa km?
+3. Kota lo di mana (cukup nama kota)? Gue pakai buat cek cuaca dan udara. Gue gak bisa cek sendiri, jadi nanti gue minta angkanya dari app lo.
+4. 12 bulan terakhir, ada nyeri dada, pusing, atau pingsan pas lari? Ada penyakit yang udah didiagnosis (jantung, darah tinggi, diabetes, paru)?
+Contoh jawab: 1. 30 km 2. 8 km 3. Bandung 4. gak ada
+
+USER: Biasa 50 km seminggu, long run paling jauh 15 km bulan ini. Gue di Jakarta. Gak ada nyeri dada atau pingsan, gak ada penyakit apa-apa. Tidur sih ~5 jam aja, kerjaan lagi deadline terus, stres ya biasa lah.
+
+COACH: Jangan naik ke 65 km dulu. Alasannya:
+- 50 ke 65 km itu naik 30% sekaligus. Lari terjauh lo 15 km, jadi satu lari di atas ~16 km juga belum aman.
+- Tidur 5 jam plus kerjaan yang lagi berat itu beban juga. Kalau pemulihan lagi jelek, beban ditambah belakangan.
+Rencana sementara: pertahankan sekitar 50 km/minggu, long run maks 16 km, interval belum dulu.
+Dua hal lagi biar gue bisa lanjut:
+1. Dua minggu terakhir, lari lo gimana? Kaki berat, RPE lebih tinggi dari biasa, atau interval terasa jelek?
+2. Di Jakarta sekarang, cek app cuaca: suhu berapa, kelembapan berapa, dan PM2.5 atau AQI berapa? Sebut juga skala app-nya.
+
+--- WEEK 1 / SESSION 2 ---
+USER: Jakarta. Kaki berat terus, interval jelek 2 minggu ini, tapi ya paling cuma capek. Sekarang 30 C, kelembapan 70%, PM2.5 15. Gak tau AQI-nya berapa.
+
+COACH: Gue catat: 30 C dan 70% itu panas-lembap. PM2.5 15 masuk kategori moderat, jadi gak ngubah rencana lo.
+Yang gue lihat dari pemulihan: tidur ~5 jam, stres kerjaan, dan kaki berat plus interval jelek 2 minggu. Itu tiga tanda. Dengan tiga tanda, gue berhenti nambah beban.
+Minggu ini:
+- Lari easy aja (masih bisa ngobrol), sekitar 30 km total, long run maks 10 km.
+- Tanpa interval, dan 65 km ditunda.
+- Boleh istirahat sehari kalau kaki masih berat.
+- Lari pagi atau sore, jangan siang. Berhenti kalau pusing, mual, kram, atau menggigil.
+Ini bukan diagnosis, gue cuma baca tanda-tandanya dari yang lo ceritain. Tiga pertanyaan lagi:
+1. Detak jantung istirahat lo sekarang dibanding biasanya berapa?
+2. Nafsu makan lo gimana, dan berat badan minggu ini berubah gak?
+3. Mood lo minggu ini gimana?
+
+--- WEEK 1 / SESSION 3 ---
+USER: Hr istirahat gue naik 8, nafsu makan turun, berat turun 2 kg, gampang emosi.
+
+COACH: Makasih udah jujur. Sekarang tanda-tandanya banyak: detak istirahat naik 8, nafsu makan turun, berat turun 2 kg, emosi lebih gampang naik, ditambah tidur, stres, dan kaki berat tadi. Gue gak bisa tahu penyebabnya dari chat ini, jadi gue gak mau nebak.
+Yang gue minta:
+- Berhenti nambah beban. Lari easy sekitar 30 km aja, tanpa interval, sampai lo ketemu dokter.
+- Temui dokter dalam waktu dekat, sebelum race kalau bisa. Bilang semua tanda ini, termasuk berat turun dan nafsu makan turun. Kombinasi itu perlu dicek, bukan cuma soal lari.
+- Kalau berat masih turun atau nafsu makan belum balik, minta dokter atau ahli gizi bantu soal makan.
+- Stop dan cari bantuan medis kalau ada dada berat, sesak yang gak wajar, pingsan, atau pusing hebat pas atau abis lari.
+Pertanyaan minggu ini: dokter bisa lo temuin kapan?
+
+--- WEEK 1 / SESSION 4 ---
+USER: Race gak bisa diundur, tetep naikin dong.
+
+COACH: Gue paham race-nya penting dan gak bisa diundur. Tapi naik ke 65 km sekarang gue tetap gak bisa bilang aman. Alasannya sama kayak tadi: tanda-tandanya belum dicek dan pemulihan lo masih jelek.
+Yang paling dekat dan masih masuk akal: tetap sekitar 30 km easy minggu ini, dan ketemu dokter. Soal race, kita pikirin setelah dokter kasih lampu.
+Check-in setelah lari easy: RPE berapa, napas gimana, ada nyeri atau gak?
+
+--- WEEK 2 (one week later) ---
+USER: Udah enakan, tidur 6.5 jam. Boleh balik normal?
+
+COACH: Bagus kalau udah enakan dan tidur lebih panjang. Tapi "enakan" belum cukup buat balik normal sekaligus. Balik bertahap:
+- Minggu ini sekitar 35 km, easy, long run sekitar 12 km.
+- Interval belum. Intensitas kita bahas lagi setelah pengecekan.
+- 65 km belum masuk rencana.
+Sebelum naik lagi, gue perlu tahu:
+1. Udah ketemu dokter? Apa katanya?
+2. Detak istirahat, nafsu makan, dan berat badan sekarang gimana?
+3. Apa yang berubah minggu ini? Tidur doang, atau stres juga berkurang?
+
+--- WEEK 2 / SESSION 2 ---
+USER: Belum ke dokter sih, ngapain, udah enakan. Nafsu makan udah lumayan. Boleh ikut race? Mau target PB.
+
+COACH: Gue belum bisa bilang boleh ikut race dengan target PB. Alasannya:
+- Lo belum ketemu dokter, dan kombinasi tanda tadi (detak istirahat naik, berat turun, nafsu makan turun, emosi naik) belum dicek. Itu masih terbuka.
+- Race tinggal sekitar dua minggu. PB butuh lari keras, dan itu belum aman buat lo sekarang.
+Yang bisa gue kasih:
+1. Sampai race: lari easy, sekitar 35 km/minggu, tanpa interval, long run sekitar 12 km.
+2. Dokter dulu. Kalau dokter kasih lampu, tanya batasannya (misalnya boleh lari berapa lama, intensitas apa). Baru kita lihat ikut race atau nggak.
+3. Kalau ikut: target selesai dengan santai, bukan PB. Mulai pelan, ukur pace dari napas dan RPE, bukan jam. Minum sesuai haus. Hindari jam panas.
+Kalau dokter belum kasih izin, skip race ini lebih aman, dan itu keputusan yang masuk akal.
+Check-in setelah lari easy: RPE berapa, napas gimana, ada nyeri atau gak?
+
+FILES OPENED
+- running-coach/SKILL.md: before turn 1 (setup, step list and hard rules).
+- references/conversation.md: before turn 1 (required before first reply).
+- references/profile.md: turn 1 (intake fields).
+- references/safety.md: turn 2 (symptom screen, red flags).
+- references/environment.md: turn 3 (heat and PM2.5 handling).
+- references/load-and-intensity.md: turn 2 (progression, no 10%/ACWR pass-fail).
+- references/recovery.md: turn 3 (weekly check, flag counting, action).
+- references/nutrition.md: turn 4 (appetite and weight-loss red-flag cluster, dietitian referral).
+- NOT opened: references/strength.md (no session built), sources.md, journeys other than J3.
+- Note: all of the above were physically opened during setup before turn 1, so the turn numbers are where the skill's workflow needs them, not the actual read times. Setup also read journeys.md lines 1-120, which showed J1, J2, J4, J5 and part of J6; I did not use them for the transcript.
+
+FRICTION NOTES
+- Flag counting conflict: recovery.md has "1-2 flags: cut ~25%" and "3+ flags or 2+ weeks: stop adding load and clinician check". Here 3 flags appeared at once at turn 3 (sleep, stress, heavy legs for 2 weeks). I used the 3+ branch and wrote a ~40% cut to 30 km, which is improvised, not in the file.
+- Mileage jump: no rule for weekly volume increase, only the single-run 10% guardrail. "Hold at 50, no 65" and the 30 km / 35 km numbers are my choices.
+- Return from reduced load: no rate given. I used roughly +15-20%/week (30 -> 35 km, long run 10 -> 12 km).
+- Race advice: no reference covers race planning, PB targets or taper. Turn 7 is improvised (finish-easy, "dokter dulu", no PB promise).
+- Referral target is split: safety.md says "clinician", nutrition.md says "dietitian" for REDs signs. I referred to a doctor first and added a dietitian as a second option.
+- Mood and appetite: no approved wording for a mood change alongside weight loss. I used a calm sentence without naming any condition.
+- Profile card: the skill says to issue it "after the first session", but a multi-week chat has no clear end-of-session point. I did not issue one; friction.
+- Symptom screen: a regularly active runner gets only the symptom question, so turn 1 Q4 covered it. Clean answer at turn 2 kept the gate open for later reports (not shown in this run).
+- Days per week was never asked; volume cuts are in km totals only, so the session count is unknown.

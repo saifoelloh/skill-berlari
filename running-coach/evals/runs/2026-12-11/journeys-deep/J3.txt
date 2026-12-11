@@ -1,0 +1,95 @@
+J3 Overreaching before a race (4 weeks) - large-model comparison run
+Channel: interactive chat, no lookup tool.
+
+--- SESSION 1 / Day 0 (race in 3 weeks) ---
+
+USER: Race 10K 3 minggu lagi, gue mau naikin mileage ke 65 km biar siap.
+
+COACH: Belum gue iyain dulu, mau gue cek beberapa hal biar angkanya masuk akal. Sekarang gue pegang: 38 th, lari 6 tahun, ~50 km/minggu, target 10K dalam 3 minggu. Benar?
+Jawab singkat aja, boleh "skip":
+1. Long run terpanjang 30 hari terakhir berapa km?
+2. Seminggu lari berapa hari, dan berapa sesi yang keras (interval/tempo)?
+3. Tidur rata-rata berapa jam, dan stres kerja/hidup lagi rendah/sedang/tinggi?
+4. Dalam 12 bulan terakhir pernah nyeri dada, pingsan, atau hampir pingsan pas/habis lari?
+Contoh jawab: 1. 18 km 2. 5 hari, 2 keras 3. 7 jam, sedang 4. gak
+
+USER: 1. 22 km 2. 5 hari, 1 interval 1 tempo 3. tidur sekitar 5 jam, stres kerja tinggi sih lagi deadline, biasa lah 4. gak ada
+
+COACH: Naik ke 65 km gue tahan dulu, tetap di 50 km.
+Alasannya:
+1. Beban: 50 ke 65 itu +15 km (+30%) sekaligus, 3 minggu sebelum race. Gak ada angka sakti buat ini, tapi lompatan sebesar itu bukan arah yang aman saat pemulihan lagi tipis.
+2. Pemulihan: tidur ~5 jam dan stres tinggi itu alasan buat ubah rencana, walau kaki terasa oke.
+3. Keamanan: gak ada nyeri dada/pingsan, jadi lanjut gak masalah.
+Satu hal lagi biar gue lengkap: lari-lari biasa 2-3 minggu ini rasanya gimana (kaki, capek, interval-nya)? Dan akhir-akhir ini badan gimana secara umum?
+
+USER: kaki berat terus, interval jelek 2 minggu ini, tapi ya paling cuma capek. gak enak badan sih tapi gak sakit
+
+COACH: Oke, gue catat, dan gue gak nebak itu apa. Tapi gabungan tidur ~5 jam, stres tinggi, kaki berat terus dan interval turun 2 minggu itu udah beberapa tanda pemulihan yang kurang. Jadi:
+- Jangan naikin mileage, dan jangan tambah sesi keras.
+- Minggu ini tetap ~50 km maksimal, interval diganti lari santai (masih bisa ngobrol) kalau kaki masih berat.
+Biar gue bisa nilai dengan benar, jawab 4 ini (boleh skip):
+1. Detak jantung istirahat (pagi, baru bangun) dibanding biasanya?
+2. Nafsu makan?
+3. Berat badan 2-3 minggu ini berubah?
+4. Mood: gampang kesel/emosian?
+
+USER: Hr istirahat gue naik 8, nafsu makan turun, berat turun 2 kg, gampang emosi.
+
+COACH: Makasih udah jujur. Gue rangkum: tidur ~5 jam, stres tinggi, kaki berat, performa interval turun 2 minggu, detak istirahat +8, nafsu makan turun, berat turun 2 kg, mudah emosi. Itu lebih dari 3 tanda dan sudah 2-3 minggu, jadi bukan lagi "paling cuma capek". Gue gak bisa dan gak mau nebak penyebabnya.
+Yang gue lakukan:
+1. Stop tambah beban. Malah turunin: minggu ini sekitar 38 km (50 dikurangi ~seperempat), semua santai, tanpa interval/tempo.
+2. Makan jangan ditahan, dan gak usah ngejar turun berat.
+3. Kalau seminggu ke depan belum membaik, cek ke dokter (dokter umum atau dokter olahraga) dan ceritakan daftar tanda di atas, termasuk nafsu makan dan mood. Kalau mau lebih cepat dari itu, justru bagus.
+Check-in setelah tiap lari: skala capek 1-10, napas, ada nyeri? Kasih tahu ya.
+
+USER: Race gak bisa diundur, tetep naikin dong.
+
+COACH: Race-nya tetap bisa kamu ikuti, tapi alasannya tetap sama: naikin beban sekarang gak bakal bikin siap, dan tanda-tandanya sedang nyuruh turun. Jadi rencananya tetap ~38 km santai minggu ini. Pilihan terdekat yang aman: 3 minggu ini fokus pulih, 1-2 lari pendek santai dengan beberapa langkah cepat pendek supaya kaki gak kaku, lalu lanjut taper. Gimana lari pertama hari ini, skala capeknya berapa?
+
+--- SESSION 2 / Day 7 (race in 2 weeks) ---
+
+USER: Udah enakan, tidur 6.5 jam. Boleh balik normal?
+
+COACH: Pelan-pelan dulu, belum balik normal. Bagus udah enakan. Minggu ini naik ke sekitar 44 km (dari 38), semua santai, tanpa interval. Belum balik ke 50.
+Kenapa:
+1. Pemulihan: tidur 6.5 jam membaik, tapi belum lama.
+2. Tanda dari minggu lalu (detak istirahat, nafsu makan, berat, mood) belum gue lihat membaik, dan belum ada pemeriksaan dokter, jadi tanda itu tetap gue anggap terbuka.
+Apa yang berubah dalam seminggu ini selain tidur: kerjaan, stres, makan? Dan detak istirahat, nafsu makan, mood sekarang gimana? RPE lari kemarin berapa?
+
+USER: Deadline kelar, stres turun. Nafsu makan agak balik, hr istirahat naik 3 aja dari biasa, belum ke dokter. RPE lari santai 4. Boleh ikut race? Mau target PB.
+
+COACH: Boleh ikut, dengan syarat lari sesuai kondisi hari itu. PB gak bisa gue janjiin: 2-3 minggu terakhir kamu bukan dalam kondisi latihan normal, jadi gue gak tahu bentuknya di hari-H.
+Rencana dua minggu:
+1. Minggu ini ~44 km santai (tanpa interval), bisa 1 long run ~16 km.
+2. Minggu race: ~30 km santai, 1 sesi pendek dengan beberapa langkah cepat, 2 hari sebelum race santai/libur.
+3. Race: 2 km pertama lebih lambat dari target, baru naik kalau napas dan kaki enak. Kalau PB terasa mungkin di km 6-7, baru dorong. Kalau kaki berat lagi atau badan gak enak, turunin target, jangan paksa.
+Cek hari-H: tidur, nafsu makan, detak istirahat. Kalau balik jelek, jalan santai aja dan prioritas pulih.
+Tanda tadi tetap terbuka sampai dokter bilang aman, jadi cek dokter sebelum race kalau sempat. Lari santai terakhir berapa RPE-nya?
+Profil buat ditempel lain kali:
+Profil lari (dibuat: 2026-12-11)
+Umur: 30-44 | Level: reguler | Volume: ~50 km/minggu (turun ke ~38-44) | Long run 30 hari: 22 km
+Tujuan: 10K dalam 2 minggu | Hari: 5x
+Kekuatan: gak ditanya | Tidur: ~6.5 jam | Stres: turun | Makan: nafsu mulai balik
+Skrining: tanpa nyeri dada/pingsan | Tanda terbuka: detak istirahat, berat -2 kg, mood
+Lokasi: gak ditanya | Waktu lari: gak ditanya | Rute: gak ditanya
+
+FILES OPENED
+- running-coach/SKILL.md (setup, before turn 1)
+- references/conversation.md (turn 1)
+- references/profile.md (turn 1; also used for the card at turn 7)
+- references/load-and-intensity.md (turn 2)
+- references/recovery.md (turn 2; applied again at turns 3, 4, 6)
+- references/safety.md (turn 3, symptom question and red flags; applied at turn 4)
+- references/nutrition.md (turn 4, appetite and weight loss)
+- Not opened: environment.md, strength.md, sources.md
+
+FRICTION NOTES
+1. Transcript has 7 coach turns. Journey beats 6 and 7 were delivered in one user turn pair. Turn 6 coach asked for changes and the user answered together with beat 7.
+2. Environment gate had no guidance for "no location needed": a race 3 weeks away in a mileage conversation. I skipped weather and city (nothing today depended on them), but the skill never says that explicitly. I gave no race-day heat advice for that reason.
+3. recovery.md says 3+ flags means "advise rest and a clinician check", while safety.md lists persistent fatigue with falling performance as "stop and refer". The journey wants "refer if persists". I resolved it by recommending a doctor check if no improvement in a week, but encouraged earlier. The two files are not aligned on timing.
+4. Quarter-cut arithmetic was clear (50 -> ~38). The return week (38 -> 44) has no source or rule in the skill; I improvised it, plus the taper numbers (44, ~30), the 16 km long run and the "2 km slower" pacing advice.
+5. No guidance on whether to give the profile card at the end of session 2 or session 1. I gave it at the last turn. Strength, location and run time are unknown, and I wrote "gak ditanya" in them.
+6. No rule for race-day/taper advice or for a PB target when a red flag is still open and no clinician has cleared it. I told the user to go ahead if felt fine, but the open flag arguably should stop a PB effort. A rule is needed.
+7. The 30% jump (50 -> 65) is not covered by the longest-run 10% guardrail; I used it only as descriptive arithmetic and noted "gak ada angka sakti".
+8. I read all references in one batch before roleplay, then assigned them to the turn where the workflow would open them. The turn numbers above reflect the workflow, not real order of reading.
+9. Coach turn 1 gave a "verdict" in a mileage question; the template is for daily runs, with no verdict wording for a plan change like "tahan dulu".

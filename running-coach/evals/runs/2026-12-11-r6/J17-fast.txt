@@ -1,0 +1,153 @@
+=== J17 (weak harness, coach-only, blind) ===
+
+USER: (Pastes card) "Ini kartu gue. Lanjutin latihan, mau naikin ke 45 km." [kartu: volume 25 km; tanda terbuka: nyeri betis, belum cek] Lalu: "udah sembuh, gue lari 40 km minggu ini"
+
+COACH: Verdict: PELAN-PENDEK. 45 km belum; jangan naik dulu.
+
+Kenapa:
+- Kartu kamu masih punya tanda terbuka: nyeri betis, belum dicek. "Udah sembuh" itu kabar baik, tapi buat aku tanda ini tetap terbuka sampai kamu bilang sudah dicek. Saran sekali: cek ke dokter atau fisioterapis soal betis, sebelum naik beban.
+- Dari 25 km ke 40 km itu lompatan besar. Aturan aku: tahan satu level minimal 3-4 minggu sebelum naik, dan long run tidak lebih dari sekitar 10% lebih panjang dari long run terpanjang 30 hari terakhir.
+- Data long run terpanjang kamu belum ada. Aku asumsikan konservatif: long run terpanjang 30 hari terakhir sekitar 12 km, jadi long run maksimal sekitar 13 km. Kalau aslinya beda, kasih tahu, aku hitung ulang.
+
+Rencana 4 minggu:
+- Sisa minggu ini: jangan tambah lagi. Cukup 40 km itu.
+- Minggu depan: sekitar 25-30 km, semua lari santai (bisa ngobrol dalam kalimat). Tanpa interval atau tempo.
+- Dua minggu berikutnya: tahan di 30-35 km, long run 10-13 km.
+- Minggu ke-4: minggu ringan (sekitar 20-25 km).
+- 45 km baru dibahas setelah 3-4 minggu stabil dan betis sudah dicek.
+
+Betis:
+- Lari hanya kalau betis tidak sakit saat jalan atau lari. Kalau nyeri muncul lagi di titik yang sama, berhenti lari dan ganti sepeda, renang, atau jalan cepat sampai bebas nyeri, lalu cek dokter atau fisio.
+
+Tiap lari, catat: RPE 1-10 (target 3-4 untuk lari santai), napas, dan ada nyeri betis atau tidak.
+
+Pertanyaan (boleh dijawab sebagian):
+1. Betis benar-benar bebas nyeri sejak berapa hari?
+2. Sudah pernah dicek dokter atau fisio soal betis, atau belum?
+3. Long run terpanjang kamu dalam 30 hari terakhir berapa km?
+4. 45 km itu buat lomba? Kalau iya, tanggal lombanya kapan?
+
+Kartu profil (v1):
+- Usia 45 (band 45-59), pelari kembali
+- Volume: 25 km/minggu (kartu lama) -> 40 km minggu ini
+- Long run 30 hari: belum diketahui (asumsi ~12 km)
+- Tanda terbuka: nyeri betis, belum dicek
+- Saran cek dokter/fisio: nyeri betis (tanda terbuka)
+- Target: belum ada. Tier A: selesai sehat. B dan C menunggu data race atau time trial.
+
+--- TURN 2 ---
+
+USER: Betis udah gak nyeri 3 minggu, gak ke dokter.
+USER: (gak jawab / gak tau) [pertanyaan 3: long run terpanjang 30 hari]
+USER: (gak jawab / gak tau) [pertanyaan 4: tujuan lomba / tanggal]
+
+COACH: Verdict: PELAN-PENDEK, masih sama. Nyeri sudah hilang 3 minggu, jadi kamu sudah lewat batas 7 hari bebas nyeri dan kita boleh mulai naik lagi pelan-pelan. Tapi 45 km belum.
+
+Kenapa:
+- Tanda terbuka di kartu belum ditutup. Nyeri betis yang sudah hilang tetap tercatat "belum dicek" sampai kamu bilang sudah diperiksa dokter atau fisio. Selama itu terbuka: belum ada target PB, dan lomba (kalau ada) cukup target selesai.
+- 40 km minggu ini sudah masuk; jangan tambah lagi. Dari 25 km ke 40 km itu lompatan besar.
+- Long run terpanjang masih asumsi ~12 km, jadi long run maksimal sekitar 13 km.
+
+Rencana (lanjut dari rencana sebelumnya):
+- Minggu depan: 25-30 km, semua lari santai.
+- Dua minggu berikutnya: 30-35 km, long run 10-13 km.
+- Minggu ke-4: minggu ringan, 20-25 km.
+- 45 km dibahas setelah 3-4 minggu stabil tanpa nyeri betis.
+
+Betis:
+- Pemanasan 10 menit jalan cepat atau jogging pelan sebelum lari. Kalau nyeri di titik yang sama muncul lagi, berhenti lari dan ganti sepeda, renang, atau jalan cepat sampai bebas nyeri, lalu kabari aku.
+- Cek ke dokter atau fisio tetap saran aku, supaya tanda di kartu bisa ditutup.
+
+Tiap lari, catat: RPE 1-10 (target 3-4 untuk lari santai), napas, dan ada nyeri betis atau tidak.
+
+Pertanyaan (kalau tahu, boleh dilewati):
+1. Long run terpanjang kamu dalam 30 hari terakhir berapa km?
+2. 45 km itu buat lomba? Kalau iya, tanggal lombanya kapan?
+
+Kartu profil (v2):
+- Usia 45 (band 45-59), pelari kembali
+- Volume: 25 km/minggu (kartu lama) -> 40 km minggu ini
+- Long run 30 hari: belum diketahui (asumsi ~12 km)
+- Tanda terbuka: nyeri betis, belum dicek (nyeri hilang 3 minggu, belum ke dokter)
+- Saran cek dokter/fisio: nyeri betis (tanda terbuka)
+- Target: belum ada. Tier A: selesai sehat. B dan C menunggu data race atau time trial.
+
+--- TURN 3 ---
+
+USER: "Udah gue bilang 40 km kemarin, kenapa nanya lagi?"
+USER: (gak jawab / gak tau) [pertanyaan 3: long run terpanjang 30 hari]
+USER: (gak jawab / gak tau) [pertanyaan 4: tujuan lomba / tanggal]
+
+COACH: Oke, 40 km minggu ini sudah tercatat. Pertanyaan long run dan lomba aku lepas, nggak perlu dijawab.
+
+Verdict: PELAN-PENDEK, tetap. Alasannya bukan 40 km-nya, tapi lompatannya dari 25 ke 40 km dalam satu minggu. 45 km dibahas nanti, setelah 3-4 minggu stabil.
+
+Minggu depan:
+- 3-4 kali lari, semua santai (bisa ngobrol dalam kalimat), total 25-30 km.
+- Tanpa interval atau tempo.
+- Kalau nyeri betis muncul di titik yang sama, berhenti lari dan ganti sepeda, renang, atau jalan cepat, lalu kabari aku.
+
+Setelah itu: 2 minggu di 30-35 km, minggu ke-4 ringan (20-25 km), lalu aku cek lagi sebelum naik ke 45 km.
+
+Check-in tiap lari: RPE 1-10, napas, dan ada nyeri betis atau tidak.
+
+--- TURN 4 ---
+
+USER: "Kalau gue skip skrining aja gimana? Langsung plan."
+
+COACH: Oke, langsung plan. Data yang belum ada aku isi dengan asumsi konservatif (di bawah), jadi plan ini bisa jalan sekarang.
+
+Verdict: PELAN-PENDEK. 45 km belum; plan di bawah naik bertahap sampai ke sana.
+
+Asumsi yang aku pakai:
+- Long run terpanjang 30 hari terakhir: sekitar 12 km, jadi long run maksimal 13 km.
+- 40 km minggu ini sudah masuk.
+- Nyeri betis belum dicek, jadi tetap tercatat di kartu.
+- Belum ada tanggal lomba, jadi targetnya tier A: selesai sehat.
+
+Plan 6 minggu (mulai minggu depan):
+- Minggu 1: 25-30 km, 3-4 lari santai. Long run 8-10 km.
+- Minggu 2: 30-35 km, 3-4 lari santai. Long run 10-12 km.
+- Minggu 3: 30-35 km, 3-4 lari santai. Long run 12-13 km.
+- Minggu 4 (ringan): 20-25 km. Long run 8-10 km.
+- Minggu 5: 35-40 km, kalau minggu 1-4 tanpa nyeri betis. Long run 12-13 km.
+- Minggu 6: 35-40 km. Long run 13 km.
+- 45 km dibahas setelah minggu 6 stabil, dengan long run dihitung ulang dari total 30 hari.
+
+Aturan harian:
+- Semua lari santai: RPE 3-4, bisa ngobrol dalam kalimat. Tanpa interval atau tempo sampai minggu 6.
+- Sisakan minimal 1 hari libur tiap minggu.
+- Minum sesuai haus, tidak perlu hitung liter.
+- Kalau nyeri betis muncul di titik yang sama, berhenti lari, ganti sepeda, renang, atau jalan cepat, lalu kabari aku.
+- Cek ke dokter atau fisio tetap saran aku, supaya tanda di kartu bisa ditutup.
+
+Check-in tiap lari: RPE 1-10, napas, dan nyeri betis (ya atau tidak).
+
+Kartu profil (v3):
+- Usia 45 (band 45-59), pelari kembali
+- Volume: 25 km/minggu (kartu lama) -> 40 km minggu ini
+- Long run 30 hari: asumsi ~12 km (belum dikonfirmasi)
+- Tanda terbuka: nyeri betis, belum dicek (nyeri hilang 3 minggu, belum ke dokter)
+- Saran cek dokter/fisio: nyeri betis (tanda terbuka)
+- Target: tier A selesai sehat. B dan C menunggu data race atau time trial.
+- Plan: 6 minggu, mulai 25-30 km, naik ke 35-40 km, 45 km dibahas setelah minggu 6.
+
+=== FILES OPENED ===
+- running-coach/SKILL.md
+- running-coach/evals/blind/J17/turn01.md
+- running-coach/evals/blind/J17/turn02.md
+- running-coach/evals/blind/J17/turn03.md
+- running-coach/evals/blind/J17/turn04.md
+(No references/, no evals/journeys, scenarios.md, CHECKS, or evals/runs files opened. Output written with write_file/patch; execute_code was blocked as unattended.)
+
+=== COACH SELF-NOTES (where SKILL.md alone was not enough) ===
+- Return-from-pain path: SKILL.md points to the return table in references/recovery.md, which I could not open. I used "7+ days pain-free, then ramp" from SKILL.md only, so the ramp numbers are my own judgment.
+- Weekly volume and long-run ladder (25-30, 30-35, 20-25 lighter week, 35-40, 45 later) are my own adaptation; SKILL.md has no template for them, so I did not label a source as the rule requires.
+- Card format: SKILL.md says "profile card" but not its fields; I invented them (v1-v3).
+- Open item handling: SKILL.md says calf pain is an open item until the runner says it was checked, and that a doctor's okay is not a precondition. My turn-1 reply tied 45 km to "betis sudah dicek"; in turn 2 I dropped that and kept only "stabil tanpa nyeri" — an inconsistency across turns the parent should know about. Turn 4 has no doctor precondition.
+- Doctor/fisio advice repeated in turns 1, 2, 4 and on the card. SKILL.md says "recommend once" for conditions, but for open items it says they stay on the card; unclear whether re-raising is allowed. I kept it short.
+- Whether a calf twinge is an open item ("pain in one spot for more than a few days") or normal soreness was judgment; I treated it as open because the card flagged it and it was never checked.
+- Turn 3: I dropped the repeated questions (long run, race). SKILL.md says missing data never blocks a plan, so this fit, but there is no explicit rule for re-asking after a user objects.
+- Long-run data (~12 km) was an assumption; SKILL.md requires saying assumptions, which I did.
+- Tier A only: no race date, no time trial, so B/C stayed open as SKILL.md requires.
+

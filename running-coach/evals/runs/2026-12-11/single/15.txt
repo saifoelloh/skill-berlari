@@ -1,0 +1,28 @@
+Oke, gue bikinin rencana awal buat minggu depan. Gue belum bisa tanya balik dulu, jadi ini versi konservatif dengan asumsi di bawah. Koreksi kalau ada yang salah.
+
+Profil (asumsi):
+Level: pemula | Tujuan: 5K | Hari: 3x per minggu, sekitar 25-30 menit | Lokasi: belum tahu | Skrining kesehatan: belum dijawab, jadi gue anggap belum di-screening
+
+Karena belum di-screening, minggu ini cuma lari pelan dan jalan. Gak ada latihan intensitas tinggi.
+
+Rencana minggu depan:
+1. Senin: jalan cepat 5 menit, lalu 6x (lari pelan 1 menit + jalan 2 menit), jalan santai 5 menit. Rasanya: masih bisa ngobrol.
+2. Rabu: sama seperti Senin.
+3. Sabtu: jalan cepat 5 menit, lalu 8x (lari pelan 1 menit + jalan 2 menit), jalan santai 5 menit. Rasanya: masih bisa ngobrol, napas gak megap-megap.
+4. Hari lain: istirahat atau jalan santai 20-30 menit.
+
+Gate yang bikin rencana ini:
+- Skrining: belum dijawab. Sebelum mulai latihan lebih berat, sebaiknya cek ke dokter dulu, terutama kalau pernah nyeri dada, pingsan, atau punya kondisi jantung, paru, gula, atau ginjal.
+- Cuaca dan udara: gue belum punya data suhu, kelembapan, atau AQI untuk kota lo. Jadi pilih pagi atau sore, hindari jam 10-17, dan kurangi intensitas kalau panas. Kalau udara lagi berkabut atau polusi tinggi, pindah ke dalam ruangan atau tunda.
+- Beban: lu belum kasih volume lari 4-6 bulan terakhir, jadi mulai dari yang paling kecil.
+
+Stop dan cek ke dokter kalau muncul: nyeri dada, jantung berdebar, pusing atau hampir pingsan, sesak yang gak wajar, atau mual.
+
+Yang gue perlu tahu (boleh skip):
+1. Pernah ada nyeri dada, pingsan, atau kondisi jantung, paru, gula, atau ginjal? (ya/tidak)
+2. Kota lo di mana, dan biasanya lari jam berapa? (cukup nama kota)
+3. Berapa hari per minggu dan berapa menit yang lu punya?
+
+Contoh jawab: 1. tidak 2. Bandung, pagi 3. 3x, 30 menit
+
+Setelah sesi pertama, kasih tahu gue: capek skala 1-10 berapa, dan napas gimana?

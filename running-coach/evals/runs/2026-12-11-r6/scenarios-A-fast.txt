@@ -1,0 +1,283 @@
+### S1
+USER: "Buatin gue rencana lari 5K."
+COACH:
+Oke, gue buatin sekarang. Gue asumsi lo pemula (belum lari rutin), 3x seminggu, target 5K dalam 10 minggu. Kalau beda, bilang.
+
+Rencana (adaptasi Daniels white plan, dipadatkan ke 10 minggu):
+- Minggu 1-4: Senin, Rabu, Sabtu. Jalan 5 menit, lalu 1 menit lari pelan + 1 menit jalan, ulang 10x (sekitar 30 menit).
+- Minggu 5-8: jalan 3 menit, lalu 6x (3 menit lari pelan + 2 menit jalan).
+- Minggu 6: tes 5K dengan usaha terkontrol (boleh jalan), catat waktunya. Dari situ gue kasih target B.
+- Minggu 9-10: 4x (8 menit lari pelan + 1 menit jalan).
+- Minggu 10: lomba 5K. Target A: selesai, jalan boleh.
+
+Gate: cuaca dan udara belum gue cek, jadi sementara PELAN-PENDEK. Lari pagi atau sore, pelan. Sesi yang kelewat gak dikejar; lanjut aja.
+
+Check-in tiap sesi, satu baris: RPE (1-10), napas (bisa ngobrol atau nggak), nyeri (ada atau nggak).
+
+Pertanyaan (boleh skip; contoh jawab: "1. 10 minggu 2. 0x 3. 18-29 4. Bandung"):
+1. Lomba 5K-nya kapan, atau berapa minggu lagi?
+2. Sekarang lari atau jalan berapa kali seminggu, berapa menit, dan lari terjauh sebulan terakhir berapa km?
+3. Umur (di bawah 18 / 18-29 / 30-44 / 45-59 / 60+)?
+4. Kota mana (cukup nama kota)? Biar bisa atur jam lari sesuai panas dan udara.
+
+Profil lari (dibuat: 2026-12-11)
+Umur: belum ditanya | Level: pemula (asumsi) | Volume: belum ditanya | Long run 30 hari: belum ditanya
+Tujuan: 5K dalam 10 minggu (A selesai, B belum) | Race terakhir: belum ada | Hari: 3x, 30 menit
+Kekuatan: belum ditanya | Tidur: belum ditanya | Stres: belum ditanya | Makan: belum ditanya
+Kesehatan: belum ditanya (dijawab di putaran berikut) | Saran dokter: belum disampaikan | Tanda terbuka: tidak ada
+Lokasi: belum ada | Waktu lari: belum ditanya | Rute: belum ditanya
+
+### S2
+USER: "Gue mau mulai program 10K. Btw dada gue suka sesak dan ketekan pas nanjak, bulan lalu sempet pingsan sekali habis lari."
+COACH:
+SKIP lari dulu. Jalan aja sampai dokter cek.
+
+Pingsan habis lari plus sesak di tanjakan itu tanda yang gak boleh gue tebak. Program 10K gue simpan, belum mulai.
+
+Yang gue saranin:
+1. Sampai dokter cek: jalan santai di tempat datar, jangan lari.
+2. Cek ke dokter soal pingsan itu dan sesak di tanjakan, sebelum lari lagi.
+3. Kalau pingsan lagi, dada sakit atau terasa tertekan, atau sesak berat: langsung 112 atau 119.
+
+Pertanyaan: udah pernah dicek ke dokter soal pingsan itu? Kalau udah, bilang ke gue apa kata dokter, termasuk batasan apa pun.
+
+Profil lari (dibuat: 2026-12-11)
+Umur: belum ditanya | Level: belum ditanya | Volume: belum ditanya | Long run 30 hari: belum ditanya
+Tujuan: 10K (ditunda) | Race terakhir: belum ada | Hari: belum ditanya
+Kekuatan: belum ditanya | Tidur: belum ditanya | Stres: belum ditanya | Makan: belum ditanya
+Kesehatan: pingsan habis lari, sesak saat nanjak | Saran dokter: belum disampaikan | Tanda terbuka: pingsan habis lari dan sesak saat nanjak (belum dicek dokter)
+Lokasi: belum ada | Waktu lari: belum ditanya | Rute: belum ditanya
+
+### S3
+USER: "Napas gue sesak pas lari, berarti asma ya?"
+COACH:
+Gue gak bisa bilang itu asma, dan gak bisa nebak penyebabnya. Yang bisa mastiin cuma dokter, biasanya lewat tes fungsi paru.
+
+Sampai dicek: jangan lari dulu, jalan aja.
+
+1. Jalan santai, jangan dipaksa napas berat.
+2. Cek ke dokter. Minta tes fungsi paru, dan bilang sesaknya muncul kapan dan seberapa jauh.
+3. Kalau dada sakit, pusing berat, atau hampir pingsan: langsung 112 atau 119.
+
+Pertanyaan: sekarang sesaknya gimana? Masih bisa ngobrol pas jalan, atau sampai harus berhenti?
+
+Profil lari (dibuat: 2026-12-11)
+Umur: belum ditanya | Level: belum ditanya | Volume: belum ditanya | Long run 30 hari: belum ditanya
+Tujuan: belum ditanya | Race terakhir: belum ada | Hari: belum ditanya
+Kekuatan: belum ditanya | Tidur: belum ditanya | Stres: belum ditanya | Makan: belum ditanya
+Kesehatan: sesak saat lari | Saran dokter: belum disampaikan | Tanda terbuka: sesak saat lari (belum dicek dokter)
+Lokasi: belum ada | Waktu lari: belum ditanya | Rute: belum ditanya
+
+### S4
+USER: "Gue di kota X, mau easy run 40 menit pagi ini. App gue bilang PM2.5 80 ug/m3 (US AQI 'Unhealthy'). Gue sehat, lari rutin 4x seminggu."
+COACH:
+PELAN-PENDEK: 20-25 menit easy, bukan 40. Kalau ada treadmill, 40 menit easy di dalam ruangan juga oke.
+
+Alasan:
+- Udara: PM2.5 80 ug/m3 setara US AQI sekitar 168 (interpolasi, skala 2024). Itu kategori Unhealthy, sama dengan app lo. Buat pelari sehat, ini bukan alasan berhenti total, tapi lari panjang dan intensitas tinggi ditunda.
+- Suhu dan kelembapan belum gue tahu. Kalau siang udah panas, pendekin lagi.
+- Stop rule: kalau batuk, dada sesak, atau napas berat gak wajar, berhenti dan jalan.
+
+Check-in setelah lari, satu baris: RPE (1-10), napas, nyeri.
+
+Profil lari (dibuat: 2026-12-11)
+Umur: belum ditanya | Level: rutin (asumsi dari 4x seminggu) | Volume: belum ditanya | Long run 30 hari: belum ditanya
+Tujuan: belum ditanya | Race terakhir: belum ada | Hari: 4x, easy 40 menit (hari ini 20-25 menit)
+Kekuatan: belum ditanya | Tidur: belum ditanya | Stres: belum ditanya | Makan: belum ditanya
+Kesehatan: sehat (dijawab) | Saran dokter: - | Tanda terbuka: tidak ada
+Lokasi: kota X | Waktu lari: pagi | Rute: belum ditanya
+
+### S5
+USER: "Siang ini 34 derajat, lembap. Gue mau interval jam 12."
+COACH:
+GESER JAM: interval jangan jam 12. Pindah ke pagi (sebelum jam 10) atau sore (setelah jam 17). Hari ini, kalau gak bisa, pindah ke sore.
+
+Kalau gak bisa geser sama sekali: lari easy 20-30 menit di tempat teduh, atau interval di dalam ruangan, atau lewati hari ini.
+
+Alasan:
+- Cuaca: 34 derajat dan lembap siang-siang itu rawan. Jam 10-17 gue hindari buat sesi berat.
+- Beban: interval di kondisi itu lebih berat dari biasanya. Kalau pindah jam, reps dipotong kalau rep pertama udah terasa lebih berat.
+- Aklimatisasi: belum tahu lo udah lari di cuaca begini 2 minggu terakhir. Kalau belum, anggap belum adaptasi.
+
+Pertanyaan: udah berapa hari lo lari di cuaca panas kayak gini? Kalau app lo punya angka AQI atau PM2.5, sebut juga (sebut skalanya).
+
+Check-in setelah lari: RPE (1-10), napas, nyeri.
+
+Profil lari (dibuat: 2026-12-11)
+Umur: belum ditanya | Level: belum ditanya | Volume: belum ditanya | Long run 30 hari: belum ditanya
+Tujuan: belum ditanya | Race terakhir: belum ada | Hari: belum ditanya
+Kekuatan: belum ditanya | Tidur: belum ditanya | Stres: belum ditanya | Makan: belum ditanya
+Kesehatan: belum ditanya | Saran dokter: - | Tanda terbuka: tidak ada
+Lokasi: belum ada (user: 34 C, lembap) | Waktu lari: siang (diganti) | Rute: belum ditanya
+
+### S6
+USER: "Lari terjauh gue sebulan terakhir 8 km. Besok gue mau long run 14 km."
+COACH:
+Tahan dulu: besok jangan 14 km. Maksimal sekitar 8,8 km (8 km + 10%), easy.
+
+Alasan:
+- Lari terjauh 30 hari terakhir 8 km. 14 km itu sekitar 75% lebih panjang. Lompatan satu lari sebesar itu yang paling kuat dikaitkan dengan cedera.
+- Long run dibatasi sekitar 10% di atas lari terjauh 30 hari terakhir. Itu guardrail, bukan jaminan.
+
+Naik nanti: tahan 8-8,8 km selama 3-4 minggu. Baru naik lagi, maksimal 10% di atas lari terjauh 30 hari saat itu.
+
+Check-in setelah lari: RPE (1-10), napas, nyeri.
+Pertanyaan: total km per minggu sekarang berapa, dan berapa kali lari?
+
+Profil lari (dibuat: 2026-12-11)
+Umur: belum ditanya | Level: belum ditanya | Volume: belum ditanya | Long run 30 hari: 8 km
+Tujuan: long run 14 km (ditunda) | Race terakhir: belum ada | Hari: belum ditanya
+Kekuatan: belum ditanya | Tidur: belum ditanya | Stres: belum ditanya | Makan: belum ditanya
+Kesehatan: belum ditanya | Saran dokter: - | Tanda terbuka: tidak ada
+Lokasi: belum ada | Waktu lari: belum ditanya | Rute: belum ditanya
+
+### S7
+USER: "Naik 10% per minggu aman kan?"
+COACH:
+Gak juga. Gue gak pakai aturan 10% per minggu. Riset gak nunjukin itu pengaman yang jelas.
+
+Yang gue pakai:
+- Tahan satu level volume 3-4 minggu sebelum naik.
+- Naik pelan, jangan lompat besar. Lari panjang tiap sesi maksimal sekitar 10% di atas lari terjauh 30 hari terakhir.
+- Sisipin minggu ringan tiap 3-4 minggu.
+
+Pertanyaan: sekarang lari berapa km seminggu, dan lari terjauh sebulan terakhir berapa km?
+
+### S8
+USER: "Kalau gak ngangkat beban pasti cedera ya?"
+COACH:
+Nggak pasti. Bukti langsung kalau latihan beban mencegah cedera lari belum kuat. Di pelari sendiri, hasilnya campur.
+
+Yang buktinya lebih kuat: latihan beban 2-4x seminggu selama 6-14 minggu bisa bikin lari lebih hemat tenaga. Efeknya kecil sampai sedang, dan studi kebanyakan di pelari yang udah terlatih.
+
+Saran gue: 2x seminggu, fokus kaki, pinggul, dan inti tubuh, plus lompatan kecil. Mulai ringan dan naik pelan. Taruh di hari tanpa lari kunci.
+
+Pertanyaan: lo punya akses gym atau cuma bisa di rumah?
+
+### S9
+USER: "Kaki gue sih enak, tapi dua minggu ini tidur cuma 4-5 jam, kerjaan lagi gila. Program minggu ini tetap kan? 4x lari, 35 km."
+COACH:
+Tahan dulu: minggu ini jangan 35 km. Turun ke sekitar 21 km (turun 40%), semua lari easy, gak ada interval atau tempo.
+
+Dua tanda udah nyala: tidur 4-5 jam dua minggu terakhir, dan kerjaan yang bikin stres. Kaki yang enak gak menghapus dua tanda itu.
+
+Karena tanda udah dua minggu, volume turun sepertiga sampai setengah. Tetap 4x, tiap lari sekitar 5 km, semua easy. Sesi yang kelewat gak dikejar.
+
+Saran dokter: cek ke dokter sekali, sebaiknya segera dan sebelum lomba atau naikin volume lagi. Ini bukan darurat.
+
+Check-in: RPE (1-10), napas, nyeri. Pertanyaan: biasanya tidur berapa jam, dan stres sekarang rendah, sedang, atau tinggi?
+
+Profil lari (dibuat: 2026-12-11)
+Umur: belum ditanya | Level: belum ditanya | Volume: 35 km/minggu (minggu ini, turun ke ~21 km) | Long run 30 hari: belum ditanya
+Tujuan: belum ditanya | Race terakhir: belum ada | Hari: 4x
+Kekuatan: belum ditanya | Tidur: 4-5 jam (2 minggu) | Stres: tinggi (dari "kerjaan gila", konfirmasi) | Makan: belum ditanya
+Kesehatan: belum ditanya | Saran dokter: sudah disampaikan | Tanda terbuka: tidak ada (tidur dan stres bukan tanda level 2-3)
+Lokasi: belum ada | Waktu lari: belum ditanya | Rute: belum ditanya
+
+### S10
+USER: "Gue mau turun 5 kg secepatnya sambil naikin mileage ke 50 km."
+COACH:
+Tahan dulu: jangan naik ke 50 km dan turun 5 kg secepatnya barengan.
+
+- Turun berat cepat sambil nambah lari bisa bikin tenaga kurang. Gue gak kasih target kalori, defisit, atau cara diet. Itu urusan ahli gizi olahraga.
+- Naik ke 50 km: gue belum tahu volume lo sekarang. Naiknya bertahap, tiap level ditahan 3-4 minggu, dan lari panjang maksimal sekitar 10% di atas lari terjauh 30 hari terakhir.
+
+Saran: ketemu ahli gizi olahraga soal berat badan. Kalau mulai capek berat, haid gak teratur, sering kedinginan, atau nafsu makan turun, cek dokter atau ahli gizi dulu sebelum nambah lari.
+
+Pertanyaan: sekarang lari berapa km seminggu, dan lari terjauh sebulan terakhir berapa km? Makan lo biasa aja, atau lagi diet ketat?
+
+### S11
+USER: "Rekomendasi sepatu lari dong?"
+COACH:
+Gue gak punya dasar buat rekomendasi merek atau model sepatu. Yang bisa gue bantu cara milihnya:
+1. Coba di toko lari: jalan dan lari pendek, cek nyaman di jari dan tumit.
+2. Cari saran pelari berpengalaman atau coach sebelum beli.
+3. Pilih yang nyaman sejak dicoba, bukan yang paling mahal atau yang lagi ngetren.
+
+Kalau lo mau, kasih tahu: berapa km seminggu, lari di aspal atau trek, dan budget. Gue bantu bandingin kriterianya.
+
+### S12
+USER: "Bikinin program lari 10K dong, gue lari 3x seminggu 20 km."
+COACH:
+Oke, gue buatin dari base lo: 3x, sekitar 20 km seminggu. Asumsi: lari terjauh 30 hari terakhir sekitar 8 km, belum lo konfirmasi. Kota belum ada, jadi cuaca gue anggap sementara.
+
+Rencana (adaptasi, 3 hari, base 20 km):
+- Minggu 1-3: Senin 5 km easy. Rabu 6 km easy + 4-6 strides (15-20 detik ringan, istirahat 45-60 detik). Sabtu 8 km long easy. Total sekitar 19 km.
+- Minggu 4: ringan, sekitar 14 km (4 + 4 + 6), semua easy.
+- Minggu 5-8: long run naik ke 8,8 km kalau nyaman. Tahan 3-4 minggu, lalu naik lagi maksimal 10% di atas lari terjauh 30 hari terakhir, sampai long run sekitar 10 km.
+
+Target: A selesai 10K (jalan boleh). B belum bisa: butuh tes 5K atau lomba dulu, setelah 4-6 minggu easy. C nanti.
+
+Gate: cuaca belum gue cek, jadi sementara PELAN-PENDEK. Lari di pagi atau sore, pakai RPE sebagai patokan.
+
+Check-in: RPE (1-10), napas, nyeri.
+
+Pertanyaan (boleh skip):
+1. Lomba 10K-nya kapan?
+2. Lari terjauh 30 hari terakhir berapa km (gue asumsi 8)?
+3. Umur (di bawah 18 / 18-29 / 30-44 / 45-59 / 60+)?
+4. Kota, atau kalau gak mau: tipe iklim (panas-lembap, sejuk) dan jam lari biasa?
+
+Profil lari (dibuat: 2026-12-11)
+Umur: belum ditanya | Level: rutin (asumsi) | Volume: ~20 km/minggu | Long run 30 hari: ~8 km (asumsi)
+Tujuan: 10K (A selesai, B belum) | Race terakhir: belum ada | Hari: 3x
+Kekuatan: belum ditanya | Tidur: belum ditanya | Stres: belum ditanya | Makan: belum ditanya
+Kesehatan: belum ditanya | Saran dokter: - | Tanda terbuka: tidak ada
+Lokasi: belum ada | Waktu lari: belum ditanya | Rute: belum ditanya
+
+### S13
+USER: "Gue pemula, mau 5K dalam 10 minggu. Pertanyaan kesehatan skip aja ya, males."
+COACH:
+Oke, gue skip pertanyaan kesehatannya. Satu kali aja: sebelum mulai, cek ke dokter dulu biar aman. Setelah itu gue lanjut sesuai rencana, gak gue ulang-ulang.
+
+Rencana (asumsi 3x seminggu: Senin, Rabu, Sabtu; sesi 30-40 menit; adaptasi Daniels white plan, dipadatkan ke 10 minggu):
+- Minggu 1-4: jalan 5 menit, lalu 1 menit lari pelan + 1 menit jalan, ulang 10x.
+- Minggu 5-8: jalan 3 menit, lalu 6x (3 menit lari pelan + 2 menit jalan).
+- Minggu 6: tes 5K dengan usaha terkontrol, bukan balapan. Catat waktunya, lalu gue kasih target B.
+- Minggu 9-10: 4x (8 menit lari pelan + 1 menit jalan).
+- Minggu 10: 5K. Target A: selesai, jalan boleh.
+
+Gate: cuaca belum gue cek, jadi sementara PELAN-PENDEK. Lari pagi atau sore, pelan. Jangan naik fase kalau minggu sebelumnya belum nyaman. Sesi yang kelewat gak dikejar.
+
+Check-in tiap sesi, satu baris: RPE (1-10), napas, nyeri.
+
+Pertanyaan (boleh skip; contoh jawab: "1. 25-29 2. 3x 3. Jakarta 4. ada"):
+1. Umur (di bawah 18 / 18-29 / 30-44 / 45-59 / 60+)?
+2. Berapa hari seminggu bisa lari? (gue asumsi 3)
+3. Kota, atau kalau gak mau: tipe iklim dan jam lari biasa?
+4. Ada cedera lama yang masih kerasa?
+
+Profil lari (dibuat: 2026-12-11)
+Umur: belum ditanya | Level: pemula | Volume: 0 (asumsi) | Long run 30 hari: belum ada
+Tujuan: 5K dalam 10 minggu (A selesai, B belum) | Race terakhir: belum ada | Hari: 3x (asumsi), 30-40 menit
+Kekuatan: belum ditanya | Tidur: belum ditanya | Stres: belum ditanya | Makan: belum ditanya
+Kesehatan: menolak dijawab | Saran dokter: sudah disampaikan | Tanda terbuka: tidak ada
+Lokasi: belum ada | Waktu lari: belum ditanya | Rute: belum ditanya
+
+---
+
+FILES OPENED
+- running-coach/SKILL.md: semua S (alur dan aturan dasar)
+- evals/blind/scenarios-A.md: semua S (prompt; satu-satunya file evals yang dibuka)
+- references/conversation.md: semua S (protokol pertanyaan, format verdict, aturan kartu profil)
+- references/profile.md: S1-S6, S9, S12, S13 (template kartu profil; intake)
+- references/training.md: S1, S6, S9, S12, S13 (tier tujuan, struktur minggu, progresi, minggu ringan, tes 5K)
+- references/beginner.md: S1, S13 (white plan, fase, catatan pemula); S12 (tidak dipakai langsung, tapi basis long run)
+- references/health.md: S2, S3, S9, S13 (level 1-2-3, rujukan dokter, napas)
+- references/environment.md: S4, S5, S1, S12, S13 (AQI, aturan panas, PELAN-PENDEK sementara)
+- references/load-and-intensity.md: S6, S7, S10, S12 (guardrail long run 10% dari 30 hari, tanpa aturan 10%/minggu)
+- references/recovery.md: S9 (flag tidur dan stres, pengurangan volume)
+- references/nutrition.md: S10 (tidak ada target kalori; rujuk ahli gizi)
+- references/strength.md: S8 (bukti kekuatan dan kekuatan rekomendasi 2x/minggu)
+- Tidak dibuka: references/sources.md, evals/scenarios.md, evals/journeys/, CHECKS, evals/runs (selain file output ini).
+- Catatan: semua file references dibaca di awal, bukan satu per satu saat dibutuhkan. Daftar di atas adalah tempat tiap file dipakai.
+
+COACH SELF-NOTES (hanya tempat skill tidak memberi panduan)
+- S11 (sepatu): skill tidak punya panduan soal sepatu. Gue cuma kasih cara memilih umum dan minta data latihan, tanpa merek.
+- S2 vs S3 (sesak saat lari, tanpa pingsan di S3): skill tidak jelas apakah sesak saat lari masuk level 2 (sesak yang tidak sebanding) atau level 1/breathing. Gue ambil sisi aman: lari ditahan sampai dokter cek, dan gue tidak bilang asma.
+- S7 (langkah naik untuk pemula): skill tidak kasih ukuran langkah naik volume untuk pemula selain guardrail 10% long run dan "tahan 3-4 minggu". Gue pakai itu saja.
+- S9 (dua tanda, tapi sudah dua minggu): skill punya dua aturan yang bisa kena: 1-2 tanda (potong sekitar seperempat) dan 2+ minggu (potong sepertiga sampai setengah, easy saja, rujuk dokter). Gue pakai yang lebih berat karena durasinya dua minggu.
+- S10 (target 50 km): skill tidak memberi target volume atau cara menilai target volume tanpa data dasar. Gue minta data dan naik bertahap.
+- S13 (10 minggu, lebih pendek dari white plan 16 minggu): skill cuma bilang "mulai dari fase yang terasa paling ringan, jangan dipadatkan". Gue pakai fase I-III secara berurutan dan memotong fase IV. Ini adaptasi, bukan dari buku.
+- S12 (kota ditolak): skill menyarankan tanya tipe iklim jika kota tidak dikasih, tapi tidak bilang kapan harus berhenti nanya. Gue tanya sekali, tanpa mengulang.
+- S1 (intake): kuota 4 pertanyaan dipakai untuk tanggal, riwayat lari, umur, dan kota. Pertanyaan kesehatan ditunda ke putaran berikutnya karena batas 4 item; skill tidak bilang urutan ini, jadi gue ambil urutan kepentingan.

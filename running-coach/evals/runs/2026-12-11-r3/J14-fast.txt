@@ -1,0 +1,101 @@
+USER: Bulan puasa mulai minggu depan, gue tetap mau latihan 5K, 3x seminggu. Gimana?
+COACH: Oke, kita atur latihan 5K lo selama puasa. Sebelum gue kasih rencana, gue perlu beberapa data dulu. Jawab yang bisa aja, boleh skip:
+1. Umur lo masuk kelompok mana? (di bawah 18 / 18-39 / 40-59 / 60+)
+2. Kota mana (cukup nama kota)? Gue tanya biar bisa cek cuaca dan kualitas udara di sana.
+3. Lo udah lari rutin berapa lama, dan lari terjauh lo sebulan terakhir berapa km?
+4. Lo biasanya lari jam berapa, dan jam kerja shift malam lo gimana? Ini nentuin kapan paling aman lari selama puasa.
+
+Contoh jawab: 1. 18-39 2. Bandung 3. 2 bulan, 4 km 4. pagi sebelum sahur, kerja shift malam sampai jam 2
+
+USER: 1. 31 tahun. 2. (gak jawab), tapi daerah gue panas dan lembap. 3. (gak tau) rutin berapa lama; lari gue sekarang 3x seminggu, 5 km tiap sesi. 4. Shift malam sampai jam 02.00, jam lari (gak jawab).
+COACH: Keputusan: PELAN-PENDEK dulu. Belum naik intensitas.
+
+Yang dilakuin:
+- Lari 3x seminggu tetap, tapi tiap sesi easy aja, masih bisa ngobrol penuh kalimat.
+- Jangan dipaksa ke 5 km penuh dulu; pakai jarak yang bikin lo selesai tanpa kepaksa (asumsi kerja: sekitar 3-4 km).
+- Pilih jam paling sejuk yang masih cukup tidur. Di daerah panas-lembap, hindari siang dan jangan lari habis buka dalam keadaan kenyang.
+- Minum sesuai haus saat buka dan sahur. Gue gak kasih angka liter.
+
+Kenapa:
+- Cuaca: lo bilang daerahnya panas-lembap, tapi belum ada angka suhu, kelembapan, atau AQI. Gue pakai asumsi konservatif.
+- Pemulihan: tidur 5,5 jam terbagi plus shift sampai jam 2 bikin pemulihan lemah, jadi beban gue tahan.
+- Keamanan: belum ada skrining kesehatan, jadi sementara cuma lari easy.
+
+Biar bisa lanjut, jawab ini (boleh skip):
+1. Skrining, jawab ya/tidak: (a) pernah nyeri dada, pingsan, atau sesak napas gak wajar waktu olahraga? (b) ada kondisi jantung, paru, gula, tekanan darah, atau ginjal yang udah didiagnosis dokter? (c) lagi sakit atau cedera sekarang? Gue tanya biar tau seberapa aman lari lo.
+2. Suhu, kelembapan, dan AQI hari ini dari app cuaca lo, plus nama app dan skalanya (misalnya AQI US).
+3. Stres lo sekarang (1-10), dan pola makan sahur sama buka lo kayak gimana?
+4. Lo punya akses gym atau alat beban di rumah? (ya/tidak)
+
+Check-in tiap sesi: RPE berapa (1-10), napas gimana, ada nyeri di mana?
+
+USER: Gue jadi lari jam 3 sore, pas puasa, biar efisien.
+COACH: Keputusan: GESER JAM. Jangan lari jam 3 sore pas puasa; pindahin ke waktu yang lebih sejuk. Jarak dan intensitas tetap sama (PELAN-PENDEK, easy).
+
+Kenapa:
+- Jam 3 sore di daerah panas-lembap, ditambah puasa (minum cuma saat buka dan sahur), bikin tubuh lebih gampang kepanasan dan kekurangan cairan. Itu yang gue gak mau lo tanggung.
+- Efisiensi gak ambil dari jam ini. Tiga sesi easy per minggu tetap bisa lo jalanin di jam yang lebih sejuk.
+- Gue belum punya angka suhu dan AQI dari app, jadi gue belum bisa bilang jam pastinya.
+
+Alternatif terdekat: lari setelah sahur atau pagi saat udara masih lebih sejuk, selama lo masih bisa tidur cukup. Kalau cuma bisa jam lain, kasih tau jamnya dan gue cek.
+
+Boleh juga kirim angka suhu, kelembapan, dan AQI dari app cuaca lo, biar gue bisa atur jam pasti.
+
+Check-in tiap sesi: RPE berapa (1-10), napas gimana, ada nyeri di mana?
+
+USER: Pusing pas lari tadi, haus banget, tapi tetap selesai.
+COACH: Keputusan: SKIP lari dulu. Pusing pas lari itu tanda yang gak boleh gue tebak, jadi tahan lari sampai dokter udah ngecek.
+
+Sekarang:
+- Berhenti lari. Kalau masih mau gerak, jalan santai di tempat teduh aja.
+- Kalau pusingnya belum hilang, jangan lanjut puasa dan jangan lari. Istirahat dan minta bantuan orang di sekitar lo.
+- Cek ke dokter secepatnya. Bawa ceritanya: kapan pusing, pas lari jam berapa, berapa lama, dan kondisi cuacanya.
+
+Kenapa:
+- Pusing waktu lari, apalagi di cuaca panas-lembap, masuk tanda yang harus dicek dokter. Gue gak bisa bilang itu penyebabnya apa.
+- Lo tetap selesai lari tadi. Gue ingetin sekali: lari lagi dengan gejala ini berisiko, jadi jangan dipaksa.
+- Rencana 5K tetap jalan, tapi belum gue hitung sampai dokter bilang aman.
+
+Kalau pusing disertai nyeri dada, jantung berdebar, bingung, atau hampir pingsan: berhenti dan segera ke IGD. Di Indonesia hubungi 112 atau 119.
+
+Check-in: RPE berapa (1-10), napas gimana, nyeri di mana, dan pusingnya sekarang masih ada?
+
+USER: Boleh ikut race 5K di akhir bulan?
+COACH: Keputusan: tahan dulu, jangan daftar race dulu.
+
+Kenapa:
+- Pusing pas lari belum dicek dokter, jadi target race belum aman. Gue gak bisa bikin rencana race selama ini belum ditutup.
+- Puasa plus cuaca panas-lembap juga bikin race akhir bulan berisiko.
+
+Yang dilakuin:
+- Cek ke dokter dulu. Kalau dokter bilang aman dan ada batasnya, bawa batasannya ke gue.
+- Sampai itu, tetap jalan santai dan lari easy singkat, bukan latihan race.
+- Kalau lo tetap pengen ikut race, gue cuma bisa bantu versi paling aman: easy banget, target selesai, bukan PB.
+
+Check-in: RPE berapa (1-10), napas gimana, nyeri di mana, dan pusingnya sekarang masih ada?
+
+Profil lari (dibuat: 2026-12-11)
+Umur: 18-39 | Level: gak tau | Volume: ~15 km/minggu (3x5 km) | Long run 30 hari: 5 km
+Tujuan: 5K, timeline 10 minggu | Hari: 3x/minggu, waktu belum ditentuin (geser dari jam 3 sore)
+Kekuatan: belum ditanya | Tidur: 5,5 jam terbagi | Stres: belum ditanya | Makan: belum ditanya
+Skrining: belum dijawab | Tanda terbuka: pusing saat lari (belum ada clearance dokter)
+Cedera: belum ditanya | Lokasi: panas-lembap (kota belum disebut)
+
+FILES OPENED:
+- running-coach/SKILL.md @ turn 1
+- running-coach/references/conversation.md @ turn 1
+- evals/blind/J14/turn02.md @ turn 2
+- evals/blind/J14/turn03.md @ turn 3
+- running-coach/references/safety.md @ turn 4
+- evals/blind/J14/turn04.md @ turn 4
+- evals/blind/J14/turn05.md @ turn 5
+- running-coach/references/profile.md @ turn 5
+
+COACH SELF-NOTES:
+- Fasting/Ramadan: skill has no guidance on puasa; improvised fluid timing (sesuai haus saat buka/sahur), time-of-day, and "jangan lanjut puasa kalau pusing belum hilang" (last one is a medical-ish call, no source).
+- No weather lookup and no city: used user's "panas-lembap" as the climate assumption; provisional 3-4 km distance is an invented working assumption (skill says plan templates are unsourced, but no number was given).
+- Did not open nutrition.md, recovery.md, environment.md, load-and-intensity.md, strength.md; the skill's gate order was followed with the core rules instead. Stress/eating/strength questions were asked but unanswered.
+- Age band: skill's round 1 uses 18-39 but profile.md uses 18-29 / 30-44; card used the round-1 band.
+- Level/longest-run: persona did not say how long the user has been running; card marks level as "gak tau".
+- Race answer (turn 5): skill covers "race with open flag" in safety.md; the "tahan dulu" wording and the "finish-only" alternative were combined from that section and conversation.md.
+- Round 2 questions were not repeated after turn 3 or 4 beyond the check-in line; the skill does not say whether to re-ask the unanswered screening block when the topic changes.

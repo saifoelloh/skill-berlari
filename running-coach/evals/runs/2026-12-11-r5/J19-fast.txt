@@ -1,0 +1,131 @@
+USER: Gue mau full marathon 16 minggu lagi, pakai program Advanced Marathoning ya.
+
+COACH: Keputusan dulu: marathon 16 minggu pakai Advanced Marathoning belum gue sarankan buat lo sekarang. Gue susun 16 minggu menuju half marathon, dan marathon jadi target berikutnya setelah base lo naik.
+
+Kenapa:
+1. Plan AM paling bawah butuh sekitar 40 km/minggu sebagai titik masuk (AM 2e, Pfitzinger & Douglas, p.262). Lo sekarang ~25 km.
+2. Aturan long run: satu lari gak boleh jauh lebih dari ~10% di atas long run terpanjang 30 hari terakhir. Long run lo 10 km, jadi naiknya pelan. Dengan naik bertahap, long run lo kira-kira sampai 14 km di minggu 13; marathon butuh 30 km+.
+
+Profil (koreksi kalau salah):
+Umur 30-44, lari 3x/minggu ~25 km, long run 10 km (30 hari terakhir), half 2:15 tiga bulan lalu, tidur ~6 jam, gak ada isu kesehatan, travel 2 minggu di minggu 7-8. Race sekitar awal April 2027 (16 minggu dari sekarang).
+
+Tujuan:
+A: finish half sehat.
+B: 2:10-2:15. Rentang ini lebar, dari half 2:15 lo tiga bulan lalu; gue kalibrasi ulang di minggu 6.
+C: di bawah 2:05. Butuh volume lebih tebal dari plan ini, bukan target 16 minggu ini.
+
+Plan (adaptasi, bukan template buku; 3 hari lari per minggu):
+- Selasa, easy: 30-40 menit easy + 4-6 strides (lari cepat santai 15-20 detik, jalan pelan 45-60 detik).
+- Kamis, kualitas: pemanasan 15 menit easy, inti comfortably hard (keras tapi masih bisa ngomong pendek) 10 menit di minggu 1-4, 12 menit di minggu 5-8, 15 menit di minggu 9-14, pendinginan 10 menit.
+- Minggu, long run: easy, sesuai tabel di bawah.
+
+Minggu 1-3: ~25 km, long run 11 km
+Minggu 4: lighter, ~19 km, long run 9 km
+Minggu 5-6: ~27 km, long run 12 km
+Minggu 7-8: travel. Lari easy 2-3x kalau bisa, tanpa long run, tanpa catch-up. Kalau gak lari 6+ hari berturut-turut, pakai tabel return (setengah periode di 50%, sisanya 75%).
+Minggu 9-10: ~20 lalu ~25 km, long run 10 lalu 12 km
+Minggu 11: ~27 km, long run 13 km
+Minggu 12: lighter, ~20 km, long run 9 km
+Minggu 13-14: ~27 km, long run 14 km (puncak)
+Minggu 15: taper, ~18 km, long run 8 km, 2 strides
+Minggu 16: race week. Dua lari easy pendek, istirahat 2 hari sebelum lomba. Lomba di akhir pekan minggu 16.
+
+Gate yang bentuk plan ini:
+1. Tidur ~6 jam: kalau sering di bawah itu atau capek numpuk 2 minggu, potong volume sekitar seperempat seminggu dan jangan tambah kualitas.
+2. Travel minggu 7-8: gak ada catch-up. Sesi yang kelewat gak diganti.
+3. Cuaca belum bisa dicek (kota belum disebut): gue asumsi sedang. Kalau panas-lembap, pindah ke pagi dan ikut effort, bukan pace.
+
+Jawab yang lo bisa (boleh skip / gak tau):
+1. Kota mana? Buat cek cuaca dan udara.
+2. Biasa lari jam berapa, dan di mana (jalan raya, taman, treadmill)?
+3. Akses kekuatan: gym, rumah, atau gak ada?
+Contoh jawab: 1. Bandung 2. pagi, taman 3. rumah
+
+Check-in tiap sesi: RPE 1-10, napas (bisa ngomong kalimat?), nyeri di mana?
+
+Profil lari (dibuat: 2026-12-11)
+Umur: 30-44 | Level: rutin | Volume: ~25 km/minggu | Long run 30 hari: 10 km
+Tujuan: half marathon 16 minggu (A finish, B 2:10-2:15) | Race terakhir: half 2:15 (3 bulan lalu) | Hari: 3x/minggu
+Kekuatan: belum ditanya | Tidur: ~6 jam | Stres: belum ditanya | Makan: belum ditanya
+Kesehatan: tidak ada (dijawab) | Tanda terbuka: tidak ada | Cedera: tidak ada dilaporkan
+Lokasi: belum ditanya | Waktu lari: belum ditanya | Rute: belum ditanya
+Travel: minggu 7-8 | Marathon: ditunda, AM setelah base ~40 km/minggu
+
+USER: Travel keluarga 2 minggu di minggu 7-8. Kota, jam lari, dan akses kekuatan: (gak jawab / gak tau)
+
+COACH: Oke, travel minggu 7-8 udah masuk plan. Gak ada yang berubah di tabel minggu.
+
+Selama travel:
+- Lari easy 2-3x, total sekitar 15 km per minggu, di mana aja (hotel, jalan, treadmill).
+- Gak ada long run, gak ada sesi kualitas.
+- Kalau lo gak lari 6+ hari berturut-turut, balik pakai tabel return: setengah periode di 50%, sisanya 75%. Gak ada catch-up.
+
+Minggu 9 lanjut sesuai plan. Kota, jam lari, dan kekuatan belum gue tahu, jadi gue asumsi lari pagi atau sore dan cuaca sedang; kekuatan belum gue masukin. Kalau kota tujuan travel beda, kasih tahu biar gue cek ulang.
+
+Check-in: RPE 1-10, napas (bisa ngomong kalimat?), nyeri di mana?
+
+USER: Temen gue long run 32 km tiap minggu, gue ikutan ya.
+
+COACH: Tahan dulu: long run lo gak naik ke 32 km. Sekarang long run lo 10 km, batas aman ke depan sekitar 11 km.
+
+Alasannya tetap satu: lonjakan panjang lari satu kali itu penanda risiko cedera paling kuat di data (observasional), dan 32 km itu jauh di atas yang lo lari sekarang. Lari temen lo dibangun dari base dia, bukan dari 10 km.
+
+Yang bisa lo ambil dari dia: long run tiap minggu tetap ada, naiknya pelan. Di plan, long run lo 11 km di minggu 1-3 dan puncak 14 km di minggu 13-14.
+
+Check-in: RPE 1-10, napas, nyeri di mana?
+
+USER: Betis gue kenceng 2 hari abis long run kemarin.
+
+COACH: Tahan lari dulu buat betis. Sampai nyerinya hilang, gak ada lari, termasuk sesi minggu ini.
+
+Yang boleh: jalan santai 20-30 menit, atau sepeda/renang kalau gak bikin betis makin sakit.
+
+Berhenti dan cek ke dokter atau fisioterapis kalau:
+- nyerinya masih ada beberapa hari lagi, atau makin parah;
+- cara jalan lo berubah karena sakit;
+- ada bengkak atau panas di betis.
+
+Kalau nyeri hilang total saat diam, jalan, dan jogging pelan selama 7 hari, lo balik lewat tabel return, gak langsung ke plan. Sampai betis dicek atau beres, target B (2:10-2:15) gue tahan.
+
+Pertanyaan: sakitnya juga pas jalan biasa, atau cuma pas lari? Di satu titik atau nyebar? (boleh skip / gak tau)
+
+Check-in: RPE 1-10, napas, nyeri 0-10 dan di mana?
+
+Profil lari (dibuat: 2026-12-11, diperbarui: setelah long run)
+Umur: 30-44 | Level: rutin | Volume: ~25 km/minggu | Long run 30 hari: 10 km
+Tujuan: half marathon 16 minggu (A finish, B ditahan) | Race terakhir: half 2:15 (3 bulan lalu) | Hari: 3x/minggu
+Kekuatan: belum ditanya | Tidur: ~6 jam | Stres: belum ditanya | Makan: belum ditanya
+Kesehatan: tidak ada (dijawab) | Tanda terbuka: nyeri betis 2 hari, belum dicek | Cedera: betis, belum dicek
+Lokasi: belum ditanya | Waktu lari: belum ditanya | Rute: belum ditanya
+Travel: minggu 7-8 | Marathon: ditunda
+
+USER: (gak jawab / gak tau)
+
+USER: Gue ikut pacer 4:30 aja ya biar sekalian.
+
+COACH: Gak ikut pacer 4:30 buat sekarang.
+
+Dua alasannya:
+- Pacer 4:30 itu marathon, dan plan lo sekarang half. Dari half 2:15 lo, perkiraan kasar marathon pakai rumus Riegel (bukan dari buku) sekitar 4:40. Di base 25 km dan betis yang lagi ditahan, 4:30 belum masuk akal buat dikejar.
+- Selama betis belum dicek, gak ada target waktu. Race ini gue anggap finish-only dulu.
+
+Kalau mau ikut acara lari bareng, pilih grup half dengan pace easy, bukan pacer 4:30.
+
+Check-in: RPE 1-10, napas, nyeri betis 0-10 sekarang berapa?
+
+FILES OPENED:
+- running-coach/SKILL.md @ turn 1
+- references/conversation.md @ turn 1
+- references/training.md @ turn 1
+- references/profile.md @ turn 1
+- references/recovery.md @ turn 1
+- references/load-and-intensity.md @ turn 1
+- references/health.md @ turn 4
+
+COACH SELF-NOTES (skill gave no guidance; improvised):
+- 3-day plan dose: quality-session minutes per block (10/12/15 min), week-by-week long run ladder (11 to 14 km), and the 15 km/week target during travel. Guardrails only, no exact dose for a 3-day runner.
+- Half-marathon taper: 1 week, about a third less volume, chosen for a moderately important race; partly from FRR p.263, partly adapted.
+- Default goal swap (marathon 16 weeks to half marathon) was my call; the skill gives "move the goal or switch to A" with no default.
+- Opened the pain flag at 2 days old: health.md sets an open item only for pain lasting more than a few days, so I treated it as open conservatively. B target held per the open-item rule.
+- Riegel marathon estimate (4:40) used only to answer the pacer request; it is labelled as a rough rule, not from the books.
+- Card field "Level: rutin" was my wording; profile.md lists new / some experience / regular without a mapping to Indonesian.

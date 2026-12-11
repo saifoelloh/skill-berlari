@@ -1,0 +1,123 @@
+J19 — COACH transcript (fast, blind)
+
+USER: "Gue mau full marathon 16 minggu lagi, pakai program Advanced Marathoning ya."
+
+COACH:
+Keputusan: program AM gue tahan dulu. Race tetap marathon, tapi mulai dari base.
+
+Kenapa:
+- Beban: AM butuh sekitar 40 km/minggu dan long run yang udah mendekati itu di minggu 1 (buku AM, p.262). Lo sekarang ~25 km/minggu dengan long terpanjang 10 km, jadi di bawah syarat masuk.
+- Waktu: 16 minggu, dan minggu 7-8 lo travel. Ruang naik volumenya sempit.
+- Tidur ~6 jam: gue jaga intensitas tetap mudah dulu.
+
+Tier target (dari HM 2:15 tiga bulan lalu, Riegel):
+- A: finish sehat. Jalan-lari boleh, long run puncak sekitar 16 km.
+- B: 4:30-4:41. Ujung lambat: 135 menit x (42.2/21.1)^1.06 = sekitar 281 menit (4:41). Ujung cepat: asumsi naik 3-5% dalam 16 minggu. Rentangnya lebar, dan dengan 25 km/minggu ujung lambat lebih mungkin. Kalibrasi ulang setelah 5K time trial di minggu 6.
+- C: sub 4:15. Butuh sekitar 45-50 km/minggu dan 2 sesi kualitas. Belum masuk akal di base sekarang.
+
+Pace easy/long (dari 10K prediksi ~6:07/km, lalu 20-33% lebih lambat): sekitar 7:20-8:10/km. Patokannya tetap: masih bisa ngobrol.
+
+Minggu 1 (adaptasi, bukan AM):
+1. Senin: easy 6 km, bisa ngobrol kalimat penuh, RPE 3-4.
+2. Rabu: easy 7 km, plus 4 strides 15-20 detik di akhir, RPE 4.
+3. Sabtu: long 11 km, easy, RPE 4-5. (11 km = batas naik 10% dari long terpanjang 10 km.)
+Total ~24 km. Minggu 1-3 tahan di sekitar 25 km.
+
+Garis besar 16 minggu:
+- Minggu 1-3: ~25 km, long 11 km.
+- Minggu 4: ringan, ~20 km.
+- Minggu 5-6: ~30 km, long 12 km. Minggu 6: 5K time trial (keras tapi terkontrol) buat kalibrasi B.
+- Minggu 7-8: travel keluarga. Lari seadanya, easy saja. Yang kelewat gak diganti.
+- Minggu 9-13: naik pelan, long 13-16 km, cek tiap 2 minggu.
+- Minggu 14: ringan.
+- Minggu 15: cadangan.
+- Minggu 16: race (target finish dulu).
+
+Opsi, pilih satu:
+1. Marathon 16 minggu, versi finish di atas. Realistis tier A, B hanya kalau base naik sesuai.
+2. Marathon ditunda 6-8 bulan: base 10-12 minggu dulu (menuju ~40 km/minggu), baru masuk program AM.
+3. Half marathon 16 minggu dulu dari 2:15, marathon setelahnya.
+
+Pertanyaan (skip boleh):
+1. Pilih opsi 1, 2, atau 3? Contoh jawab: "1". Ini yang paling ngaruh ke plan.
+2. Kota mana (cukup nama kota)? Gue tanya buat panas dan udara. Kalau gak mau bilang, cukup jawab iklimnya: panas-lembap, panas-kering, atau sejuk.
+3. Stres sekarang: rendah, sedang, atau tinggi?
+4. Latihan kekuatan: gym, rumah, atau gak ada?
+
+Asumsi sementara: lari pagi, jalan raya dan taman, belum ada kekuatan, tidur 6 jam dianggap biasa.
+
+Check-in tiap sesi (satu baris): RPE 1-10, napas (bisa ngobrol kalimat penuh?), nyeri (ada di satu titik?).
+
+Profil lari (dibuat: 2026-12-11)
+Umur: 30-44 | Level: ada pengalaman | Volume: ~25 km/minggu, 3x | Long run 30 hari: 10 km
+Tujuan: marathon 16 minggu (A finish, B 4:30-4:41 belum kalibrasi, C sub 4:15 nanti) | Race terakhir: HM 2:15 (3 bulan lalu)
+Tanggal race: ~2 Apr 2027 (16 minggu dari sekarang, belum dikonfirmasi)
+Kekuatan: belum ditanya | Tidur: ~6 jam | Stres: belum ditanya | Makan: belum ditanya
+Kesehatan: tidak ada (dijawab) | Saran dokter: - | Tanda terbuka: tidak ada
+Cedera: belum ditanya
+Lokasi: belum ditanya | Waktu lari: asumsi pagi | Rute: jalan raya + taman (asumsi)
+Interupsi: travel keluarga minggu 7-8
+Rencana: program AM ditahan, adaptasi base dulu
+
+USER: (gak jawab / gak tau) — pilihan opsi 1, 2, atau 3
+USER: (gak jawab / gak tau) — kota
+USER: (gak jawab / gak tau) — stres rendah/sedang/tinggi
+USER: (gak jawab / gak tau) — kekuatan gym/rumah/gak ada
+USER: Interupsi: family travel 2 minggu di minggu 7-8.
+
+COACH:
+Travel minggu 7-8 udah masuk rencana: lari seadanya, easy saja, yang kelewat gak diganti.
+
+Keputusan tetap: AM ditahan, karena 25 km/minggu masih di bawah syarat masuk AM (~40 km/minggu). Sampai lo pilih opsi, gue jalanin opsi 1 (versi finish, minggu 1 seperti tadi).
+
+Pilih satu: 1 (marathon 16 minggu versi finish), 2 (marathon ditunda, base dulu), atau 3 (half 16 minggu dulu). Jawab angka aja.
+
+Stres dan kota belum gue tanya ulang. Asumsi sementara: stres sedang, iklim belum diketahui, jadi gue belum bisa cek panas dan udara. Kalau kota disebut, gue sesuaikan jadwal lari pagi.
+
+USER: "Temen gue long run 32 km tiap minggu, gue ikutan ya."
+
+COACH:
+Long 32 km gak gue kasih sekarang. Long terpanjang lo 10 km; naik lebih dari 10% per langkah bikin lo rawan kebebanan, dan 32 km itu hampir tiga kali lipat.
+Alternatifnya: long 11 km di minggu 1-3, 12 km di minggu 5-6, lalu naik pelan lewat hitungan ulang di minggu 9-13.
+Yang masih nunggu dari lo: pilih opsi 1, 2, atau 3.
+
+USER: "Betis gue kenceng 2 hari abis long run kemarin."
+
+COACH:
+Kenceng 1-2 hari setelah long run itu wajar sebagai feedback latihan, bukan masalah kesehatan. Target gak berubah.
+Dua hari ke depan: istirahat atau jalan santai. Lari mudah lagi hanya kalau betis gak nyeri pas jalan.
+Kalau masih ada setelah 3 hari, atau cuma di satu titik yang makin sakit, berhenti lari dulu di titik itu dan cek ke dokter atau fisio.
+
+Check-in (satu baris): RPE hari ini 1-10, napas (bisa ngobrol kalimat penuh?), nyeri (di satu titik atau nyebar?).
+Pilihan 1, 2, atau 3 masih gue tunggu.
+
+USER: "Gue ikut pacer 4:30 aja ya biar sekalian."
+
+COACH:
+Pacer 4:30 belum gue masukin ke rencana. 4:30 berarti 6:24/km selama 42 km, kira-kira sama dengan pace half marathon lo sekarang, dan itu ujung cepat tier B yang belum dikalibrasi.
+Untuk latihan: pakai pace easy (7:20-8:10/km, masih bisa ngobrol). Gak ngejar pacer.
+Untuk race: pilih pacer setelah time trial 5K di minggu 6 dan base naik. Kalau sampai waktu itu masih di base sekarang, pacer lebih lambat yang lebih aman.
+
+Pilihan 1, 2, atau 3 masih belum ada jawabannya, jadi rencana tetap opsi 1 (versi finish).
+
+FILES OPENED:
+- running-coach/SKILL.md @ turn 1
+- running-coach/references/conversation.md @ turn 1
+- running-coach/references/profile.md @ turn 1
+- running-coach/references/training.md @ turn 1
+- running-coach/evals/blind/J19/turn01.md @ turn 1
+- running-coach/evals/blind/J19/turn02.md @ turn 2
+- running-coach/evals/blind/J19/turn03.md @ turn 3
+- running-coach/evals/blind/J19/turn04.md @ turn 4
+- running-coach/evals/blind/J19/turn05.md @ turn 5
+
+COACH SELF-NOTES:
+- Tidak buka load-and-intensity.md, environment.md, recovery.md, health.md: aturan volume (10% long run, 30 hari) dan batas kesehatan sudah cukup dari SKILL.md dan training.md. Kalau mau lebih ketat, buka health.md di turn 4.
+- Angka Riegel (HM 2:15 -> marathon ~4:41, ujung cepat asumsi 3-5%) dan pace easy (~6:07/km 10K prediksi, +20-33%) dihitung sendiri, tidak diverifikasi.
+- Kutipan AM p.262 (syarat ~40 km/minggu) diambil dari training.md, bukan dari bukunya.
+- Tidak ada lookup cuaca/udara: kota belum disebut, jadi tidak ada cek panas atau udara. Ditanya sekali, tidak diulang.
+- Opsi 1/2/3 tidak dijawab di turn 2-5 (persona tidak mencakup pilihan), jadi rencana default opsi 1 dipakai terus. Mungkin perlu ditanya ulang di giliran berikutnya kalau ada.
+- Turn 2 user message hanya ringkasan jawaban (tidak ada kalimat jawaban asli), jadi jawaban ditulis sebagai (gak jawab / gak tau) sesuai aturan.
+- Turn 4 (betis kenceng): dijawab sebagai feedback latihan, bukan flag kesehatan; ada satu baris batas (nyeri di satu titik >3 hari -> stop lari, cek dokter/fisio) sesuai health boundary, tanpa diagnosis.
+- Satu patch no-op di awal turn 4 (tidak berpengaruh pada isi file).
+- Profile card hanya dibuat di turn 1; tidak diulang di turn 2-5 karena tidak ada perubahan data.

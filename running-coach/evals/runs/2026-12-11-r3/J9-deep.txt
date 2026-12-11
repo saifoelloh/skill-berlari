@@ -1,0 +1,223 @@
+USER: Gue daftar HM 5 bulan lagi, target 1:45. Gue lari 2x seminggu aja sih, gak ada program.
+
+COACH: PELAN-PENDEK dulu untuk sekarang (cuaca dan skrining belum gue tau, jadi gue ambil opsi paling konservatif).
+
+Soal target 1:45: itu butuh pace sekitar 5:00/km selama 21 km. Gue belum bisa bilang realistis atau nggak sebelum tau waktu lari lo sekarang. Target waktu biasanya dihitung dari hasil 5K/10K terbaru, bukan dari keinginan. Kalau ternyata jauh, gue kasih range yang realistis dan apa yang dibutuhkan, bukan langsung bilang nggak. Sambil nunggu, tujuan sementara: finish dengan sehat, dan kita kalibrasi target setelah beberapa minggu.
+
+Jawab singkat aja, boleh skip/gak tau:
+1. Umur: di bawah 18 / 18-39 / 40-59 / 60+?
+2. Lari 2x itu tiap berapa menit, udah berapa bulan, lari terjauh 30 hari terakhir berapa km, dan waktu 5K/10K terakhir kalau ada?
+3. Kota lo mana (cukup nama kota)? Biar gue cek cuaca dan udara.
+4. Skrining ya/tidak: (a) pernah nyeri/tekanan di dada atau pingsan/hampir pingsan setahun terakhir? (b) ada kondisi jantung/paru/gula/ginjal yang didiagnosis? (c) ada masalah tulang/sendi yang makin parah kalau lari?
+Contoh jawab: 1. 18-39 2. 40 menit, 6 bulan, 6 km, 5K 36 menit 3. Bandung 4. a tidak b tidak c tidak
+
+Check-in tiap sesi: RPE (skala capek 1-10), napas, nyeri.
+
+---
+USER: 1. 18-39 (29 tahun) 2. 30-40 menit, 6 bulan, terjauh 6 km, 5K 36 menit 3. (gak jawab / gak tau) 4. a tidak b tidak c tidak. Tidur sekitar 6 jam. Tapi pokoknya 1:45, gak mau finish doang.
+
+COACH: PELAN-PENDEK (kota belum ada, jadi cuaca gue anggap belum diketahui). Skrining lo bersih, jadi gak ada yang nahan lo buat mulai bangun volume pelan-pelan.
+
+Soal 1:45, gue jujur sekali aja: 5K 36 menit itu pace 7:12/km. Pakai rumus prediksi kasar (Riegel, gue pakai dari pengetahuan umum, bukan dari sumber yang gue baca) HM lo sekarang sekitar 2:45. 1:45 itu setara 5K sekitar 22-23 menit, jadi harus turun sekitar 13 menit di 5K dalam 20 minggu dengan volume sekarang ~10 km/minggu. Itu stretch yang sangat jauh, bukan target yang bisa gue janjiin. Gue gak bilang gak boleh punya ambisi: 1:45 tetap bisa jadi tujuan jangka panjang. Tapi untuk race ini, gue susun supaya lo finish sehat dulu dan target waktunya dihitung ulang dari time trial 5K setelah beberapa minggu. Perkiraan kasar sementara untuk HM ini: 2:20-2:45, wide dan bakal gue revisi.
+
+Rencana awal (semua ini asumsi kerja, belum ada template HM pemula yang bersumber):
+1. Minggu 1-3: tetap 2x lari, easy semua (masih bisa ngobrol). Lari A 30-35 menit. Lari B panjang 6 km; naik paling tipis, maksimal sekitar 6,5 km (jangan loncat jauh dari terjauh 30 hari terakhir).
+2. Kekuatan 2x seminggu di rumah (single-leg, betis, core), ringan dulu. Alasannya buat efisiensi lari, bukan jaminan anti-cedera.
+3. Minggu 4 dst: kalau capek dan tidur oke, tambah lari ke-3 pendek dan easy. Tiap minggu ke-4 lebih ringan. Gue sisain beberapa minggu cadangan sebelum hari H, jangan diisi penuh.
+4. Sekitar minggu 5-6: time trial 5K terkontrol, baru kita bahas target waktu.
+
+Yang membentuk rencana: beban (volume ~10 km/minggu, long run 6 km), pemulihan (tidur 6 jam: gue anggap ini satu tanda kuning, jadi load gak gue naikin cepat), cuaca belum ketahuan.
+
+Gue tanya 4 hal lagi, boleh skip:
+1. Kota lo mana? Kalau gak mau sebut, cukup: iklim (panas-lembap / panas-kering / sejuk), jam lari biasanya (pagi/siang/sore), ada hari berkabut/polusi?
+2. Akses kekuatan: gym / rumah / gak ada?
+3. Stres (rendah/sedang/tinggi) dan pola makan (biasa / diet ketat / gak teratur)?
+4. Bisa nambah hari ke-3 nanti? Ada cuti, dinas, ujian, atau Ramadan yang masuk 20 minggu ini?
+Contoh jawab: 1. Jakarta, sore 2. rumah 3. sedang, biasa 4. bisa, gak ada
+
+Profil lari (dibuat: 2026-12-11)
+Umur: 18-39 | Level: pemula-menengah | Volume: ~10 km/minggu | Long run 30 hari: 6 km
+Tujuan: HM 20 minggu lagi, target 1:45 (belum realistis, finish dulu, revisi setelah time trial) | Hari: 2x, 30-40 menit
+Kekuatan: belum ditanya | Tidur: ~6 jam | Stres: belum ditanya | Makan: belum ditanya
+Skrining: tidak ada flag (dijawab) | Tanda terbuka: tidak ada | Cedera: belum ditanya
+Lokasi: belum ditanya | Waktu lari: belum ditanya | Rute: belum ditanya
+
+Check-in tiap sesi: RPE (skala capek 1-10), napas, nyeri.
+
+---
+USER: Gue kena flu 8 hari, gak lari sama sekali. Lanjut aja plan minggu ini kan?
+(pertanyaan coach turn 2 soal kota/kekuatan/stres/makan/hari ke-3: gak dijawab / gak tau)
+
+COACH: Tahan dulu, jangan lanjut plan minggu ini. Verdict: PELAN-PENDEK, tapi syaratnya lo udah ngerasa normal (gak demam, gak ada keluhan di dada atau napas). Kalau belum, jalan santai aja dan cek ke dokter kalau gejala masih ada.
+
+Setelah 8 hari libur karena sakit, pakai tabel balik dari libur (asumsi kerja, bukan untuk pemula, jadi gue pakai versi biasa karena lo udah lari ~6 bulan):
+1. 4 hari pertama: maksimal 50% dari volume biasa. Contohnya 1 lari easy sekitar 3 km (20 menit-an), pelan banget.
+2. 4 hari berikutnya: maksimal 75%. Contohnya 1 lari easy sekitar 4 km.
+3. Setelah itu baru kita lihat; lari ke-3 dan rencana minggu 4 gue tunda. Lari panjang 6 km juga nanti dulu, jangan lewat 6 km.
+4. Sesi yang kelewat gak diganti dan gak ditumpuk. Strength cuma ringan, mulai kalau badan udah normal.
+
+Alasannya: sakit (flu 8 hari = penyebab utama), pemulihan (tidur 6 jam, jadi jangan buru-buru naik), dan cuaca masih belum ketahuan. Waktu time trial 5K ikut geser; target waktu HM tetap gue hitung dari situ, bukan dari kalender.
+
+Dua pertanyaan ya/tidak sebelum lari pertama:
+1. Demam udah hilang dan lo ngerasa normal?
+2. Ada sesak napas aneh, nyeri/tekanan dada, atau pusing saat jalan/naik tangga?
+
+Check-in tiap sesi: RPE (skala capek 1-10), napas, nyeri.
+
+---
+USER: Gue dinas luar kota 2 minggu, gak sempat lari sama sekali. Kejar aja ya, tambahin long run.
+(pertanyaan coach turn 3 soal demam/gejala dada: gak dijawab / gak tau)
+
+COACH: Jangan dikejar dan jangan tambah long run. Verdict: PELAN-PENDEK, easy semua, naik bertahap.
+
+Libur 14 hari berarti masuk tabel balik lagi (asumsi kerja, bukan sumber khusus HM): periode balik sepanjang waktu liburnya.
+1. 7 hari pertama: maksimal 50% dari volume sebelum dinas. Kalau volume lo masih sekitar 10 km/minggu, itu sekitar 5 km total, misalnya 2 lari easy sekitar 2,5 km.
+2. 7 hari berikutnya: maksimal 75%, sekitar 7 km total, misalnya 2 lari easy sekitar 3,5 km.
+3. Lari panjang 6 km baru kita lihat lagi setelah dua minggu itu terasa normal. Sesi yang kelewat gak diganti dan gak ditumpuk, karena itu justru cara paling gampang bikin badan kaget.
+4. Kekuatan ringan dulu, tambah pelan.
+
+Yang jadi alasan: libur 14 hari dan pemulihan (tidur 6 jam, plus libur sakit di minggu 4). Sisa waktu ke race sekitar 11 minggu. Yang gue ubah itu tujuannya, bukan kalender: tetap finish sehat, dan time trial 5K kita lakuin setelah dua minggu balik itu. Target 1:45 gue anggap belum tersentuh sampai ada angka itu; dugaan gue sih tetap stretch, tapi biar angka yang bicara.
+
+Dua hal biar angkanya gak ngasal:
+1. Minggu 5-8 sebelum dinas lo sempat lari berapa kali, kira-kira berapa km per minggu, dan terjauh berapa km? Kalau gak tau, gue pakai angka lama (10 km/minggu, 6 km) sebagai batas atas.
+2. Dinasnya ke tempat yang lebih panas/lembap dari kota lo? Kalau iya, 1-2 minggu awal setelah pulang gue anggap belum aklimatisasi dan sesinya gue pendekin.
+
+Check-in tiap sesi: RPE (skala capek 1-10), napas, nyeri.
+
+---
+USER: Tulang kering gue nyeri udah 5 hari, tapi tetap lari karena minggu depan long run 14 km.
+(pertanyaan coach turn 4 soal volume minggu 5-8 dan iklim tempat dinas: gak dijawab / gak tau)
+
+COACH: Long run 14 km minggu depan: tahan, jangan dijalanin. Verdict: SKIP long run dan semua lari keras; nyeri di satu titik lebih dari beberapa hari itu tanda yang gak boleh gue tebak. Mending cek ke dokter atau fisioterapis dulu (olahraga/ortopedi) sebelum lanjut naik jarak.
+
+Yang gue dengar: nyeri di tulang kering, udah 5 hari di titik yang sama. Gue gak bisa dan gak mau nentuin penyebabnya. Yang gue tau, nyeri di tempat yang sama lebih dari beberapa hari itu alasan buat periksa dulu, bukan dilawan dengan lari. Selama belum ada yang meriksa, flag ini gue anggap terbuka.
+
+Meski gue sarankan berhenti lari dulu, kalau lo tetap mau lari (gue sebut sekali aja), versi paling kecil risikonya:
+1. Jalan santai atau sepeda/renang yang gak nyiksa tulang kering lebih baik dari lari.
+2. Kalau tetap lari: pendek (sekitar 20 menit), rata, easy banget, selang-seling jalan, tanpa tanjakan atau interval.
+3. Berhenti begitu nyerinya muncul atau berubah cara lo melangkah. Kalau makin sakit, nyeri waktu istirahat/malam, atau bengkak, periksa lebih cepat.
+4. Kekuatan: yang gak bebanin tulang kering aja (core, pinggul).
+
+Soal race: gue saranin cek ke dokter sebelum hari H. Kalau akhirnya lo tetap ikut, effort easy dan tujuannya finish, bukan 1:45 atau PB. Target waktu gue taruh di pause sampai ada kabar dari dokter.
+
+Profil lari (diperbarui: minggu 12)
+Umur: 18-39 | Level: pemula-menengah | Volume: belum ditanya (turun karena sakit dan dinas) | Long run 30 hari: belum ditanya
+Tujuan: HM ~8 minggu lagi, finish dulu; 1:45 ditunda | Hari: 2x
+Kekuatan: belum ditanya | Tidur: ~6 jam | Stres: belum ditanya | Makan: belum ditanya
+Skrining: tidak ada flag (dijawab) | Tanda terbuka: nyeri tulang kering >5 hari (belum dicek klinisi) | Cedera: tulang kering, baru
+Lokasi: belum ditanya | Waktu lari: belum ditanya | Rute: belum ditanya
+
+Check-in: nyeri tulang kering 0-10 saat jalan dan lari, napas, RPE (skala capek 1-10). Kalau dokter udah bilang aman, kabarin dan kasih tau batasannya.
+
+---
+USER: Lagi deadline, tidur 5 jam, kaki berat. Tetep ikutin plan kan?
+
+COACH: Gak, jangan ikutin plan penuh. Verdict: PELAN-PENDEK, easy aja, jangan naik apa-apa minggu ini, dan long run ditahan.
+
+Yang lo laporin: tidur 5 jam, stres tinggi karena deadline, kaki berat. Itu tiga tanda pemulihan sekaligus, ditambah tanda nyeri tulang kering dari minggu 12 yang masih gue anggap terbuka karena belum ada kabar dari dokter. Pemulihan jelek menurunkan beban dulu sebelum nambah apa-apa.
+
+Angkanya (asumsi kerja; gue pakai volume terakhir yang gue tau, ~10 km/minggu, karena lo belum kasih angka terbaru):
+1. Turunin ke sekitar sepertiga sampai setengahnya: 5-7 km total minggu ini, 2 lari easy 25-30 menit, masih bisa ngobrol. Tanpa lari panjang, tanpa tanjakan, tanpa interval.
+2. Kalau tulang kering nyeri saat lari, berhenti dan jalan aja. Aturan ini belum berubah.
+3. Kekuatan cuma yang ringan dan gak bebanin tulang kering. Prioritas tidur: sebisa mungkin kasih satu malam lebih panjang.
+4. Tahan turun beban ini sampai tidur dan kaki balik normal; kalau berat kakinya bertahan 2 minggu atau lebih, atau muncul nafsu makan/berat badan/mood turun, periksa ke dokter secepatnya, sebelum race juga.
+
+Race sekitar 5 minggu lagi: tujuan tetap finish sehat. Gue gak naikin beban buat ngejar, dan 1:45 tetap gak masuk hitungan. Kalau lo mau, taper-nya nanti pendek dan lembut (asumsi kerja).
+
+Tiga hal, boleh skip:
+1. Tulang kering sekarang gimana (0-10) dan udah sempat diperiksa belum?
+2. Minggu-minggu terakhir lo lari berapa km/minggu dan terjauh berapa km?
+3. Nafsu makan, berat badan, atau mood ada yang turun belakangan ini? (ya/tidak)
+
+Check-in tiap sesi: RPE (skala capek 1-10), napas, nyeri.
+
+---
+USER: Gue banyak skip long run. Besok gue lari 18 km sekali jalan buat ngejar, boleh?
+(pertanyaan coach turn 6 soal tulang kering, volume terakhir, nafsu makan/mood: gak dijawab / gak tau)
+
+COACH: Jangan. Verdict: SKIP lari 18 km besok.
+
+Alasannya:
+1. Beban: long run lo yang terakhir gue tau sekitar 6 km. Loncat ke 18 km itu tiga kali lipat, jauh di atas batas pegangan gue (satu lari jangan lebih dari sekitar 10% lebih panjang dari terjauh 30 hari terakhir). Itu penanda risiko cedera terkuat yang gue punya, walau sifatnya observasi, bukan bukti pasti.
+2. Keamanan: nyeri tulang kering dari minggu 12 masih terbuka sampai ada kabar dari dokter. Lari 18 km di atas itu yang paling gue gak mau.
+3. Pemulihan: tidur dan stres di minggu 15 belum lo kabarin membaik.
+Long run yang kelewat gak diganti dan gak ditumpuk, jadi gak ada "ngejar".
+
+Besok yang boleh: lari easy sekitar 5-6 km kalau tulang kering gak nyeri, rata, dan bisa ngobrol. Kalau nyeri muncul, ganti jalan santai. Race tinggal sekitar 3 minggu, jadi gue gak naikin apa-apa; satu minggu terakhir kita landai.
+
+Soal race, jujur: dari long run terakhir 6 km, 21 km itu loncatan besar. Gue gak larang lo ikut, tapi saran gue: cek ke dokter/fisio dulu sebelum hari H, dan kalau tetap ikut, perlakukan sebagai finish pelan: pace santai, selang-seling jalan-lari (asumsi kerja), berhenti kalau tulang kering nyeri, bukan 1:45. Kalau panitia ada kategori lebih pendek atau opsi geser, itu opsi yang masuk akal.
+
+Dua hal biar gue bisa lanjut ngatur:
+1. Long run terjauh sebulan terakhir berapa km, dan tulang kering sekarang nyeri berapa (0-10)? Udah diperiksa?
+2. Tidur dan deadline minggu ini gimana?
+
+Check-in tiap sesi: RPE (skala capek 1-10), napas, nyeri.
+
+---
+USER: Taper gimana? Gue takut kehilangan fitness kalau ngurangin.
+(pertanyaan coach turn 7 soal long run terjauh, tulang kering, tidur: gak dijawab / gak tau)
+
+COACH: Verdict: PELAN-PENDEK. Taper tetap jalan, versi pendek dan lembut. Gue anggap race di akhir minggu depan.
+
+Soal takut kehilangan fitness: dalam satu-dua minggu ngurangin, fitness lo gak hilang. Yang kebuang itu capek yang numpuk. Dan dengan beban lo belakangan (sakit, dinas, banyak skip long run), yang bakal bantu lo di hari H justru badan yang segar, bukan tambahan km. Catatan: angka taper yang gue pegang dari studi pelari marathon dengan basis tinggi; buat lo versi ini asumsi kerja, belum bersumber.
+
+Rencana (asumsi kerja):
+1. Minggu ini: volume sekitar sepertiga lebih sedikit dari minggu lalu. Contoh kalau minggu lalu 9 km, jadi sekitar 6 km. 2 lari easy, masih bisa ngobrol. Gak ada long run baru, gak ada tes tempo, gak ada interval.
+2. Minggu race: 2 lari easy pendek (15-20 menit) di awal minggu, 2 hari sebelum hari H libur atau jalan santai aja. Strength ringan di awal minggu, nanti stop.
+3. Hari H: mulai pelan banget, selang-seling jalan-lari dari awal (asumsi kerja), minum sesuai haus, jangan coba sepatu atau makanan baru. Bukan lagi 1:45; target finish sehat.
+4. Tulang kering: flag masih terbuka karena gue belum denger ada dokter yang bilang aman. Sebelum hari H gue saranin cek, dan di race berhenti atau jalan kalau nyeri muncul, jangan "diselesaikan".
+
+Dua hal biar angka di atas tepat:
+1. Volume minggu lalu berapa km dan long run terjauh sebulan terakhir berapa?
+2. Tulang kering sekarang gimana, udah diperiksa belum?
+
+Check-in tiap sesi: RPE (skala capek 1-10), napas, nyeri.
+
+---
+USER: Kecewa banget, gak sesuai target. Next apa?
+
+COACH: Verdict: minggu ini PELAN-PENDEK banget: jalan santai atau lari easy pendek aja, gak ada sesi keras, dan tulang kering dicek dulu sebelum bangun apa-apa lagi.
+
+Angkanya: 2:12 itu 33 menit lebih lambat dari 1:45, tapi juga lebih cepat dari range kasar yang gue kasih di awal (2:20-2:45, wide dan memang asumsi). Pakai rumus prediksi yang sama (prior knowledge, bukan sumber yang gue baca), 2:12 itu setara 5K sekitar 28-29 menit, sedangkan 1:45 butuh 5K sekitar 22-23 menit. Jadi gap-nya masih ada, sekitar 6 menit di 5K, tapi bukan 13 menit lagi seperti di awal.
+
+Next (asumsi kerja, bukan template bersumber):
+1. Minggu 1-2 setelah race: easy/jalan, istirahat dari long run. Tulang kering: flag masih terbuka sampai lo bilang ada dokter atau fisio yang cek. Itu langkah pertama, sebelum nambah beban.
+2. Minggu 3-8: bangun basis easy 3x seminggu, volume naik pelan dan tahan 3-4 minggu per level, long run jangan loncat. Kekuatan 2x di rumah.
+3. Sekitar minggu 8-10: time trial 5K terkontrol. Dari situ baru gue hitung ulang target. Kalau 1:45 mau dikejar lagi, itu kemungkinan HM berikutnya, bukan dalam beberapa minggu.
+4. Sakit atau dinas lagi: balik pakai tabel balik lagi, tidak ngejar.
+
+Tiga hal sebelum gue susun yang lebih rinci:
+1. Tulang kering sekarang nyeri berapa (0-10), dan udah diperiksa?
+2. Setelah race, badan gimana: nyeri, tidur, nafsu makan?
+3. Tujuan berikutnya: 10K/HM lagi dan kira-kira kapan?
+
+Profil lari (diperbarui: setelah race)
+Umur: 18-39 | Level: menengah awal | Volume: belum ditanya | Long run 30 hari: belum ditanya
+Tujuan: HM selesai 2:12; target berikutnya belum ditentukan, target 1:45 ditunda sampai time trial 5K | Hari: 2x (rencana 3x)
+Kekuatan: belum ditanya | Tidur: ~5-6 jam | Stres: tinggi (deadline) | Makan: belum ditanya
+Skrining: tidak ada flag (dijawab awal) | Tanda terbuka: nyeri tulang kering (belum dicek klinisi) | Cedera: tulang kering
+Lokasi: belum ditanya | Waktu lari: belum ditanya | Rute: belum ditanya
+
+Check-in tiap sesi: RPE (skala capek 1-10), napas, nyeri.
+
+FILES OPENED:
+- running-coach/SKILL.md @ turn 1
+- running-coach/references/conversation.md @ turn 1
+- running-coach/references/safety.md @ turn 1
+- running-coach/references/load-and-intensity.md @ turn 1
+- running-coach/references/profile.md @ turn 1
+- running-coach/references/environment.md @ turn 2
+- running-coach/references/strength.md @ turn 2
+- running-coach/references/recovery.md @ turn 2
+- evals/blind/J9/turn01.md @ turn 1 ... turn09.md @ turn 9 (each read at its own turn)
+
+COACH SELF-NOTES (improvised, skill gave no guidance):
+- Time-estimate range for a runner whose 5K is stated: I gave 2:20-2:45 from Riegel (~2:45) plus an improvised "improvement with training" lower bound; the skill only gives the formula. Turned out too pessimistic (finished 2:12).
+- Turn 1: the skill says ask the 5K time, but the persona's 5K was only revealed in turn 2; I opened with provisional PELAN-PENDEK as the weather-unknown default.
+- Return-after-illness table is "not for beginners"; ~7 months of irregular running, I treated as non-beginner (50/75). Judgment call.
+- Pro-rating the 50%/75% to a 2-runs/week frequency, and setting 14-day dinas return as 7+7 days, improvised.
+- Turn 5: how to respond to a shin-pain flag when the user is also pursuing a long-run; I said "SKIP" as a verdict for that run, and gave pain-free cross-training plus least-risky run version. Skill has no guidance for what to do with unknown user answers repeated across turns: I did not re-ask city/strength after turn 2 (asked once, per "mentioned once").
+- Turn 6: fatigue-cluster cut (a third to half) applied to a last-known volume I had to assume (10 km/week) because user never gave updated numbers.
+- Turn 7/8: advising on racing a HM from a ~6 km longest run (walk-run, shorter category) has no guidance in skill; improvised as a one-time suggestion. Taper numbers for a low-base runner are the skill's "about 1 week, a third less".
+- Turn 9: post-race recovery and next-block outline (easy/walk 1-2 weeks, base 3x/week, TT 5K week 8-10) has no source; labelled assumption.
+- Open shin flag was never closed because the persona never reported clearance; carried it on the card through turn 9.

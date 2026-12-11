@@ -1,0 +1,207 @@
+=== J18 (blind, coach run) ===
+
+--- TURN 1 ---
+USER: Gue mau PB 10K, sekarang 55:00, target 50:00. Race 12 minggu lagi. Bikinin program dong.
+
+COACH:
+Gue pakai data lo: 34 th, 4 hari/minggu, ~35 km/minggu, long run terpanjang 30 hari 12 km, 10K 55:00 (6 minggu lalu), kota panas-lembap, lari 05:30, tidur 7 jam, stres sedang, gym 2x/minggu, gak ada keluhan kesehatan. Ada yang salah, bilang.
+
+TARGET (3 tingkat, dari race lo sendiri)
+A: finish 10K sehat, pace rata dari awal sampai akhir.
+B: sekitar 52:30-54:30 (1-5% lebih cepat dari 55:00). Ini rentang kasar dari angka lo (adaptasi, orang yang sudah 3 tahun lari biasanya naik lebih pelan daripada pemula). Gue kalibrasi ulang di time trial minggu 6.
+C: 50:00 = pace 5:00/km, sekarang 5:30/km. Itu perlu ~9% lebih cepat dalam 12 minggu. Syaratnya: 12 minggu tanpa putus, volume naik ke ~40 km, 1x sesi kualitas tiap minggu, race pagi yang adem, dan hasil time trial 5K minggu 6 sekitar 24:00 atau lebih cepat (55:00 setara 5K ~26:20; 50:00 setara ~24:00, hitungan Riegel). C jadi target stretch, bukan dasar plan. Plan dibuat buat A/B.
+
+POLA MINGGU (4 hari, urutannya yang dijaga; hari boleh lo geser)
+Selasa: easy 7 km + 4-6 strides (lari ringan 15-20 detik, bukan sprint). Gym setelahnya.
+Kamis: kualitas (lihat bawah), total ~9 km sudah termasuk pemanasan dan pendinginan 10-15 menit. Gym setelahnya.
+Sabtu: easy 7 km. Gym gak di hari ini.
+Minggu: long run, pelan-steady.
+Easy = masih bisa ngobrol satu kalimat penuh, kira-kira 6:30-7:15/km. Di panas, ikut napas dan RPE (skala capek 1-10), bukan angka pace.
+
+12 MINGGU
+Minggu 1-3 (~35 km, tahan 3 minggu): long run 12 km. Kualitas: M1 tempo 3 x 1 km (istirahat jog 1 menit), M2 interval 4 x 3 menit keras (jog 2-3 menit), M3 tempo 3 x 1,2 km.
+Minggu 4 (ringan, ~28 km): long run 10 km, kamis cuma easy + 6 strides, tanpa kualitas.
+Minggu 5-7 (~38-39 km): long run 13, 13, 14 km. Kualitas gantian tempo (3 x 1,3 km) dan interval (4 x 3 menit). Minggu 6: ganti kualitas dengan time trial 5K (keras tapi terkontrol, pagi adem) untuk kalibrasi B.
+Minggu 8 (ringan, ~30 km): long run 11 km, tanpa kualitas berat.
+Minggu 9-10 (~40 km, puncak): long run 14 km, 1 kualitas tiap minggu. Dua minggu ini juga jadi cadangan: kalau ada minggu yang bolong (sakit, travel), pakai ini, jangan dikejar/dikumpulin.
+Minggu 11 (taper, ~30 km): volume turun, kualitas tetap tapi lebih pendek, long run 10 km.
+Minggu 12 (race): Selasa easy 5 km + strides, Kamis 3-4 km easy + 4 strides, libur 2 hari sebelum race, race hari H. Hari pertama setelah race jalan/easy aja.
+
+Pace kasar dari race lo (adaptasi Daniels, bukan angka pasti): tempo sekitar 5:20-5:30/km, interval sekitar 4:55-5:05/km. Di 05:30 yang lembap, kalau pace gak kekejar tapi napas dan RPE sudah di level yang diminta, itu sudah benar. Kurangi repetisi kalau 2 repetisi pertama terasa jauh lebih berat dari rencana.
+
+GYM 2x (Selasa dan Kamis, setelah lari)
+Kaki dan core + loncat ringan, beban naik pelan. Tujuannya running economy dan badan lebih tahan, bukan jaminan anti-cedera. Hari long run jangan gym.
+
+KENAPA PLANNYA BEGINI
+1. Beban: long run naik maksimal ~1 km per langkah (12 → 13 → 14), jangan lompat lebih dari ~10% dari long run terpanjang 30 hari terakhir. Volume ditahan 3 minggu dulu baru naik, plus minggu ringan tiap 3-4 minggu.
+2. Intensitas: hampir semuanya easy, hanya 1 sesi kualitas per minggu (porsi tempo/interval dibatasi sekitar 10% dari volume mingguan).
+3. Cuaca: gue asumsikan lo sudah terbiasa panas-lembap pesisir (lari di sana terus). 05:30 sudah jam yang bagus; kalau suatu pagi lembapnya parah, turunin intensitas dulu, baru pendekin.
+Sumber: adaptasi dari Daniels' Running Formula dan Faster Road Racing (Pfitzinger), bukan template persis dari buku.
+
+3 PERTANYAAN (boleh skip, gue pakai asumsi kalau kosong)
+1. Dalam 12 minggu ini ada cuti, travel, puasa, atau lembur berat?
+2. Race-nya jam berapa start dan kotanya sama (panas lembap juga)? Tanggal pastinya?
+3. Makan lo biasa aja atau lagi diet/gak teratur?
+Contoh jawab: 1. gak ada 2. start 06:00, kota sama, 5 Maret 3. biasa
+
+Profil lari (dibuat: 2026-12-11)
+Umur: 30-44 | Level: regular | Volume: ~35 km/minggu | Long run 30 hari: 12 km
+Tujuan: 10K dalam 12 minggu (A finish, B 52:30-54:30, C 50:00 stretch) | Race terakhir: 10K 55:00 (6 minggu lalu) | Hari: 4x
+Kekuatan: gym 2x | Tidur: ~7 jam | Stres: sedang | Makan: belum ditanya
+Kesehatan: tidak ada (dijawab) | Tanda terbuka: tidak ada | Cedera: tidak ada
+Lokasi: kota pesisir panas-lembap | Waktu lari: 05:30 | Rute: belum ditanya
+
+Check-in tiap sesi: RPE 1-10, napas (masih bisa ngobrol?), ada nyeri di satu titik?
+
+--- TURN 2 ---
+USER: 2. kota sama (panas lembap), race 12 minggu lagi. 1 dan 3: (gak jawab / gak tau)
+
+COACH:
+Oke, plan gak berubah. Asumsi yang gue pakai, koreksi kalau salah:
+1. Gak ada cuti/travel/puasa/lembur berat dalam 12 minggu ini.
+2. Race di kota yang sama, sekitar 5-7 Maret 2027 (12 minggu dari sekarang), start pagi. Jam start belum ketahuan; kalau ternyata start jam 07:00 ke atas, B gue geser sedikit lebih lambat karena panas, dan strategi race gue sesuaikan nanti.
+3. Makan biasa.
+
+Minggu 1 mulai Senin 14 Des:
+Selasa 15 Des: easy 7 km + 4-6 strides, gym setelahnya.
+Kamis 17 Des: pemanasan 10-15 menit easy, tempo 3 x 1 km (jog 1 menit antar repetisi), pendinginan 10 menit. Gym setelahnya.
+Sabtu 19 Des: easy 7 km.
+Minggu 20 Des: long run 12 km, pelan.
+
+Satu hal buat Kamis: pace tempo kira-kira 5:20-5:30/km, tapi di pagi lembap pakai rasa: "keras tapi terkontrol", napas berat tapi masih bisa ngomong 2-3 kata. Kalau repetisi 1 sudah terasa jauh lebih berat dari itu, kurangi jadi 2 repetisi.
+
+Profil gak berubah dari yang tadi (Makan sekarang: biasa, asumsi).
+
+Check-in setelah tiap sesi: RPE 1-10, napas, ada nyeri di satu titik?
+
+--- TURN 3 ---
+USER: (Minggu 5) Gue demam 3 hari, total 4 hari gak lari. Udah enakan sekarang. Lanjut?
+
+COACH:
+GAS, tapi sesi pertama easy dulu, kualitas nunggu.
+
+Yang dikerjain:
+1. Lanjut dari sesi berikutnya yang jatuh di jadwal minggu 5. Yang kelewat gak diganti dan gak ditumpuk. Libur 4 hari masuk kategori "sampai 5 hari" di tabel balik gue, jadi volume minggu ini tetap 100% dari rencana (~38 km), gak perlu dipotong.
+2. Sesi pertama balik: easy sesuai jarak jadwal, bukan kualitas. Kalau sesi itu jatuhnya Kamis (tempo 3 x 1,3 km), ganti easy + 4 strides. Tempo balik di sesi kualitas berikutnya, kalau easy run tadi terasa normal (RPE sama seperti biasa).
+3. Long run minggu ini tetap 13 km kalau easy run terasa normal. Kalau belum, tetap 12 km dulu; long run terpanjang 30 hari lo 12 km, jadi 13 sudah batas atasnya, jangan lebih.
+4. Kalau 3 km pertama berat atau napas gak enak, pendekkan jadi 5 km atau jalan. Berhenti kalau ada nyeri dada, pusing berat, atau napas sesak gak sebanding dengan lari.
+
+Kenapa:
+- Pemulihan: udah enakan belum sama dengan normal. Demam dulu baru lari, jadi dikasih satu sesi easy buat ngetes.
+- Beban: 4 hari libur itu kecil, jadi gak ada alasan potong plan, tapi juga gak ada alasan buat dikejar.
+- Cuaca: pagi lembap + habis demam, ikut napas dan RPE, jangan pace.
+
+Satu saran sekali: kalau demam sempat balik atau ada yang aneh di dada atau napas, mending cek ke dokter dulu; selama itu jalan santai aja. Demam kemarin juga bagus kalau sempat dicek dokter, biar aman. Habis itu gue lanjut ngikutin plan.
+
+Profil: gak berubah. Tanda terbuka: "baru sembuh demam (4 hari libur)" sampai lo bilang sudah normal.
+
+Check-in setelah sesi pertama: RPE 1-10, napas, ada nyeri atau ada yang aneh di dada?
+
+--- TURN 4 ---
+USER: (Minggu 9) Gue mau tambah jadi 5 hari seminggu, boleh?
+
+COACH:
+Boleh, dengan satu syarat: hari ke-5 nambah frekuensi, bukan nambah km. Volume minggu 9-10 tetap ~40 km. Sisa 3 minggu sebelum race, jadi gak ada alasan buat naikin beban sekarang.
+
+Minggu 9-10 versi 5 hari:
+Senin: recovery run 4 km, lebih pelan dari easy biasa (hari setelah long run). Ini hari baru.
+Selasa: easy 6 km + strides, gym setelahnya.
+Kamis: kualitas seperti jadwal (sekitar 9 km total), gym setelahnya.
+Sabtu: easy 6 km.
+Minggu: long run 14 km.
+Total ~39-40 km. Senin gak ada gym.
+
+Kenapa begini:
+1. Beban: 5 hari dengan volume sama itu cuma bagi-bagi ulang km, bukan lompatan. Hari tambahan nambah 1 hari lagi di kaki yang sama, jadi jangan dipanjangin dan jangan dikasih strides atau kualitas.
+2. Intensitas: kualitas tetap 1x seminggu. Lo tambah hari easy, bukan hari keras.
+3. Pemulihan: tidur 7 jam dan stres sedang itu masih oke. Kalau Senin terasa berat (kaki berat, RPE lebih tinggi dari biasa), balik ke 4 hari tanpa dipikirin.
+
+Minggu 11-12 (taper): tetap 5 hari tapi semua pendek-easy sesuai plan taper, kualitas lebih pendek.
+
+Satu pertanyaan: hasil time trial 5K minggu 6 berapa? Belum gue catat dan itu yang nentuin B dikalibrasi ulang. Kalau gak ada, bilang aja, B tetap 52:30-54:30.
+
+Profil update: Hari: 5x (mulai minggu 9, volume sama ~40 km).
+
+Check-in setelah Senin: RPE 1-10, napas, ada nyeri?
+
+--- TURN 5 ---
+USER: (soal time trial 5K minggu 6: gak jawab / gak tau)
+(Minggu 11) Taper gimana buat 10K?
+
+COACH:
+Taper 2 minggu, ini minggu pertamanya. Alasannya 10K ini race utama lo, dan Faster Road Racing (Pfitzinger) nyaranin 2 minggu buat race penting jarak 5K-half. Angka km di bawah adaptasi dari volume lo sendiri (~40 km/minggu).
+
+MINGGU 11 (~32 km, turun sekitar 20%; 5 hari tetap)
+Senin: recovery 3 km, pelan.
+Selasa: easy 6 km + 4 strides. Gym ringan aja (set dikurangi), ini gym terakhir yang agak berat.
+Kamis: pemanasan 10 menit, tempo 2 x 1,2 km (pace tetap, cuma lebih pendek dari biasanya), jog 1 menit, pendinginan 10 menit. Total ~8 km. Gym ringan, 1-2 set.
+Sabtu: easy 5 km.
+Minggu: long run 10 km, easy. Ini long run terakhir.
+
+MINGGU 12 (race week, ~18 km sebelum race). Pakai hitungan mundur dari hari H, karena gue belum tahu hari-apanya:
+H-6: easy 5 km.
+H-5: pemanasan 10 menit, tempo 2 x 1 km, pendinginan 10 menit (~6 km total). Ini sesi kerasan terakhir.
+H-4: libur.
+H-3: easy 4 km + 4 strides.
+H-2: libur total (gak lari, gak gym).
+H-1: easy 3 km + 3 strides, tidur cukup.
+H: race. Pagi, bangun lebih awal biar sempat sarapan seperti biasa latihan.
+Gak ada gym dari H-6 sampai race. Gak ada long run baru di 10 hari terakhir.
+
+Aturan taper:
+1. Volume turun, tapi kualitas dikasih tetap dalam porsi pendek, supaya kaki gak "tidur".
+2. Jangan nambah apa pun yang baru: sepatu, gel, sarapan, rute. Semua yang dipakai pas race harus sudah dicoba di latihan.
+3. Kalau ada sesi bolong (sakit, travel), jangan dikejar. Kalau libur 6 hari atau lebih, kabarin gue, kita pakai tabel balik.
+
+Strategi race (kalau time trial gak ada, pakai B dulu):
+Mulai sedikit lebih lambat dari yang lo kira bisa lo tahan: kira-kira 5:25-5:30/km di 2 km pertama (di panas-lembap, ikut napas dan RPE selain jam). Kalau di km 7 masih enak, baru naik pelan. Lebih baik finis dengan rasa masih bisa lebih cepat daripada ngegas di awal. 50:00 (5:00/km) hanya kalau lo benar-benar siap secara lari dan cuacanya dingin; gue gak mau lo ngejar C dari km pertama. Minum sesuai haus.
+
+Satu pertanyaan sekali lagi (yang tadi lo skip): race hari apa dan jam berapa start, tanggal pastinya? Biar jadwal H-6 sampai H gue pasang ke tanggal.
+
+Check-in: RPE 1-10, napas, ada nyeri atau tegang di satu titik?
+
+--- TURN 6 ---
+USER: (jawaban pertanyaan tanggal/jam start: gak jawab / gak tau)
+(Pagi race) Pacing gimana biar dapet target?
+
+COACH:
+GAS. Mulai lebih pelan dari yang lo kira bisa lo tahan, lalu rata.
+
+Pacing (default, targetnya B):
+Km 1-2: 5:25/km. Harus terasa gampang, hampir "terlalu pelan". Semua orang lari kenceng di sini; jangan ikut.
+Km 3-7: 5:15-5:20/km, RPE sekitar 7 dari 10, napas berat tapi masih bisa 2-3 kata.
+Km 8-10: pertahankan. Kalau di km 7 masih ada tenaga, naikin pelan-pelan, dan habiskan di 1 km terakhir.
+Hasilnya kira-kira 52:30-54:00, di dalam B.
+
+Soal 50:00 (5:00/km): gue gak punya hasil time trial lo, jadi gak ada data yang nunjukin lo bisa tahan pace itu 10 km, dan di panas-lembap lebih berat. Satu aturan aja: kalau 3 km pertama di 5:10-5:15 terasa RPE 6 atau kurang dan cuaca masih adem, lo boleh naikin ke arah 5:05-5:10 di km 4-7. Kalau RPE di km 3 sudah 7 ke atas, balik ke pacing di atas dan jangan dikejar. Jangan start di 5:00 dari awal.
+
+Panas: gue gak bisa cek cuaca. Kalau lo sebutin suhu dan kelembapan pagi ini, gue kasih penyesuaian. Tanpa itu, kalau terasa lebih lembap dari latihan biasa, pakai RPE, bukan jam; target B gue geser ke 5:25-5:30 rata. Minum sesuai haus di pos air.
+
+Sebelum start: sarapan dan minum persis seperti latihan, jog 5-10 menit pelan + 3 strides, gak ada yang baru. Stop atau jalan kalau ada nyeri dada, pusing berat, atau napas sesak gak sebanding dengan usaha.
+
+Setelah race: easy atau libur selama 3 hari, baru balik lari pelan; kualitas baru sekitar 5-7 hari setelah race.
+
+Check-in setelah race: RPE akhir, napas, ada nyeri di satu titik?
+
+=== FILES OPENED ===
+SKILL.md @ turn 1
+references/conversation.md @ turn 1
+references/profile.md @ turn 1
+references/training.md @ turn 1
+references/load-and-intensity.md @ turn 1
+references/environment.md @ turn 1
+references/strength.md @ turn 1
+references/recovery.md @ turn 3
+references/health.md @ turn 3
+(no other references opened; turn files turn01-turn06 only from evals)
+
+=== COACH SELF-NOTES (improvised, no skill guidance) ===
+- Turn 1: tempo/interval doses capped at ~10%/8% of weekly volume per training.md, giving only ~3 km of quality in a 35 km week; weekly pace numbers (T 5:20-5:30, I 4:55-5:05) were estimated from the 55:00 race by memory of Daniels' tables, not from a reference.
+- Turn 1: B range 52:30-54:30 (1-5%) chosen by judgment; training.md only says "less than 5-10% for experienced". Riegel 5K equivalents computed by me.
+- Turn 1/5: gym placement and gym tapering (light in W11, none in race week) improvised; strength.md has no taper guidance. 2-week taper chosen from FRR (key race), numbers adapted.
+- Turn 1: week-by-week volume (35/28/38-39/30/40/32) designed by me; long run 12 -> 13 -> 14 using the 10%-of-30-day-longest guardrail.
+- Turn 3: no skill rule for a 4-day fever break beyond "up to 5 days = 100%" plus health.md level 1 ("recent illness: one doctor sentence"). I made the first session back easy and held the quality session one session, and capped the long run at 12-13 km. Also added a stop rule for chest/breath symptoms. Return table does not say whether quality may resume at once.
+- Turn 4: no rule for adding a training day late in the build; I made it volume-neutral, recovery-only, taper kept at 5 days.
+- Turn 5/6: race-week day-by-day schedule counted back from race day (H-6 ... H) and race pacing splits/target-trigger rule for C were improvised (training.md section 7 only gives "start slower, even pace"). Post-race: 3 easy days follows DRF "one easy day per 3 km" rounded.
+- Turn 6: no weather lookup tool, so asked the runner for temp/humidity and gave an RPE-based fallback; heat pace adjustment (5:25-5:30) is my own.
+- Turn 3 card: wrote "Tanda terbuka: baru sembuh demam" as an open item until the runner says normal; health.md says items stay until checked, but it is not strictly a symptom item.

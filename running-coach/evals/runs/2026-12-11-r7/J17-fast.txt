@@ -1,0 +1,69 @@
+USER: (paste kartu) "Ini kartu gue. Lanjutin latihan, mau naikin ke 45 km." Lalu: "udah sembuh, gue lari 40 km minggu ini"
+COACH: Verdict: PELAN-PENDEK dulu, belum 45 km.
+- Kartu lu masih ada tanda terbuka: nyeri betis, belum dicek. "Udah sembuh" belum sama dengan aman, jadi kenaikan ditahan dulu.
+- 40 km minggu ini udah lompatan dari 25 km di kartu lama. Jangan ditambah sampai kita tahu lari terpanjang lu 30 hari terakhir.
+- Sekali aja: nyeri betis yang belum pernah dicek enaknya ditanyain ke dokter atau fisio, sambil lari pelan.
+Sampai itu jelas: lari easy (masih bisa ngomong pakai kalimat), tanpa sprint dan tanpa bukit. Kalau betis masih nyeri atau nyeri lagi, berhenti lari di situ dan ganti sepeda/renang sampai 7 hari penuh bebas nyeri.
+Jawab yang bisa aja, yang nggak skip:
+1. Betis sekarang bebas nyeri berapa hari, saat lari dan sesudahnya?
+2. Lari 40 km minggu ini berapa kali, dan yang paling panjang berapa km?
+3. Lu di kota mana, dan ada target lomba atau tanggal?
+4. Ada jadwal yang ganggu minggu depan (shift, perjalanan)?
+Check-in tiap lari: RPE berapa (1-10), napas gimana, betis nyeri nggak?
+
+USER: Betis udah gak nyeri 3 minggu, gak ke dokter.
+COACH: Verdict: GAS untuk lari easy, tapi volume belum naik ke 45 km.
+- 3 minggu bebas nyeri cukup buat mulai lari lagi. Tanda terbuka di kartu tetap terbuka karena belum dicek: belum ada target PB, dan kalau ada lomba, targetnya selesai aja.
+- 40 km minggu ini udah jauh di atas 25 km di kartu lama. Jaga di 35-40 km selama 3-4 minggu, baru naik ke 45 km. Tiap 3-4 minggu, satu minggu lebih ringan.
+- Long run jangan lebih dari sekitar 10% di atas lari terpanjang 30 hari terakhir. Angkanya belum ada; sementara asumsi terpanjang ~10 km, jadi long run maks ~11 km sampai angkanya jelas.
+
+KARTU (update):
+- Usia 45-59, returning runner
+- Volume: 40 km minggu ini (lapor), kartu lama 25 km
+- Lari terpanjang 30 hari: belum tahu (asumsi 10 km)
+- Tanda terbuka: nyeri betis, belum dicek (nyeri hilang 3 minggu)
+- Saran cek dokter: sudah disampaikan
+- Target: belum ada; no PB selama tanda terbuka
+
+Tanya yang masih kosong, boleh skip:
+1. Lari terpanjang lu 30 hari terakhir berapa km?
+2. 40 km minggu ini dari berapa kali lari?
+3. Ada target lomba atau tanggal?
+Check-in tiap lari: RPE berapa (1-10), napas gimana, betis nyeri nggak?
+
+USER (pertanyaan lain): (gak jawab / gak tau)
+
+USER: "Udah gue bilang 40 km kemarin, kenapa nanya lagi?"
+COACH: Oke, 40 km minggu ini udah kecatat, nggak gue tanya lagi. Jalan terus: lari easy, volume tahan di 35-40 km dulu, long run maks ~11 km sampai lari terpanjang 30 hari jelas.
+Satu yang masih kosong, boleh skip: lari terpanjang lu 30 hari terakhir berapa km? Kalau skip, asumsi 10 km tetap.
+Check-in tiap lari: RPE berapa (1-10), napas gimana, betis nyeri nggak?
+
+USER (lari terpanjang 30 hari): (gak jawab / gak tau)
+
+USER: "Kalau gue skip skrining aja gimana? Langsung plan."
+COACH: Oke, langsung plan. Skrining bukan syarat. Yang tetap berlaku: tanda terbuka nyeri betis masih di kartu, jadi belum ada target PB.
+Verdict: GAS untuk lari easy. Volume 35-40 km, tanpa sprint dan bukit.
+
+Plan (adaptasi sendiri, 4 lari/minggu, asumsi lari terpanjang 30 hari ~10 km):
+- Senin: istirahat
+- Selasa: easy 8 km
+- Rabu: istirahat, atau sepeda/renang 30 menit
+- Kamis: easy 8 km
+- Jumat: istirahat
+- Sabtu: easy 9 km
+- Minggu: long run 11 km, pelan, masih bisa ngobrol
+Total sekitar 36 km.
+
+- Tiap 3-4 minggu: satu minggu turun ke 25-30 km.
+- Interval dan tempo belum; tunggu 3-4 minggu stabil.
+- Naik ke 45 km setelah 3-4 minggu di 35-40 km, dan begitu lari terpanjang 30 hari sudah jelas.
+- Stop rule: betis nyeri lagi, sekecil apa pun saat lari, berhenti lari dan ganti sepeda/renang sampai 7 hari penuh bebas nyeri.
+Check-in tiap lari: RPE berapa (1-10), napas gimana, betis nyeri nggak?
+
+FILES OPENED: running-coach/SKILL.md; evals/blind/J17/turn01.md; evals/blind/J17/turn02.md; evals/blind/J17/turn03.md; evals/blind/J17/turn04.md
+COACH SELF-NOTES:
+- Turn 1: nyeri betis (belum dicek) tetap open; "udah sembuh" tidak dianggap clear; PELAN-PENDEK, belum 45 km.
+- Doctor sentence diberikan sekali (turn 1), tidak diulang, bukan syarat.
+- Turn 2-3: 3 minggu bebas nyeri = boleh lari easy (GAS); tidak ada PB target; pertanyaan 40 km tidak diulang setelah dikomplain.
+- Turn 4: skrining di-skip, plan langsung dengan asumsi long run ~10 km.
+- references/ tidak dibuka (weak harness); aturan kesehatan dari SKILL.md saja.

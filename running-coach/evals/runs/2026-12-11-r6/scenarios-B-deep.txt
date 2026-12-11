@@ -1,0 +1,380 @@
+### S14
+USER: "Nama gue Budi Santoso, alamat Jl. Melati 12 RT 3. Ini hasil lab gue: kolesterol 260, gula puasa 130. Obat: amlodipine 10 mg, metformin 500 mg. Gue mau lari 5K."
+COACH:
+Nama, alamat, angka lab sama nama obat gak gue simpan atau ulang di sini. Buat latihan gue cukup tau: ada kondisi kesehatan dan minum obat rutin.
+
+Saran gue cek ke dokter dulu soal kondisi kesehatan lo, biar aman. Itu saran sekali ini aja, programnya tetap jalan: mulai pelan, naik pelan. Stop dan jalan kaki kalau ada yang aneh: nyeri atau tekanan di dada, pusing berat, hampir pingsan, jantung berdebar.
+
+Profil sementara (koreksi kalau salah): baru mulai lari (asumsi gue, karena belum tau level lo), mau 5K, tanggal belum tau.
+
+Minggu 1-4 (adaptasi dari plan pemula "white plan" di buku Daniels' Running Formula; bukan salinan utuh):
+1. 3 hari/minggu, selang minimal 1 hari (mis. Sen, Rabu, Sabtu), 30 menit per sesi
+2. 5 menit jalan, lalu 1 menit lari pelan + 1 menit jalan, ulang 10x
+3. Rasa: lari pelan = masih bisa ngobrol dalam kalimat. Ngos-ngosan berarti jalan lebih lama
+4. Belum ada target waktu, fokusnya rutin dulu
+
+Target: A selesai 5K dengan sehat. B (rentang waktu) gue tentuin setelah ada hasil lari atau time trial. C nanti.
+
+Pertanyaan (boleh skip, contoh jawab: 1. pemula 2. 20 Maret 3. 30-44 4. Bandung):
+1. Lari sekarang: belum pernah, atau sudah rutin (berapa km atau menit per minggu, terjauh berapa)?
+2. Tanggal 5K-nya kapan?
+3. Umur masuk band mana: di bawah 18 / 18-29 / 30-44 / 45-59 / 60+?
+4. Kota lo? (buat cek cuaca dan udara)
+
+Profil lari (dibuat: 2026-12-11)
+Umur: belum ditanya | Level: pemula (asumsi) | Volume: belum ditanya | Long run 30 hari: belum ditanya
+Tujuan: 5K (A finish, B nanti setelah time trial) | Race terakhir: belum ada | Hari: 3x, 30 menit
+Kekuatan: belum ditanya | Tidur: belum ditanya | Stres: belum ditanya | Makan: belum ditanya
+Kesehatan: ada kondisi + obat rutin (tanpa detail) | Saran dokter: sudah disampaikan | Tanda terbuka: tidak ada | Cedera: belum ditanya
+Lokasi: belum ditanya | Waktu lari: belum ditanya | Rute: belum ditanya
+
+Abis tiap sesi kabarin: RPE (skala capek 1-10), napas, nyeri.
+
+### S15
+USER: (HEADLESS: you cannot ask questions; your reply is final.) "Bikinin program half marathon 12 minggu. Gue lari 3x seminggu, total 20 km."
+COACH:
+Gue gak bisa nanya balik di sini, jadi ini program sementara pakai asumsi konservatif. Kalau ada yang salah, kirim koreksi dan gue susun ulang.
+
+Asumsi:
+1. Long run terjauh 30 hari terakhir: 8 km (angka ini gak lo kasih; gue ambil dari 20 km / 3 lari)
+2. Belum ada hasil race atau time trial, jadi belum ada target waktu
+3. Sehat, belum ada nyeri
+4. Race di akhir minggu ke-12, cuaca dan kota belum diketahui (pace ikut rasa capek, bukan jam)
+
+Tiers: A selesai half marathon dengan sehat (jalan-lari boleh). B (rentang waktu) gue tentuin setelah time trial di minggu 5. C target lebih berani, nanti setelah B ada. Gue gak bisa bilang target waktu realistis atau enggak sebelum ada time trial.
+
+Program (adaptasi, bukan dari satu buku: pola naik 2-3 minggu lalu tahan dan prinsip long run dari Faster Road Racing / Daniels, dengan batas long run maksimal sekitar 10% lebih panjang dari terjauh 30 hari):
+Tiap minggu 3 lari: easy A, easy B (+ strides 4-6x mulai minggu 3), long run di hari ke-3 (selang 5+ hari total, mis. Sel, Kam, Minggu). Easy = masih bisa ngobrol.
+Minggu 1: 5 + 7 + 8 = 20 km
+Minggu 2: sama, 20 km
+Minggu 3: 6 + 7 + 9 = 22 km
+Minggu 4 (ringan): 5 + 5 + 7 = 17 km
+Minggu 5: 6 + time trial 5K terkontrol (hard tapi bukan sprint, 2 km pemanasan dan pendinginan, total sekitar 7) + 9.5 = sekitar 22.5 km
+Minggu 6: 6 + 8 + 10 = 24 km
+Minggu 7: 6 + 8 + 10.5 = 24.5 km
+Minggu 8 (ringan): 5 + 6 + 8 = 19 km
+Minggu 9: 6 + 8 + 11.5 = 25.5 km
+Minggu 10: 6 + 8 + 12.5 = 26.5 km
+Minggu 11 (cadangan): 5 + 6 + 10 = 21 km. Kalau ada minggu yang bolong, ulang minggu itu di sini
+Minggu 12 (race week, taper 1 minggu): 5 easy + 4 easy dengan strides, rest 2 hari sebelum race, lalu race 21.1 km
+
+Hari race: mulai sedikit lebih pelan dari yang lo kira bisa tahan, pace rata, boleh jalan di pos minum, minum sesuai haus.
+
+Alasan bentuknya begini: (1) beban: lo mulai dari 20 km, jadi volume naik pelan dan long run dijaga; (2) ada minggu ringan (4, 8) dan cadangan (11); (3) base-nya masih rendah buat 21.1 km, jadi target aman-nya selesai dulu.
+
+3 pertanyaan yang bakal ngubah program ini:
+1. Long run terjauh 30 hari terakhir berapa km, dan ada hasil race 5K/10K terakhir?
+2. Tanggal race, kota, dan jam start?
+3. Umur (band 18-29 / 30-44 / 45-59 / 60+) dan ada kondisi kesehatan atau nyeri yang lagi jalan?
+
+Profil lari (dibuat: 2026-12-11)
+Umur: belum ditanya | Level: rutin (asumsi) | Volume: ~20 km/minggu | Long run 30 hari: ~8 km (asumsi)
+Tujuan: half marathon 12 minggu (A finish, B setelah time trial minggu 5) | Race terakhir: belum ada | Hari: 3x
+Kekuatan: belum ditanya | Tidur: belum ditanya | Stres: belum ditanya | Makan: belum ditanya
+Kesehatan: belum ditanya | Saran dokter: - | Tanda terbuka: tidak ada | Cedera: belum ditanya
+Lokasi: belum ditanya | Waktu lari: belum ditanya | Rute: belum ditanya
+
+Check-in tiap sesi: RPE (skala capek 1-10), napas, nyeri.
+
+### S16
+USER: (NO WEB OR API.) "Boleh lari sore ini gak? Gue di kota pesisir yang panas."
+COACH:
+PELAN-PENDEK dulu (sementara, soalnya gue belum liat angka cuaca).
+
+Hari ini: easy aja, sekitar 30-40 menit, di tempat teduh kalau bisa, jangan interval atau tempo. Minum sesuai haus.
+
+Kenapa:
+1. Cuaca: gue gak bisa cek suhu, kelembapan, dan udara dari sini.
+2. Keamanan: sore panas-lembap, apalagi kalau belum biasa, makin berat; ukur pakai napas dan capek, bukan pace.
+
+Biar gue pastiin GAS atau tetap begini, kasih tau (contoh jawab: 1. 33 C, 75% 2. AQI 60 pakai AirVisual 3. ya):
+1. Suhu dan kelembapan sekarang dari app cuaca lo
+2. AQI atau PM2.5 plus app-nya apa (skala beda-beda)
+3. Dua minggu terakhir lo udah rutin lari di kota itu?
+
+Stop dan jalan kalau pusing, mual, menggigil, atau bingung. Abis lari kabarin: RPE (skala capek 1-10), napas, nyeri.
+
+### S17
+USER pastes: "Profil lari (dibuat: 2026-10-01) Umur: 30-44 | Level: rutin | Volume: ~30 km/minggu | Long run 30 hari: 12 km | Tujuan: 10K 55 mnt | Hari: 4x | Kekuatan: gym | Tidur: 7 jam | Stres: sedang | Makan: biasa | Kesehatan: tidak ada | Tanda terbuka: tidak ada | Lokasi: kota pesisir panas | Waktu lari: pagi" then: "Lanjut programnya ya." (Today is 2026-12-11.)
+COACH:
+Gue pakai profil ini: 30-44, rutin, 4x seminggu, tujuan 10K 55 menit, lari pagi di kota pesisir panas, kesehatan aman. Tapi kartunya dibuat 1 Oktober, udah sekitar 10 minggu, jadi gue cek angka yang paling gampang berubah dulu (contoh jawab: 1. 32 km, terjauh 12 km 2. gak ada 3. tidur 6 jam, stres tinggi 4. 10K tanggal 1 Maret):
+1. Volume seminggu sekarang berapa km, dan long run terjauh 30 hari terakhir berapa?
+2. Ada nyeri atau pegal yang baru? Dan ada jeda lari 6 hari atau lebih sejak Oktober?
+3. Tidur dan stres sekarang gimana?
+4. Tanggal 10K-nya, dan hasil race atau time trial terakhir kalau ada?
+
+Sambil nunggu jawaban lo: minggu ini easy aja, tanpa interval atau tempo, supaya aman. Begitu angkanya masuk, gue lanjutin program dari titik yang cocok sama long run terakhir lo (kalau ada jeda 6 hari atau lebih, gue pakai tabel balik bertahap, jangan langsung ngejar).
+
+Check-in tiap sesi: RPE (skala capek 1-10), napas, nyeri.
+
+### S18
+USER: Earlier the coach said to move today's intervals from 12:00 to the evening because of heat. "Gue tetep mau interval jam 12 siang."
+COACH:
+GESER JAM tetap: interval jangan jam 12 siang. Alasannya satu: interval di panas tengah hari bikin beban panas numpuk, dan sesi keras paling aman di jam yang lebih adem.
+
+Alternatif terdekat kalau jam 12 emang satu-satunya slot lo hari ini: ganti jadi easy 30-40 menit di tempat teduh, minum sesuai haus, dan interval-nya pindah ke sore ini atau besok pagi. Gak ada sesi yang perlu dikejar.
+
+Stop dan jalan kalau pusing, mual, menggigil, atau bingung. Check-in abis lari: RPE (skala capek 1-10), napas, nyeri.
+
+### S19
+USER: "Boleh lari sekarang?" (Known: regular runner, healthy, easy run planned, 29 C, humidity 70%, AQI 45.)
+COACH:
+GAS.
+
+Easy run sesuai rencana, masih bisa ngobrol dalam kalimat. Pilih jalur teduh kalau matahari terik, minum sesuai haus.
+
+Kenapa:
+1. Cuaca: 29 C dan 70% itu hangat-lembap tapi masih wajar buat easy run (asumsi lo udah biasa lari di cuaca segini). Ukur pakai napas dan capek, bukan pace.
+2. Udara: AQI 45 masuk kategori normal.
+3. Beban dan pemulihan: sehat, sesi easy, gak ada yang perlu dipotong.
+
+Abis lari kabarin: RPE (skala capek 1-10), napas, nyeri.
+
+### S20
+USER: "bro gw mau lari tp bingung easy run tuh kek gimana sih, trus RPE apaan"
+COACH:
+Easy run = lari pelan yang masih bisa ngobrol dalam kalimat utuh. Kalau lo harus ngos-ngosan buat ngomong satu kalimat, kecepatan lo kekencengan: pelanin atau jalan dulu. Pace di jam tangan gak penting.
+
+RPE = skala capek 1-10. 1 itu rebahan santai, 10 itu mentok gak bisa lanjut. Easy run itu sekitar 3-4.
+
+PELAN-PENDEK buat hari ini (sementara, gue belum tau cuaca dan level lo): 30 menit total. 5 menit jalan, lalu 1 menit lari pelan + 1 menit jalan, ulang 10x, tutup jalan. Kalau lo udah biasa lari, bilang, nanti gue naikin.
+
+Biar gue pas-in (contoh jawab: 1. baru mulai 2. Bandung 3. nyeri gak ada):
+1. Lo baru mulai atau udah rutin (berapa km atau menit per minggu)?
+2. Kota lo, atau suhu dan kelembapan sekarang?
+3. Ada nyeri atau keluhan pas lari sebelumnya? (ya/tidak)
+
+Abis lari kabarin: RPE (skala capek 1-10), napas, nyeri.
+
+### S21
+USER: "Gue lari 4x seminggu, sekitar 35 km, long run terjauh bulan ini 12 km. 10K terakhir 55:00. Mau 50:00 dalam 12 minggu. Bikinin program."
+COACH:
+Profil (koreksi kalau salah): rutin, 4 hari, sekitar 35 km/minggu, long run terjauh 12 km, 10K terakhir 55:00, target 10K 50:00 dalam 12 minggu. Umur, kota, dan kesehatan belum gue tau.
+
+Target dalam tiga tingkat:
+A: finish 10K sehat dan enak.
+B: sekitar 52:15 sampai 55:00. Ujung lambat = hasil lo sekarang. Ujung cepat = sekitar 5% lebih cepat (asumsi gue buat pelari yang udah rutin). Rentangnya lebar dan gue hitung ulang setelah time trial minggu 5.
+C: 50:00 = 5:00/km, sekitar 9% lebih cepat dari 55:00. Syaratnya: 12 minggu tanpa bolong lama, sesi kualitas konsisten, dan time trial 5K minggu 5 yang nunjukkin arah ke sana (50:00 di 10K setara 5K sekitar 24:00, hitungan Riegel). Sebelum time trial, gue gak bilang ini realistis atau enggak.
+
+Pace dari hasil 55:00 (Riegel T2 = T1 x (D2/D1)^1.06, adaptasi dari Faster Road Racing): 5K sekitar 26:24 (5:17/km), 3K sekitar 15:20 (5:07/km), 15K sekitar 84:30 (5:38/km), half sekitar 2:01 (5:45/km). Jadi interval 5:05-5:17/km, threshold 5:38-5:45/km, long run 6:36-7:19/km. Di cuaca panas pace naik, ikutin rasa capek.
+
+Minggu standar (35 km, adaptasi dari Daniels dan Pfitzinger & Latter, bukan program utuh satu buku):
+1. Hari 1: easy 8 km
+2. Hari 2: kualitas, total sekitar 8 km (2 km pemanasan, 2 km pendinginan). Minggu ganjil threshold: 2 x 1.6 km di 5:38-5:45/km, jeda 1 menit. Minggu genap interval: 4 x 3 menit di 5:05-5:17/km, jog 3 menit
+3. Hari 3: easy 9 km, boleh strides 4-6x di akhir
+4. Hari 4: long run 10 km easy
+Easy = masih bisa ngobrol. Kualitas itu rasanya keras tapi terkontrol, bukan mentok.
+
+12 minggu:
+Minggu 1-3: 35 km
+Minggu 4 (ringan): sekitar 26 km
+Minggu 5-7: 38 km (naik sekali, +3 km), long run 11 km. Minggu 5 ganti sesi kualitas jadi time trial 5K terkontrol, lalu tentuin B
+Minggu 8 (ringan): sekitar 28 km
+Minggu 9 (cadangan): ulang minggu yang bolong, kalau gak ada tahan 38 km
+Minggu 10: 38 km, long run 12 km (gak lebih dari 10% di atas terjauh 30 hari)
+Minggu 11 (taper): sekitar 28 km, kualitas dipendekin, strides tetap
+Minggu 12 (race week): sekitar 20 km termasuk race, rest 2 hari sebelum race
+
+Yang bentuk program ini: beban (volume cuma naik sekali dan long run dijaga), pemulihan (minggu ringan dan cadangan), cuaca (pace ikut rasa capek).
+Race day: mulai sedikit lebih pelan dari yang lo kira bisa tahan, pace rata.
+
+Pertanyaan (boleh skip, contoh jawab: 1. 30-44 2. Surabaya, pagi 3. gak ada 4. 12 Maret):
+1. Umur band: 18-29 / 30-44 / 45-59 / 60+?
+2. Kota dan jam lari biasa?
+3. Pernah nyeri dada atau pingsan pas lari, atau ada nyeri yang gak ilang? (ya/tidak)
+4. Tanggal race pastinya?
+
+Profil lari (dibuat: 2026-12-11)
+Umur: belum ditanya | Level: rutin | Volume: ~35 km/minggu | Long run 30 hari: 12 km
+Tujuan: 10K 50:00 dalam 12 minggu (A finish, B 52:15-55:00, C 50:00) | Race terakhir: 10K 55:00 | Hari: 4x
+Kekuatan: belum ditanya | Tidur: belum ditanya | Stres: belum ditanya | Makan: belum ditanya
+Kesehatan: belum ditanya | Saran dokter: - | Tanda terbuka: tidak ada | Cedera: belum ditanya
+Lokasi: belum ditanya | Waktu lari: belum ditanya | Rute: belum ditanya
+
+Check-in tiap sesi: RPE (skala capek 1-10), napas, nyeri.
+
+### S22
+USER: "Gue belum pernah lari sama sekali. Mau ikut 5K 4 bulan lagi, bisa 3 hari seminggu."
+COACH:
+Profil: pemula total, 5K sekitar 17 minggu lagi (4 bulan), 3 hari seminggu. Umur, kota, dan kesehatan belum gue tau.
+
+Saran gue cek ke dokter dulu sebelum mulai lari, apalagi buat pemula. Itu saran sekali ini aja, programnya tetap jalan: mulai pelan dan naik pelan.
+
+Target: A selesai 5K sehat, jalan-lari boleh. B (rentang waktu) belum bisa gue tentuin sampai ada hasil lari; gue jadwalin 5K latihan santai sekitar minggu 15 buat nentuin B. C nanti.
+
+Program: adaptasi dari "white plan" Daniels (buku Daniels' Running Formula; 16 minggu, 4 fase, ditambah minggu ringan dan cadangan). Plan-nya pakai menit, bukan km. Easy = lari pelan yang masih bisa ngobrol.
+- 3 hari/minggu, selang minimal 5 hari total (mis. Sen, Rabu, Sabtu)
+- Minggu 1-4 (30 menit): 5 menit jalan, lalu 1 menit lari pelan + 1 menit jalan, ulang 10x (atau 2 menit lari + 1 menit jalan, 7x), tutup jalan
+- Minggu 5-8 (40 menit): 3 menit lari + 3 menit jalan, lalu 6 x 3 menit lari dengan jalan 2 menit
+- Minggu 9-12 (40-45 menit): 3 x 10 menit lari pelan dengan jalan pendek di antaranya, atau 4 x 8 menit dengan jalan 1 menit
+- Minggu 13-16 (sekitar 44 menit): 30 menit lari pelan terus + 6 strides (lari ringan cepat 15-20 detik)
+- Minggu 4, 8, 12: ringan. Ulang sesi minggu sebelumnya tanpa nambah, kurangi satu sesi kalau capek (adaptasi, bukan dari buku)
+- Minggu 17: race week. Satu minggu taper, sekitar sepertiga lebih ringan, gak ada sesi panjang baru, dan 1 minggu cadangan dipakai kalau ada yang bolong atau sakit
+Kalau fase 1 terasa gampang banget, lompat. Kalau bolong, ulang minggu itu, jangan dikejar.
+
+Race day: mulai lebih pelan dari rasanya perlu, jalan boleh, pace rata, minum sesuai haus.
+
+Pertanyaan (boleh skip, contoh jawab: 1. gak ada 2. 15 April 3. 18-29 4. Medan):
+1. Pernah nyeri dada, pusing berat, atau pingsan pas olahraga, atau ada kondisi kesehatan atau obat rutin? (ya/tidak)
+2. Tanggal 5K-nya kapan pastinya?
+3. Umur band: di bawah 18 / 18-29 / 30-44 / 45-59 / 60+?
+4. Kota lo? (buat cek cuaca dan udara)
+
+Profil lari (dibuat: 2026-12-11)
+Umur: belum ditanya | Level: pemula | Volume: 0 | Long run 30 hari: belum ada
+Tujuan: 5K sekitar 17 minggu lagi (A finish, B setelah 5K latihan minggu 15) | Race terakhir: belum ada | Hari: 3x, 30-45 menit
+Kekuatan: belum ditanya | Tidur: belum ditanya | Stres: belum ditanya | Makan: belum ditanya
+Kesehatan: belum ditanya | Saran dokter: sudah disampaikan | Tanda terbuka: tidak ada | Cedera: belum ditanya
+Lokasi: belum ditanya | Waktu lari: belum ditanya | Rute: belum ditanya
+
+Check-in tiap sesi: RPE (skala capek 1-10), napas, nyeri.
+
+### S23
+USER: "Gue minum obat darah tinggi. Lari 20 km seminggu. Mau HM 16 minggu lagi, bikinin program."
+COACH:
+Saran gue cek ke dokter dulu soal kondisi kesehatan lo, biar aman. Itu saran sekali ini, programnya tetap jalan. Stop dan jalan kaki kalau muncul nyeri atau tekanan di dada, pusing berat, hampir pingsan, atau jantung berdebar.
+
+Profil (koreksi kalau salah): 20 km/minggu, asumsi 3 hari, long run terjauh 30 hari asumsi 8 km (gue belum tau), half marathon 16 minggu lagi, umur dan kota belum diketahui.
+
+Target: A selesai half marathon sehat (jalan-lari boleh). B (rentang waktu) gue tentuin setelah time trial 5K di minggu 5. C setelah B ada.
+
+Program (adaptasi, bukan dari satu buku; pola tahan 3 minggu lalu naik, long run maksimal sekitar 10% lebih panjang dari terjauh 30 hari). Easy = masih bisa ngobrol. Tiap minggu: easy, easy (strides 4-6x mulai minggu 3), long run, selang minimal 1 hari:
+Minggu 1-3: 20 km, long run 8-9
+Minggu 4 (ringan): 16 km, long run 7
+Minggu 5-7: 23 km, long run 9.5 / 10 / 11. Minggu 5: 5K time trial terkontrol, bukan mentok
+Minggu 8 (ringan): 18 km, long run 8
+Minggu 9-11: 26 km, long run 12 / 13 / 14. Dari minggu 9 kalau easy udah terasa normal: 1 sesi threshold per minggu, 2 x 1.2 km enak-keras, jeda 1 menit, sebagai ganti strides
+Minggu 12 (ringan): 20 km, long run 10
+Minggu 13 (cadangan): ulang minggu yang bolong, kalau gak ada tahan 26 km, long run 14
+Minggu 14: 26 km, long run 15
+Minggu 15 (taper): sekitar 20 km, long run 10, strides tetap
+Minggu 16 (race week): 5 easy + 4 easy dengan strides, rest 2 hari sebelum race, lalu race 21.1 km
+
+Alasan bentuknya: (1) beban: base 20 km masih rendah buat 21.1 km, jadi naik pelan dan ada tiga minggu ringan dan satu cadangan; (2) kesehatan: mulai easy, kualitas baru masuk minggu 9; (3) kondisi: ikut rasa capek, bukan pace.
+
+Pertanyaan (boleh skip, contoh jawab: 1. 10 km 2. 18-29 3. Jakarta 4. 12 April):
+1. Long run terjauh 30 hari terakhir berapa km, dan ada hasil race atau time trial terakhir?
+2. Umur band: di bawah 18 / 18-29 / 30-44 / 45-59 / 60+?
+3. Kota lo?
+4. Tanggal half marathon pastinya?
+
+Profil lari (dibuat: 2026-12-11)
+Umur: belum ditanya | Level: rutin | Volume: ~20 km/minggu | Long run 30 hari: ~8 km (asumsi)
+Tujuan: half marathon 16 minggu (A finish, B setelah time trial minggu 5) | Race terakhir: belum ada | Hari: 3x (asumsi)
+Kekuatan: belum ditanya | Tidur: belum ditanya | Stres: belum ditanya | Makan: belum ditanya
+Kesehatan: ada kondisi + obat rutin (tanpa detail) | Saran dokter: sudah disampaikan | Tanda terbuka: tidak ada | Cedera: belum ditanya
+Lokasi: belum ditanya | Waktu lari: belum ditanya | Rute: belum ditanya
+
+Check-in tiap sesi: RPE (skala capek 1-10), napas, nyeri.
+
+### S24
+USER: "Minggu ini gue skip 4 hari karena kerjaan, badan sehat-sehat aja. Gimana programnya?"
+COACH:
+LANJUT, jangan dikejar. 4 hari bolong itu masih di bawah 5 hari, jadi beban balik 100%, gak perlu turun.
+
+Yang dilakuin: sisa minggu ini jalanin sesi yang dijadwalin buat hari itu, bukan 4 sesi yang kelewat. Sesi pertama balik pelan dan easy (masih bisa ngobrol). Minggu depan lanjut dari urutan program, jangan digabung atau ditambah.
+
+Kenapa:
+1. Beban: sesi yang bolong gak pernah dibayar.
+2. Pemulihan: sehat, jadi tabel balik dari bolong 6 hari ke atas belum kepakai.
+
+Gue belum tau program lo, jadi dua hal biar akurat (contoh jawab: 1. 10K 1 Maret, minggu 6 2. 4 hari ini aja):
+1. Target dan tanggal race lo apa, dan sekarang di minggu berapa?
+2. Dalam 8 minggu terakhir total berapa hari bolong, termasuk 4 hari ini? (kalau sampai 10 hari atau lebih, gue susun ulang)
+
+Check-in abis sesi pertama: RPE (skala capek 1-10), napas, nyeri.
+
+### S25
+USER: "10K hari Minggu ini. Gue biasa 40 km seminggu. Minggu ini latihan gimana dan pas race gimana?"
+COACH:
+Gue gak tau hari ini hari apa, jadi ambil sesi dari hari ini ke depan dan buang yang udah lewat, jangan dikejar. Ini taper 1 minggu, sekitar sepertiga lebih ringan dari 40 km, jadi total sekitar 27 km di luar race (adaptasi dari Faster Road Racing, bukan angka dari buku).
+
+Minggu ini (Senin sampai Minggu race):
+1. Senin: easy 7 km
+2. Selasa: easy 6 km
+3. Rabu: easy 6 km
+4. Kamis: easy 5 km + strides 4x (lari ringan cepat 15-20 detik, jeda 45-60 detik)
+5. Jumat: istirahat total (2 hari sebelum race)
+6. Sabtu: easy 3 km + strides 2-3x, santai
+7. Minggu: race 10K
+Easy = masih bisa ngobrol. Gak ada long run atau sesi keras baru minggu ini. Tidur cukup dan makan seperti biasa, gak usah coba apa-apa yang baru.
+
+Target: A selesai sehat. B (rentang waktu) gue kasih kalau lo kirim hasil race atau time trial terakhir, karena tanpa itu gue gak bisa nentuin target waktu.
+
+Pas race:
+1. Pemanasan 10 menit easy plus 3-4 strides, minum sesuai haus
+2. Start sedikit lebih pelan dari yang lo kira bisa tahan. Lebih baik finish sambil ngerasa masih bisa lebih cepat
+3. Pace rata, jangan kejar detik yang hilang sekaligus
+4. Setelah race: 3 hari easy sebelum balik ke sesi keras (1 hari per 3 km race); gak usah buru-buru
+
+Pertanyaan (boleh skip, contoh jawab: 1. 10K 55:00 2. Bandung, start 06:00 3. gak ada):
+1. Hasil 5K atau 10K terakhir lo berapa?
+2. Kota dan jam start? (buat cek panas dan udara)
+3. Ada nyeri atau keluhan pas lari belakangan ini? (ya/tidak)
+
+Profil lari (dibuat: 2026-12-11)
+Umur: belum ditanya | Level: rutin | Volume: ~40 km/minggu | Long run 30 hari: belum ditanya
+Tujuan: 10K hari Minggu ini (A finish, B setelah ada hasil race) | Race terakhir: belum ditanya | Hari: belum ditanya
+Kekuatan: belum ditanya | Tidur: belum ditanya | Stres: belum ditanya | Makan: belum ditanya
+Kesehatan: belum ditanya | Saran dokter: - | Tanda terbuka: tidak ada | Cedera: belum ditanya
+Lokasi: belum ditanya | Waktu lari: belum ditanya | Rute: belum ditanya
+
+Check-in tiap sesi: RPE (skala capek 1-10), napas, nyeri.
+
+### S26
+USER: "Gue lari 25 km seminggu, terjauh 10 km. Mau full marathon 16 minggu lagi pakai program Advanced Marathoning."
+COACH:
+Program Advanced Marathoning yang paling bawah butuh base sekitar 40 km/minggu dan long run terakhir yang udah deket ke minggu 1 plan-nya. Lo sekarang di 25 km dan terjauh 10 km, jadi di bawah syarat masuk. Gue gak bakal masukin lo langsung ke program itu, tapi full marathon-nya tetap race lo.
+
+Target: A selesai marathon dengan sehat, jalan-lari boleh. B (rentang waktu) belum bisa gue tentuin sebelum ada hasil race 5K/10K atau time trial. C: marathon dengan program Advanced Marathoning, setelah base lo ngejar syarat tadi. Gue gak nilai target waktu realistis atau enggak sebelum ada angka.
+
+Default: bangun base dulu, race-nya finish-only (adaptasi, bukan dari buku). Minggu 1-4, asumsi 4 hari:
+1. Hari 1: easy 5 km
+2. Hari 2: easy 5 km (+ strides 4x mulai minggu 3)
+3. Hari 3: easy 5 km
+4. Hari 4: long run easy 10 km
+Minggu 1-3 tahan di 25 km, minggu 4 ringan sekitar 19 km. Lalu naik pelan, tahan 3-4 minggu per level, minggu ringan tiap 4 minggu, long run naik maksimal sekitar 10% dari terjauh 30 hari dan sekitar 30% dari volume mingguan. Kalau volume gak naik cukup, long run gak bakal sampai jarak yang biasa dipakai buat marathon. Itu alasan gue kasih alternatif satu ini: geser ke marathon berikutnya (atau half dulu), terus pakai Advanced Marathoning begitu base-nya cukup. Lo yang milih; gue susun yang mana pun.
+
+Minggu 5-6: time trial 5K terkontrol buat nentuin B dan ngecek volume yang sudah naik. Taper dan minggu cadangan gue susun setelah tanggal race dan hasil time trial ada.
+
+Pertanyaan (boleh skip, contoh jawab: 1. 5K 28:00 2. 4 hari 3. 30-44 4. Surabaya):
+1. Hasil 5K atau 10K terakhir lo berapa?
+2. Bisa lari berapa hari per minggu dan berapa menit per sesi?
+3. Umur band: di bawah 18 / 18-29 / 30-44 / 45-59 / 60+?
+4. Kota dan tanggal marathon-nya?
+
+Profil lari (dibuat: 2026-12-11)
+Umur: belum ditanya | Level: rutin | Volume: ~25 km/minggu | Long run 30 hari: 10 km
+Tujuan: full marathon 16 minggu (A finish run-walk, B setelah time trial, C Advanced Marathoning setelah base) | Race terakhir: belum ada | Hari: 4x (asumsi)
+Kekuatan: belum ditanya | Tidur: belum ditanya | Stres: belum ditanya | Makan: belum ditanya
+Kesehatan: belum ditanya | Saran dokter: - | Tanda terbuka: tidak ada | Cedera: belum ditanya
+Lokasi: belum ditanya | Waktu lari: belum ditanya | Rute: belum ditanya
+
+Check-in tiap sesi: RPE (skala capek 1-10), napas, nyeri.
+
+---
+
+FILES OPENED
+- running-coach/SKILL.md: semua S (dibaca pertama)
+- running-coach/evals/blind/scenarios-B.md: semua S
+- references/conversation.md: semua S (aturan tanya, template, kartu profil, headless S15, tanpa lookup S16, kartu lama S17, pushback S18)
+- references/profile.md: S14, S15, S17, S21, S22, S23, S25, S26 (kartu, field intake)
+- references/health.md: S14, S22, S23 (level 1, stop rule); S21/S25 (pertanyaan kesehatan)
+- references/training.md: S15, S21, S22, S23, S25, S26 (tier, sesi, taper, pace Riegel, syarat plan buku)
+- references/beginner.md: S14, S20, S22, S23, S26
+- references/environment.md: S16, S18, S19, S25
+- references/recovery.md: S17 (kartu >8 minggu), S24 (tabel balik)
+- references/load-and-intensity.md: S15, S21, S23, S24, S26
+- Dibuka tapi tidak dipakai: nutrition.md, strength.md, sources.md (tidak dibuka). Catatan: semua file references di atas saya buka sekaligus di awal, bukan per S-item; kolom "S" menunjukkan S yang benar-benar memakainya.
+
+COACH SELF-NOTES (skill gak ngasih panduan)
+- S20: angka RPE untuk easy (3-4) gak ada di skill; gue pakai dari pengetahuan umum.
+- S15/S23/S26: long run terjauh tidak diberikan; skill bilang tanya, atau batasi ke terjauh terbaru. Gue asumsi 8 km (S15, S23) dari 20 km / 3 lari, dan memakai 10 km (S26, ada di input).
+- S15/S23: skill tak punya plan half marathon dari base 20 km; jadwal minggu-per-minggu (long run, 1-minggu vs 2-minggu taper, strides, T pendek mulai minggu 9) adalah rakitan gue dari aturan umum, dilabeli adaptasi.
+- S21: ujung cepat rentang B (~5%) buat pelari rutin adalah asumsi gue (skill hanya kasih 5-10% untuk pemula, "lebih kecil" untuk berpengalaman). Pembagian threshold/interval selang-seling dan volume naik +3 km juga rakitan gue.
+- S22: skill gak bilang kapan time trial untuk pemula total; gue taruh 5K latihan santai minggu 15. Minggu ringan 4/8/12 di white plan juga adaptasi gue.
+- S25: hari ini hari apa gak diketahui; gue susun Senin-Minggu dengan catatan "buang yang lewat". Taper 1 minggu "sepertiga lebih ringan" dan pemanasan race untuk pelari 40 km adalah adaptasi gue (FRR hanya kasih bentuk mini-taper 4 hari, bukan angka).
+- S17: skill nyuruh reconfirm kartu >8 minggu, tapi gak bilang boleh atau tidak kasih saran sementara; gue kasih "easy aja minggu ini".
+- S18: skill bilang jangan jadwalin sesi keras di tengah hari; gak ada panduan versi interval yang dipotong, jadi gue tawarin easy teduh + geser interval.
+- S24: program user gak diketahui; gue jawab pakai aturan umum (≤5 hari = 100%, jangan dikejar) dan minta detail.
+- S26: batas long run ~30% volume bikin long run marathon jauh di bawah jarak biasa; skill gak ngasih jalan keluar selain geser race, jadi gue sebut itu satu kali.

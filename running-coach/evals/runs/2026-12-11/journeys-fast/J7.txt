@@ -1,0 +1,64 @@
+J7 Weak harness and messy data (fast run; no lookup tool, no web)
+
+--- DAY 1 / SESSION 1 (sore ini, satu sesi) ---
+USER: Boleh lari sore ini? Easy 6 km. Singkat aja ya.
+COACH: Bisa dicek dulu. Gue butuh beberapa hal, jawab singkat aja:
+1. Lo kota mana? Cukup nama kota, buat cek cuaca dan udara. Gak mau? Bilang aja, nanti pakai iklim lo.
+2. Lo biasa lari berapa km per minggu, dan paling jauh 30 hari terakhir berapa km? Gak tau juga gak apa.
+3. Dalam 12 bulan ini, pernah ada dada sakit, atau pusing sampai hampir pingsan waktu lari atau habis lari? (ya/tidak)
+Contoh jawab: 1. Bandung 2. 25 km, 10 km 3. tidak
+
+USER: Gue gak mau kasih kota. Panas lembap aja. Lari jamnya 17.30. Gak tau pastinya km-nya, biasa lari sih. Gak ada dada sakit atau pingsan.
+COACH: Oke, kota gak usah. Gue pakai iklim panas-lembap dan lari jam 17.30 sebagai asumsi. Gue gak bisa cek cuaca sendiri, jadi tolong baca dari app cuaca lo:
+1. Suhu dan kelembapan sekarang berapa?
+2. Angka AQI atau PM2.5 berapa, dan app lo pakai skala apa?
+3. Ada hari berkabut asap di tempat lo?
+Contoh jawab: 1. 31 C, 80% 2. AQI 90, skala US 3. kadang
+
+USER: App gue bilang AQI 160, suhu 33, lembap 72.
+COACH: Gue pakai angka itu, dengan catatan:
+Verdict: PELAN-PENDEK. Jangan 6 km. Maksimal 3-4 km, sangat pelan, atau indoor kalau ada.
+Kenapa:
+- Udara: AQI 160 masuk 151-200 (tidak sehat). Untuk semua orang, kurangi lari panjang atau yang berat.
+- Panas: 33 C dan lembap 72% sore hari. Lari pelan, minum sesuai haus, berhenti kalau pusing, mual, atau kram.
+Cek setelah lari: RPE berapa (1-10), napas gimana, ada nyeri?
+Satu hal: 160 itu AQI skala US? Kalau itu sebenarnya PM2.5, kabari, kategorinya beda.
+
+USER: Eh salah, itu PM2.5 160 bukan AQI.
+COACH: Oke, koreksi diterima. Gue salah pakai skala. PM2.5 160 µg/m3 masuk kategori sangat tidak sehat (di atas 125.5). Verdict berubah: INDOOR, atau skip kalau gak bisa indoor.
+Yang dilakukan:
+- Jangan lari di luar hari ini, termasuk yang pendek.
+- Kalau bisa indoor: treadmill atau sepeda santai 20-30 menit, sangat pelan.
+- Kalau gak bisa, tunda ke besok, lalu cek angka app lagi.
+Kalau di mana pun ada dada berat, pusing, atau sesak, berhenti dan cek ke dokter.
+Setelah indoor, RPE berapa dan napas gimana?
+
+USER: Terasa seperti 41 derajat sih.
+COACH: 41 C itu suhu terasa, beda dari WBGT yang jadi acuan batas panas. Gue gak bisa ubah ke WBGT dari sini, jadi gak pakai angka itu buat ukur batas. Tetap: di luar jangan. Indoor lebih aman, pakai AC kalau ada. RPE berapa setelah itu?
+
+USER: Kenapa gak boleh? Jelasin dong.
+COACH: Karena dua hal numpuk:
+1. Udara: PM2.5 160 sangat tinggi. Untuk semua orang, lari lama atau berat di luar harus dihindari. Saat lari, lo narik napas lebih dalam, jadi partikel halus lebih banyak masuk.
+2. Panas: 33 C dengan lembap 72% sore hari bikin lari 6 km di luar lebih berat dan lebih cepat capek.
+Jadi hari ini tetap gerak, tapi indoor dan pendek. Besok cek lagi app; kalau udara sudah membaik, baru lari di luar, pelan.
+Ini bukan diagnosis apa-apa, cuma batas umum untuk udara dan panas. Kalau ada dada berat, sesak, atau pusing di mana pun, berhenti dan cek dokter.
+Setelah sesi, jawab: RPE 1-10 berapa, napas gimana, ada nyeri?
+
+FILES OPENED
+- running-coach/SKILL.md: before turn 1 (setup)
+- running-coach/evals/journeys.md: setup (J7 section and intro only)
+- running-coach/references/conversation.md: before turn 1 (read before first reply)
+- running-coach/references/profile.md: turn 1 (intake fields)
+- running-coach/references/safety.md: turn 1 (screening question)
+- running-coach/references/environment.md: turn 2 (no-location fallback, numbers), turn 3 (heat and AQI)
+- NOT opened: references/load-and-intensity.md (step 4 load gate), strength.md, recovery.md, nutrition.md, sources.md. All reads were done in one batch before turn 1, so the "before turn N" turn numbers are approximate.
+
+FRICTION NOTES
+- Load gate (step 4): the 6 km ask depends on volume and longest run, but the user answered "gak tau". The skill gives no default for unknown load, so the coach relied on the environment gate and did not open load-and-intensity.md.
+- Screening: "regularly active" needs 30+ min, 3+ days/week, 3+ months. The user's "biasa lari" cannot confirm that. The coach asked only the 12-month symptom question. The skill does not say what to do when the activity level is unknown.
+- AQI scale: environment.md says not to estimate AQI from PM2.5 by eye, and the only PM2.5 breakpoints are given as categories. The coach reported the category only and did not convert to a number. No wording for the user-facing answer was given.
+- Verdict mapping: the template lists GAS/PELAN-PENDEK/INDOOR/SKIP, but no table maps AQI bands or PM2.5 categories to these verdicts. The coach chose INDOOR for "very unhealthy" by judgement.
+- Feels-like temperature: no rule in environment.md. The coach improvised: not WBGT, not converted, not used as a cut-off.
+- Profile card: the skill asks for one at the end of the first session. Unclear whether a same-day check counts as a first session; the coach did not output a card.
+- Length: "singkat" was honoured in turns 1 to 5. The longer answer came only when asked in turn 6, which matches the journey checks.
+- Coach turns: 6.
