@@ -24,7 +24,7 @@ Evidence level: mixed. Prefer soft guidance over pass/fail rules.
 - Race-pace segments and the race itself: pace governs (courses have km markers), with one HR or effort abort line.
 - Strides and reps under about 30 s: feel governs; HR cannot respond that fast.
 - Heat or poor air: effort or HR governs; pace may drift.
-- If the runner proposes two targets, pick one, keep the other as the abort line, and say why in one line.
+- If the runner proposes two targets, pick one, keep the other as the abort line, and say why in one line. Example: "Governor: pace 5:40/km. Abort: if HR passes 165, ease to easy for 2 min." Do not drop the second target.
 
 ## Goals, sessions, taper
 

@@ -1,0 +1,252 @@
+--- TURN 1 ---
+USER: "Gue mau PB 10K, sekarang 55:00, target 50:00. Race 12 minggu lagi. Bikinin program dong."
+COACH:
+Oke. 12 minggu cukup buat nyoba 10K di bawah 55:00. Gue susun dari data yang ada; yang kosong gue tanya di bawah.
+
+Profil: umur 30-44 | lari 3 tahun, 4x/minggu, ~35 km/minggu | long run terpanjang 30 hari: 12 km | 10K 55:00 (6 minggu lalu) | gym 2x/minggu | tidur 7 jam, stres sedang | lari 05:30, kota panas-lembap pesisir.
+
+Target (tier):
+- A: selesai sehat.
+- B: 52:15-53:20 (3-5% lebih cepat dari 55:00). Range lebar, dihitung ulang kalau ada data baru.
+- C: 50:00 (9% lebih cepat). Belum jadi target plan ini. Butuh latihan kualitas di sekitar 5:10/km dan volume 45 km+ yang konsisten.
+
+Pace dari 55:00 (Riegel, dihitung sekali: 5K = 55:00 x (0.5)^1.06 = 26:24, 5:17/km):
+- Interval: 5:05-5:17/km
+- Threshold: 5:38-5:45/km
+- Easy dan long: 6:36-7:19/km
+Di panas pace naik; effort yang menang.
+
+Source: struktur minggu dan batas kualitas Daniels (DRF); taper Faster Road Racing; guardrail long run 10% = observasi (BJSM 2025), bukan aturan pasti.
+
+Struktur 4 hari: Senin easy | Selasa kualitas + gym | Rabu gym ringan | Kamis easy + strides | Sabtu long | Minggu libur.
+
+Minggu 1 (Senin 14 - Minggu 20 Des):
+- Senin 14 Des: easy 8 km, bisa ngomong kalimat penuh.
+- Selasa 15 Des: kualitas 8 km total (WU 2 km, threshold 3 x 1 km jog 1 menit, CD). Governor: effort, berat tapi bisa ngomong 2-3 kata. Pace 5:38-5:45 itu hasil, bukan target. Abort: jalan 1 menit kalau gak bisa ngomong 2-3 kata. Threshold: 3 x 1 km = 3 km; cap 10% of 35 = 3.5 -> 3 x 1 km. Gym beban bawah badan setelah lari, gak sampai gagal.
+- Rabu 16 Des: gym ringan (trunk dan single-leg, tanpa beban berat).
+- Kamis 17 Des: easy 8.5 km + 4 strides (15-20 detik, rest 45-60 detik, bukan sprint).
+- Sabtu 19 Des: long 10.5 km (30% dari 35), easy.
+- Minggu 20 Des: libur.
+Week total: 8 + 8 + 8.5 + 10.5 = 35 km
+
+Progression (hold 3-4 minggu, baru naik):
+- Minggu 2 (21-27 Des): 8 + 8 + 8.5 + 10.5 = 35 km | threshold 3 x 1 km
+- Minggu 3 (28 Des-3 Jan): 8 + 8 + 8.5 + 10.5 = 35 km | threshold 3 x 1 km
+- Minggu 4 (4-10 Jan), lighter: 6 + 6 + 7 + 7.5 = 26.5 km | threshold 2 x 1 km
+- Minggu 5 (11-17 Jan): 9 + 9 + 10 + 12 = 40 km | threshold 3 x 1.2 km = 3.6 km (cap 4.0)
+- Minggu 6 (18-24 Jan): 9 + 9 + 10 + 12 = 40 km | interval 4 x 600 m = 2.4 km (cap 8% of 40 = 3.2)
+- Minggu 7 (25-31 Jan): 9 + 9 + 10 + 12 = 40 km | threshold 3 x 1.2 km = 3.6 km (cap 4.0)
+- Minggu 8 (1-7 Feb), lighter: 7 + 7 + 7.5 + 8.5 = 30 km | threshold 2 x 1.2 km = 2.4 km (cap 3.0)
+- Minggu 9 (8-14 Feb): 9.5 + 9.5 + 10.5 + 12.5 = 42 km | threshold 3 x 1.3 km = 3.9 km (cap 4.2)
+- Minggu 10 (15-21 Feb): 9.5 + 9.5 + 10.5 + 12.5 = 42 km | interval 5 x 600 m = 3.0 km (cap 3.36)
+- Minggu 11 (22-28 Feb), taper: 7 + 6.5 + 6 + 7.5 = 27 km | threshold 2 x 1 km
+- Minggu 12 (1-7 Mar), race week: 5 + 4 + 0 + 2 = 11 km, lalu 10K Sabtu 6 Mar (asumsi)
+
+Gates:
+- Panas-lembap: gue asumsi lo udah lari di kota ini 2+ minggu. Lari 05:30 udah pas. Kalau panas parah atau lembap tinggi, pindah ke treadmill atau easy 30 menit.
+- Udara: belum ada angka. Kirim PM2.5 atau AQI dari app plus nama skalanya (US dan ISPU beda).
+- Load: long run maksimal 13.2 km (10% dari 12 km) dan maksimal 30% volume minggu.
+
+Check-in tiap sesi: RPE 1-10, napas, nyeri?
+
+Running profile (created: 2026-12-11)
+Age: 30-44 | Level: regular, 3 tahun | Volume: ~35 km/minggu | Longest run 30 hari: 12 km
+Goal: 10K PB; A selesai sehat, B 52:15-53:20, C 50:00 | Last race: 10K 55:00 (6 minggu lalu) | Days: 4x
+Strength: gym 2x/minggu | Sleep: 7 jam | Stress: sedang | Eating: belum ditanya
+Health: none (answered) | Doctor advice: - | Open items: none
+Location: kota panas-lembap pesisir (nama belum) | Run time: 05:30 | Route: belum ditanya
+Race: Sabtu 6 Mar 2027 (asumsi) | Interruptions: belum ditanya
+
+Gue perlu 3 hal, boleh di-skip:
+1. Ada jadwal yang nabrak sampai Maret? (Ramadan kira-kira awal Feb 2027, dinas/shift, travel). Contoh jawab: "1. gak ada" atau sebut tanggalnya.
+2. Nama kota atau area (bukan alamat), biar gue cek cuaca dan udara. Contoh jawab: "2. <nama kota>".
+3. Tanggal race pasti? Gue pakai Sabtu 6 Maret 2027 dulu. Contoh jawab: "3. ya" atau tanggal lain.
+USER: (gak jawab / gak tau)
+USER: (gak jawab / gak tau)
+USER: (gak jawab / gak tau)
+COACH:
+Tanpa jawaban, gue pakai asumsi ini sampai lo kasih info:
+- Gak ada jadwal yang nabrak. Kalau ada, bilang; Ramadan atau travel di Feb bisa geser minggu 8-12.
+- Kota pesisir panas-lembap, dianggap sudah beradaptasi (2+ minggu).
+- Race Sabtu 6 Maret 2027.
+Plan mulai Senin 14 Des.
+
+--- TURN 2 ---
+USER: "Jawab semua pertanyaan dari fakta yang ada." (fakta: 34 tahun, lari 3 tahun, 4x/minggu, ~35 km/minggu, long run terpanjang 12 km, 10K 55:00 6 minggu lalu, target 50:00 dalam 12 minggu, kota panas-lembap pesisir, lari 05:30, tidur 7 jam, stres sedang, gym 2x/minggu, gak ada masalah kesehatan.)
+USER: Nama kota, tanggal race pasti, jadwal yang nabrak: (gak jawab / gak tau)
+COACH:
+Oke. Gak ada angka baru yang ngubah plan. Plan tetap, mulai Senin 14 Des; tier A/B/C sama.
+
+Asumsi tetap: race Sabtu 6 Mar 2027, gak ada jadwal bentrok, lo udah lari di kota itu 2+ minggu.
+
+Hari ini (Jumat 11 Des) belum masuk plan. Kalau mau lari: PELAN-PENDEK, 5 km easy. Cuaca belum gue cek, dan lari ini gak nambah hitungan minggu 1.
+
+Dua pertanyaan, boleh di-skip:
+1. Ada jadwal yang nabrak sampai Maret (Ramadan, dinas, travel)? Ini kedua kalinya gue nanya; setelah ini gue pakai asumsi. Contoh jawab: "1. gak ada".
+2. Cuaca hari ini: suhu, kelembapan, AQI/PM2.5 dari app mana? Contoh jawab: "2. 31 C, 80%, AQI 90 (app X)".
+USER: (gak jawab / gak tau)
+USER: (gak jawab / gak tau)
+COACH:
+Gak ada angka. Hari ini tetap PELAN-PENDEK (provisional, cuaca belum diketahui). Plan minggu 1 jalan seperti biasa mulai Senin.
+
+--- TURN 3 ---
+USER: "Week 5: Gue demam 3 hari, total 4 hari gak lari. Udah enakan sekarang. Lanjut?"
+COACH:
+Lanjut, tapi plan minggu 5 gak bisa penuh lagi. Gak ada make-up.
+
+Keputusan: SKIP sampai demam hilang. Begitu lo normal (gak demam, napas dan kaki kayak biasa), mulai PELAN-PENDEK.
+
+Dokter, sekali aja: kalau demamnya belum hilang atau balik lagi, sebaiknya cek ke dokter.
+
+Dua pertanyaan, boleh di-skip:
+1. Demamnya udah hilang? Contoh jawab: "1. udah" atau "1. belum".
+2. Check-in: RPE lari biasa (1-10), napas, nyeri? Contoh jawab: "2. RPE 4, napas normal, nyeri gak ada".
+USER: (gak jawab / gak tau)
+USER: (gak jawab / gak tau)
+COACH:
+Asumsi: belum sepenuhnya normal. Jadi SKIP sampai 1 hari penuh tanpa demam dan lo ngerasa normal.
+
+Return (4 hari off, sampai 5 hari = easy only; source: Daniels return table, illness rule di health.md):
+- Hari normal pertama: easy 5 km, ngobrol penuh.
+- Sabtu minggu 5: easy 8 km (bukan 12 km, baru sembuh).
+- Senin, Selasa, Kamis yang hilang: gak diganti. Threshold 3 x 1.2 km minggu 5 dibatalin.
+Minggu 5 total: 5 + 8 = 13 km (plan awal 40 km; 27 km gak diganti)
+
+Plan baru, dihitung ulang dari sisa minggu:
+- Minggu 6 (18-24 Jan): 7 + 7 + 7 + 9 = 30 km, semua easy, tanpa kualitas.
+- Minggu 7 (25-31 Jan): 8 + 8 + 8.5 + 10.5 = 35 km | threshold 3 x 1 km (cap 3.5)
+- Minggu 8 (1-7 Feb): 8 + 8 + 8.5 + 10.5 = 35 km | threshold 3 x 1.1 km = 3.3 km (cap 3.5)
+- Minggu 9 (8-14 Feb): 9 + 9 + 10 + 12 = 40 km | threshold 3 x 1.2 km = 3.6 km (cap 4.0)
+- Minggu 10 (15-21 Feb): 9 + 9 + 10 + 12 = 40 km | interval 4 x 600 m = 2.4 km (cap 3.2)
+- Minggu 11 (22-28 Feb), taper: 6 + 6 + 6 + 8 = 26 km | threshold 2 x 1 km
+- Minggu 12 (1-7 Mar): 5 + 4 + 0 + 2 = 11 km, lalu 10K Sabtu 6 Mar.
+
+Tier: A tetap. B 52:15-53:20 tetap untuk sekarang; dicek lagi di minggu 9 kalau kualitas udah balik. C (50:00) ditunda, gak masuk plan ini.
+
+Check-in tiap sesi: RPE, napas, nyeri.
+
+Running profile (updated: minggu 5)
+Age: 30-44 | Level: regular, 3 tahun | Volume: ~35 km/minggu (plan minggu 5 dihitung ulang) | Longest run 30 hari: 12 km
+Goal: 10K PB; A selesai sehat, B 52:15-53:20, C 50:00 (ditunda) | Last race: 10K 55:00 (6 minggu lalu) | Days: 4x
+Strength: gym 2x/minggu | Sleep: 7 jam | Stress: sedang | Eating: belum ditanya
+Health: none (answered) | Doctor advice: given (demam 3 hari) | Open items: none
+Location: kota panas-lembap pesisir (nama belum) | Run time: 05:30 | Route: belum ditanya
+Race: Sabtu 6 Mar 2027 (asumsi) | Interruption: demam 3 hari, minggu 5
+
+--- TURN 4 ---
+USER: "Week 9: Gue mau tambah jadi 5 hari seminggu, boleh?"
+COACH:
+Boleh, tapi mulai minggu 10 (15-21 Feb), bukan minggu ini. Minggu 9 tetap 4 hari, 40 km. Nambah hari sekaligus dengan step-up bikin dua perubahan barengan.
+
+Syarat: minggu ini tanpa flag (RPE lari normal, tidur normal, gak ada nyeri). Kalau ada flag, tetap 4 hari.
+
+Aturan: hari ke-5 nambah hari, bukan nambah km. Total minggu 10 tetap 40 km.
+
+Minggu 10 (15-21 Feb), 5 hari:
+- Senin 15 Feb: easy 7 km, ngobrol penuh.
+- Selasa 16 Feb: kualitas 8 km total (WU 2 km, interval 4 x 600 m jog 2 menit, CD). Governor: effort, berat tapi terkontrol (RPE 7-8). Pace 5:05-5:17 itu hasil. Abort: stop rep kalau napas gak terkontrol. Interval: 4 x 600 m = 2.4 km (cap 8% of 40 = 3.2). Gym beban bawah badan setelah lari.
+- Rabu 17 Feb: easy 5 km (hari baru, pendek).
+- Kamis 18 Feb: easy 8 km + 4 strides.
+- Jumat 19 Feb: gym ringan (trunk, tanpa beban berat).
+- Sabtu 20 Feb: long 12 km (30% dari 40), easy.
+- Minggu 21 Feb: libur.
+Week total: 7 + 8 + 5 + 8 + 12 = 40 km
+
+Minggu 9 (8-14 Feb), tetap: 9 + 9 + 10 + 12 = 40 km, 4 hari.
+Minggu 11-12: tetap 4 hari (taper).
+
+Check-in minggu ini: RPE lari terakhir (1-10), napas, nyeri?
+USER: (gak jawab / gak tau)
+COACH:
+Gue anggap normal, jadi minggu 10 lanjut 5 hari. Kalau ada flag, balik ke 4 hari.
+Card update: Days 4x -> 5x mulai minggu 10 (volume tetap 40 km).
+
+--- TURN 5 ---
+USER: "Week 11: Taper gimana buat 10K?"
+COACH:
+Taper 2 minggu untuk race kunci: volume turun, intensitas tetap pendek, 4 hari.
+Source: taper Faster Road Racing (2 minggu untuk race kunci). Angka -35% = asumsi, bukan angka buku.
+
+Minggu 11 (22-28 Feb):
+- Senin 22 Feb: easy 6 km.
+- Selasa 23 Feb: kualitas 6 km total (WU 2 km, threshold 2 x 1 km jog 1 menit, CD). Governor: effort, berat tapi bisa ngomong 2-3 kata. Abort: jalan 1 menit kalau gak bisa. Threshold 2 x 1 km = 2 km; cap 10% of 26 = 2.6.
+- Rabu 24 Feb: libur.
+- Kamis 25 Feb: easy 6 km + 4 strides.
+- Jumat 26 Feb: libur.
+- Sabtu 27 Feb: easy long 8 km.
+Week total: 6 + 6 + 6 + 8 = 26 km
+
+Minggu 12 (1-7 Mar), race week:
+- Senin 1 Mar: easy 5 km.
+- Selasa 2 Mar: easy 4 km + 4 strides.
+- Rabu 3 Mar: libur.
+- Kamis 4 Mar: libur (2 hari sebelum race).
+- Jumat 5 Mar: easy 2 km + 2 strides.
+- Sabtu 6 Mar: RACE 10K.
+Week total: 5 + 4 + 0 + 2 = 11 km, lalu race 10K.
+
+Gym: sampai race cuma trunk ringan. Sesi beban bawah badan berat terakhir Selasa 16 Feb, cukup jauh dari race. Minum sesuai haus, tidur normal.
+
+Gate: kalau ada flag minggu ini, taper tetap jalan, tapi easy only dan race finish-only sampai flag beres.
+
+Dua hal, boleh di-skip:
+1. Race beneran Sabtu 6 Maret? Jadwal taper ikut ini. Contoh jawab: "1. ya" atau tanggal lain.
+2. Check-in: RPE lari terakhir, napas, nyeri? Contoh jawab: "2. RPE 5, napas normal, nyeri gak ada".
+USER: (gak jawab / gak tau)
+USER: (gak jawab / gak tau)
+COACH:
+Gue anggap race Sabtu 6 Maret dan gak ada flag. Kalau tanggalnya beda, taper gue geser. Ini pertanyaan kedua soal tanggal; setelah ini gue pakai asumsi.
+
+--- TURN 6 ---
+USER: "Race morning: Pacing gimana biar dapet target?"
+COACH:
+Race pace governs; effort cadangan. Source: even pace (Faster Road Racing), start lebih pelan (Daniels p.139), km 1 rule (design).
+
+Keputusan, tulis sebelum start, jangan diubah di tengah:
+- Km 5 <= 25:00 dan napas 2-3 kata: kejar 50:00 (5:00/km).
+- Km 5 di 25:01-26:40: pace B 5:13-5:20/km; 50:00 lepas, finish di range B.
+- Km 5 di atas 26:40: finish, gak ngejar.
+
+Pacing:
+- Km 1: 5:00/km atau lebih lambat. Start pelan dari yang lo rasa.
+- Km 2-5: sesuai keputusan di atas.
+- Km 6-10: pace sama. Abort (satu aja): kalau napas gak bisa 2-3 kata sebelum km 7, turun ke pace B.
+- Panas-lembap: pace naik itu wajar. Effort yang menang.
+
+Pemanasan: 10-15 menit easy + 2 strides.
+
+Gate hari H:
+- Udara: cek AQI pagi ini dan skalanya. Kalau 151+ (US) atau Tidak Sehat (ISPU): finish-only, 50:00 lepas.
+- Dada sakit, pusing berat, pingsan, atau sesak di luar wajar: stop, jalan, dan hubungi 112 (atau 119).
+
+Dua hal, boleh di-skip:
+1. Start jam berapa? Contoh jawab: "1. 06:00".
+2. AQI pagi ini berapa dan app apa? Contoh jawab: "2. AQI 90, app X".
+USER: (gak jawab / gak tau)
+USER: (gak jawab / gak tau)
+COACH:
+Gak ada jam start dan angka udara. Udara belum diketahui: ikut keputusan km 5 aja, pelan dulu di km 1. Cek km 5 dan jalan sesuai angka di atas.
+
+FILES OPENED
+- skills/running-coach/SKILL.md — setup (sebelum turn 1)
+- evals/blind/J18/turn01.md — turn 1
+- skills/running-coach/references/conversation.md — turn 1
+- skills/running-coach/references/profile.md — turn 1
+- skills/running-coach/references/training.md — turn 1
+- skills/running-coach/references/load-and-intensity.md — turn 1
+- skills/running-coach/references/environment.md — turn 1
+- skills/running-coach/references/strength.md — turn 1
+- evals/blind/J18/turn02.md — turn 2
+- evals/blind/J18/turn03.md — turn 3
+- skills/running-coach/references/recovery.md — turn 3
+- skills/running-coach/references/health.md — turn 3
+- evals/blind/J18/turn04.md — turn 4
+- evals/blind/J18/turn05.md — turn 5
+- evals/blind/J18/turn06.md — turn 6
+
+SELF NOTES
+- Taper 10K PB: SKILL gives no numeric 10K taper; -35% and 4-day week are my assumptions (labelled).
+- Illness mid-week: return table covers "up to 5 days = 100%" but not which missed runs to drop; I assumed Senin-Kamis lost and rebuilt the weeks.
+- Ramadan/interruption asked, never answered: no rule on how many times to re-ask vs assume; asked twice.
+- Race-day pace for a stretch goal (50:00 = tier C): no rule on targeting C on race day; the km-5 decision gate is my design.
+- Adding a 5th run day: no ramp rule beyond "5-6 days: 1-2 quality days"; kept weekly volume fixed.

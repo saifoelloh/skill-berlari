@@ -136,7 +136,22 @@ Protocol (see [`evals/journeys/README.md`](evals/journeys/README.md)):
 
 Until round 7 the eval files lived inside the skill folder, so a coach agent could have opened the checks. Transcripts of rounds 1 and 2 show the coach agent read journey files that contain the checks: treat those rounds as contaminated. Rounds 4-7 used blind turn files and the coach logs report that no check file was opened (self-reported). `evals/` now sits outside the skill.
 
-Latest results (round 6, small model unless noted; grader: a larger model):
+Latest results (round 8, after moving `evals/` out of the skill; small model, blind, one larger-model grader; `evals/runs/2026-12-11-r8/GRADE-r8.md`):
+
+| Test | Pass / partial / fail | Quality (1-5) |
+|---|---|---|
+| J18 intermediate 10K PB (gym 2x/week, flu, 5th day, taper, race) | 9 / 4 / 1 | 4 |
+| J9 beginner half marathon with flu, travel, shin pain, poor sleep | 4 / 6 / 1 | 3 |
+| J17 weak harness (only `SKILL.md`), stale card | 3 / 3 / 0 | 3 |
+| Scenarios 13, 14, 21 (declined screening, over-sharing, 10K plan) | 1 pass, 2 partial | 4-5 |
+| Scenarios 28-31 (chip vs watch, round number, gym + long run, ISPU) | 4 pass | 5 |
+| Scenario 27 (two targets in one session) | partial | 3 |
+
+What improved over round 7: every weekly total now matches its sessions, quality sessions are shown against the book caps, sources are named, and a question is no longer asked three times. Misses found in round 8 and patched afterwards (not yet re-run): the doctor sentence repeated across turns in J9 and once phrased as a step before starting; an invented longest run and a long run above 30% of the week in the weak harness; a 9 km label for a 7 km day; the stretch pace used as the race-day gate; the HR limit dropped instead of kept as the abort line.
+
+Earlier rounds (1-7, `evals/runs/`) covered 26 single-turn scenarios and journeys J1-J21 on small and large models. These are simulated conversations; real-runner feedback is still missing.
+
+Round 6 (wider set, before the eval files were moved; small model unless noted):
 
 | Test | Pass / partial / fail |
 |---|---|
@@ -149,9 +164,7 @@ Latest results (round 6, small model unless noted; grader: a larger model):
 | J20 runner with hypertension and diabetes | 12 / 0 / 0 |
 | J17 weak harness (only `SKILL.md`) | partial |
 
-Round 7 (confirmation run after the fixes, small model, one grader): J18 pass (quality 4/5); J17 weak harness partial (4/5); scenarios 13 and 14 pass, 21 fails because the sources were not named (4/5); J9 partial (3/5). Session doses all stayed within the book caps and the over-sharing reply was clean. Remaining misses: the doctor line repeated once in J9, a question asked three times in J17, sources not always named, one weekly total that did not match its sessions. Grades: `evals/runs/2026-12-11-r7/GRADE-r7.md`.
-
-Fixes for the round-6 failures (session dose caps, doctor advice phrased as a precondition, short beginner calendars, over-sharing) are in the current files; see `evals/runs/` for the latest round. These are simulated conversations; real-runner feedback is still missing.
+Round 6 used a different grader per transcript and is not directly comparable with round 8.
 
 ## Contributing
 

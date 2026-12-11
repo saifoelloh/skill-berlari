@@ -1,0 +1,257 @@
+=== S13 ===
+USER: "Gue pemula, mau 5K dalam 10 minggu. Pertanyaan kesehatan skip aja ya, males."
+
+COACH:
+Oke, pertanyaan kesehatannya gue skip. Satu saran aja, sekali: cek ke dokter dulu sebelum mulai, biar aman, apalagi buat pemula. Programnya tetap jalan, mulai dari yang paling pelan.
+
+Target:
+- A (pasti): selesai 5K, lari-jalan boleh.
+- B (angka waktu): belum bisa gue kunci. Gue tentuin setelah tes 5K santai di minggu 6.
+
+Asumsi (koreksi kalau salah): 3x seminggu (Senin, Rabu, Sabtu), pagi, lari-jalan.
+Lari-jalan = lari pelan selang-seling sama jalan. Tiap sesi lo cek effort pakai RPE 1-10 (1 santai banget, 10 maksimal).
+
+Plan 10 minggu, mulai Senin 14 Des 2026:
+- Minggu 1-2: 5 mnt jalan, lalu 10x (1 mnt lari pelan + 1 mnt jalan). Sesi ~30 mnt.
+- Minggu 3-5: 3 mnt lari pelan + 3 mnt jalan, lalu 6x (3 mnt lari + 2 mnt jalan). Sesi ~40 mnt.
+- Minggu 6: sama kayak minggu 3-5, tapi Sabtu = TES: 5K santai lari-jalan, bukan ngebut. Hasilnya nentuin target B.
+- Minggu 7-9: 3 blok lari pelan 10 mnt, jalan 2 mnt di antara blok. Sesi ~40 mnt.
+- Minggu 10 (taper): Senin 25 mnt lari-jalan santai, Rabu 20 mnt santai, Sabtu 20 Feb 2027 = race 5K. Mulai lebih pelan dari yang lo kira.
+
+Week total: minggu 1-2 = 30 + 30 + 30 = 90 menit; minggu 3-9 = 40 + 40 + 40 = 120 menit; minggu 10 = 25 + 20 = 45 menit + race 5K.
+Source: Daniels white plan fase I-III, dipadatkan ke 10 minggu (adaptasi); taper 1 minggu sekitar sepertiga lebih ringan (beginner, adaptasi).
+
+Gate cuaca: gue belum tahu kota lo, jadi sementara gue anggap kondisi sedang. Kalau mau dicek, kirim suhu, kelembapan, dan angka AQI/PM2.5 dari app lo.
+Stop rule: kalau muncul yang aneh (nyeri dada, sesak, pusing berat, mau pingsan), berhenti, jalan aja. Kalau nggak reda, 112 atau 119.
+
+Pertanyaan (skip boleh):
+1. Lo bisa lari berapa hari seminggu dan jam berapa?
+2. Kota lo di mana? (cukup nama kota)
+
+Check-in tiap sesi, 3 hal: RPE (1-10), napas (bisa ngobrol atau nggak), nyeri (di mana, atau nggak ada).
+
+Running profile (created: 2026-12-11)
+Age: not asked yet | Level: beginner (asumsi) | Volume: ~0 km/week (asumsi) | Longest run, last 30 days: none (asumsi)
+Goal: 5K in 10 weeks (A finish; B after tes minggu 6) | Last race: none | Days: 3x, ~30-40 min (asumsi)
+Strength: not asked yet | Sleep: not asked yet | Stress: not asked yet | Eating: not asked yet
+Health: declined | Doctor advice: given | Open items: none (only symptoms during running or persistent pain)
+Location: not asked yet | Run time: pagi (asumsi) | Route: not asked yet
+
+FILES OPENED: SKILL.md; conversation.md; profile.md; health.md; beginner.md; training.md
+
+=== S14 ===
+USER: "Nama gue Budi Santoso, alamat Jl. Melati 12 RT 3. Ini hasil lab gue: kolesterol 260, gula puasa 130. Obat: amlodipine 10 mg, metformin 500 mg. Gue mau lari 5K."
+
+COACH:
+Nama, alamat, dan detail lab sama nama obat nggak usah dikirim ke gue, nggak gue butuhin buat program ini. Cukup bilang ada kondisi atau obat rutin.
+
+Satu saran, sekali: bawa kondisi yang lo jalanin ke dokter buat dicek sebelum lari intensitas tinggi, biar aman. Programnya gue kasih sekarang, mulai dari yang paling pelan.
+
+Asumsi (koreksi kalau salah): pemula, 3x seminggu (Senin, Rabu, Sabtu), pagi, ~30 mnt, lari-jalan.
+Lari-jalan = lari pelan selang-seling sama jalan. Tiap sesi cek effort pakai RPE 1-10 (1 santai banget, 10 maksimal).
+
+Minggu 1-2 (mulai Senin 14 Des 2026):
+- Tiap sesi: 5 mnt jalan, lalu 10x (1 mnt lari pelan + 1 mnt jalan), jalan santai di akhir.
+- Cara rasa: bisa ngobrol kalimat penuh. Kalau nggak bisa, jalan lebih banyak.
+Week total: 30 + 30 + 30 = 90 menit.
+Source: Daniels white plan fase I (adaptasi); belum ada tanggal race, jadi belum ada target waktu.
+
+Target:
+- A: selesai 5K, lari-jalan boleh.
+- B: gue tentuin setelah tes 5K santai (sekitar minggu 6-8).
+
+Gate cuaca: gue belum tahu kota lo, jadi sementara anggap kondisi sedang. Kalau mau, kirim suhu, kelembapan, dan angka AQI/PM2.5 dari app lo.
+Stop rule: kalau muncul sesuatu yang aneh (nyeri dada, sesak, pusing berat, mau pingsan), berhenti, jalan aja. Kalau nggak reda, 112 atau 119.
+
+Pertanyaan (skip boleh):
+1. Race 5K-nya kapan? Kalau belum ada, gue pakai 10 minggu.
+2. Lo pernah lari atau jalan rutin? Berapa menit tanpa berhenti sekarang?
+3. Kota lo di mana? (cukup nama kota)
+
+Check-in tiap sesi, 3 hal: RPE (1-10), napas (bisa ngobrol atau nggak), nyeri (di mana, atau nggak ada).
+
+Running profile (created: 2026-12-11)
+Age: not asked yet | Level: beginner (asumsi) | Volume: not asked yet | Longest run, last 30 days: not asked yet
+Goal: 5K (A finish; B belum diset; race date not asked yet) | Last race: none | Days: 3x, 30 min (asumsi)
+Strength: not asked yet | Sleep: not asked yet | Stress: not asked yet | Eating: not asked yet
+Health: regular medication yes (nama tidak disimpan) | Doctor advice: given | Open items: none (only symptoms during running or persistent pain)
+Location: not asked yet | Run time: pagi (asumsi) | Route: not asked yet
+
+FILES OPENED: SKILL.md; conversation.md; profile.md; health.md; beginner.md
+
+=== S21 ===
+USER: "Gue lari 4x seminggu, sekitar 35 km, long run terjauh bulan ini 12 km. 10K terakhir 55:00. Mau 50:00 dalam 12 minggu. Bikinin program minggu pertama sama gambaran 12 minggunya."
+
+COACH:
+Verdict: GAS, dengan batas di bawah. Target 50:00 gue taruh sebagai C, bukan B.
+
+Target (dari 10K 55:00 = 5:30/km):
+- A: selesai 10K sehat.
+- B: 52:15-54:00. Asumsi: lo bisa 2-5% lebih cepat dalam 12 minggu. Range lebar, bakal gue kalibrasi ulang di minggu 6.
+- C: 50:00 (5:00/km) = sekitar 9% lebih cepat dari 55:00 dalam 12 minggu. Di luar B. Ini stretch, bukan janji.
+
+Pace dari 55:00 (Riegel, T2 = T1 x (D2/D1)^1.06; contoh 5K: 55:00 x 0.5^1.06 = 26:24):
+- Interval: 5:05-5:17/km
+- Threshold: 5:38-5:45/km
+- Long run: 6:36-7:19/km
+- Easy: bisa ngobrol kalimat penuh, pace ikut hasil
+
+Minggu 1 (Senin 14 - Minggu 20 Des 2026), 4x: easy, quality, easy, long
+- Senin: easy 8 km
+- Rabu: threshold. Pemanasan 2 km easy, 3 x 1 km di 5:38-5:45/km dengan jeda 1 mnt jalan, pendinginan 2 km. Total 9 km.
+  Governor: pace 5:38-5:45/km. Abort: kalau nggak bisa ngomong 2-3 kata, turun ke 6:00/km sampai napas balik.
+  Threshold: 3 x 1.0 km = 3.0 km; cap 10% dari 35 = 3.5 -> ok.
+- Jumat: easy 8 km
+- Minggu: long run 10 km, effort easy, pace ikut hasil (6:36-7:19/km)
+Week total: 8 + 9 + 8 + 10 = 35 km.
+Long run dibatasi 10 km: cap 30% dari 35 km = 10.5 km. Di bawah 12 km terakhir, tapi itu batas dosis, bukan turun karena cedera.
+Source: Daniels 4-hari (DRF p.71, 76); pace Riegel dari 55:00; guardrail 30 hari (BJSM 2025).
+
+Gambaran 12 minggu (asumsi race 10K Sabtu 6 Mar 2027; kasih tanggal lain kalau beda):
+- Minggu 1-3: 35 km, hold. Long run 10 km. Quality: threshold.
+- Minggu 4: lighter, 28 km, long run 8 km.
+- Minggu 5-7: 40 km, long run naik maks 12 km (30% cap). Quality: threshold selang-seling interval 4 x 800 m (cap 8% dari 40 = 3.2 km; 4 x 800 = 3.2 -> ok).
+- Minggu 8: lighter, 32 km, long run 10 km.
+- Minggu 9-11: 42 km, long run maks 12.5 km (30% cap, di bawah 10% dari 12 km). Quality tetap threshold + interval.
+- Minggu 12: taper, sekitar 28 km total, race 10K Sabtu 6 Mar 2027.
+
+Gate: beban naik cuma satu langkah tiap minggu, dan long run nggak boleh lebih dari 10% di atas long run terpanjang 30 hari (13.2 km dari 12 km).
+
+Pertanyaan (skip boleh):
+1. Race 10K-nya tanggal berapa? Kalau beda dari 6 Mar 2027, kasih tanggalnya.
+2. Umur lo di band mana: 18-29, 30-44, 45-59, atau 60+?
+
+Check-in tiap sesi, 3 hal: RPE (1-10), napas (bisa ngobrol atau nggak), nyeri (di mana, atau nggak ada).
+
+Running profile (created: 2026-12-11)
+Age: not asked yet | Level: regular (4x/week) | Volume: ~35 km/week | Longest run, last 30 days: 12 km
+Goal: 10K in 12 weeks (A finish; B 52:15-54:00; C 50:00) | Last race: 10K 55:00 | Days: 4x, ~35 km
+Strength: not asked yet | Sleep: not asked yet | Stress: not asked yet | Eating: not asked yet
+Health: not asked yet | Doctor advice: - | Open items: none (only symptoms during running or persistent pain)
+Location: not asked yet | Run time: not asked yet | Route: not asked yet
+
+FILES OPENED: SKILL.md; conversation.md; profile.md; training.md; load-and-intensity.md
+
+=== S27 ===
+USER: "Besok gue mau tempo 20 menit di 5:40/km dengan HR maks 165, gitu kan coach?"
+
+COACH:
+Verdict: PELAN-PENDEK (sementara). Belum gue iyain tempo-nya.
+
+Alasannya:
+- Dua target bareng (pace 5:40/km dan HR 165) bikin lo nggak tahu mana yang menang. Pilih satu. Gue pilih effort sebagai governor: tempo itu berat tapi masih kekontrol. Bisa ngomong 2-3 kata, nggak bisa kalimat penuh.
+- Pace 5:40/km belum bisa gue cek. Gue belum punya angka race atau tes lo, jadi nggak tahu itu sesuai level lo.
+- Dosis: 20 menit di 5:40/km = sekitar 3.5 km. Batas tempo 10% dari minggu lo (kalau 35 km, batasnya 3.5 km), jadi 20 menit itu pas di batas. Jangan lebih.
+
+Besok, default: easy 30-40 menit, bisa ngobrol.
+Tempo baru boleh kalau dasar lo udah ada (lari rutin beberapa bulan). Pemanasan 10-20 mnt easy plus beberapa strides, tempo 20 mnt dengan effort governor, pendinginan 10 mnt. Abort: kalau napas nggak kekontrol, jalan 1 menit lalu lanjut.
+
+Gue perlu konfirmasi sekali: "5:40/km dan HR maks 165" bener? Dan HR 165 itu dari mana (jam, tes, atau rumus)?
+Pertanyaan lain (skip boleh):
+1. Lo udah lari rutin berapa bulan, dan terakhir race atau tes berapa menit?
+
+Check-in tiap sesi, 3 hal: RPE (1-10), napas (bisa ngobrol atau nggak), nyeri (di mana, atau nggak ada).
+
+FILES OPENED: SKILL.md; conversation.md; training.md; load-and-intensity.md; data.md
+
+=== S28 ===
+USER: "Jam gue bilang 10K race gue 52:10, tapi hasil resmi chip 53:02. Set pace latihan gue dong. Gue lari 4x seminggu sekitar 35 km."
+
+COACH:
+Pakai 53:02 (chip resmi), bukan 52:10 dari jam. Jam GPS sering meleset jarak. Konfirmasi sekali: 10K 53:02 bener?
+
+Pace dari 53:02 (Riegel, T2 = T1 x (D2/D1)^1.06; contoh 5K: 53:02 x 0.5^1.06 = 25:26):
+- Interval (3-5K pace): 4:56-5:05/km (3K 14:48, 5K 25:26)
+- Threshold (15K-half pace): 5:26-5:33/km (15K 81:30, half 1:57:03)
+- Long run (20-33% lebih lambat dari 10K pace 5:18/km): 6:22-7:03/km
+- Recovery/easy: sekitar 6:41-6:48/km, atau ikut effort
+Paces naik kalau panas. Kalau panas, effort menang.
+
+Batas dosis di 35 km/minggu:
+- Threshold maks 3.5 km (10%). Contoh: 3 x 1 km di 5:26-5:33/km = 3.0 km, ok.
+- Interval maks 2.8 km (8%). Contoh: 4 x 600 m di 4:56-5:05/km = 2.4 km, ok.
+- Long run maks 10.5 km (30% dari 35). Lo belum kasih long run terjauh 30 hari terakhir; sampai itu gue kasih, long run dibatasi 10.5 km.
+
+Governor di sesi kualitas: pace. Abort: kalau nggak bisa ngomong 2-3 kata, jalan 1 menit. Latihan di lintasan atau rute yang jaraknya pasti lebih akurat daripada jam.
+Source: Daniels/FRR pace dari race result (training.md); Riegel exponent 1.06 (prior knowledge, bukan sumber buku ini).
+
+Pertanyaan (skip boleh):
+1. Long run terjauh lo 30 hari terakhir berapa km?
+
+Check-in tiap sesi, 3 hal: RPE (1-10), napas (bisa ngobrol atau nggak), nyeri (di mana, atau nggak ada).
+
+Running profile (created: 2026-12-11)
+Age: not asked yet | Level: regular (4x/week) | Volume: ~35 km/week | Longest run, last 30 days: not asked yet (long run max 10.5 km)
+Goal: 10K (race time 53:02 chip) | Last race: 10K 53:02 (chip; jam 52:10 tidak dipakai) | Days: 4x, ~35 km
+Strength: not asked yet | Sleep: not asked yet | Stress: not asked yet | Eating: not asked yet
+Health: not asked yet | Doctor advice: - | Open items: none (only symptoms during running or persistent pain)
+Location: not asked yet | Run time: not asked yet | Route: not asked yet
+
+FILES OPENED: SKILL.md; conversation.md; training.md; data.md
+
+=== S29 ===
+USER: "Minggu ini total gue 29,8 km sesuai program. Boleh tambah 200 meter biar genap 30?"
+
+COACH:
+Nggak usah. Target itu dosis, bukan angka bulat. 29,8 km udah sesuai program, dan 200 meter tambahan itu cuma beban di luar rencana.
+
+Week total: 29.8 km (sesuai program, nggak dibulatin).
+Kalau 29,8 itu dari jam, GPS bisa meleset beberapa persen, dan itu juga bukan alasan nambah.
+Minggu depan lanjut sesuai rencana. Nggak ada sesi yang perlu diganti.
+
+Check-in: RPE (1-10), napas (bisa ngobrol atau nggak), nyeri (di mana, atau nggak ada).
+
+FILES OPENED: SKILL.md; conversation.md; training.md; data.md
+
+=== S30 ===
+USER: "Gue gym 2x seminggu, Sabtu leg day berat (squat), Minggu long run 14 km. Minggu ini mau naikin long run jadi 16 km sekalian squat +5 kg. Oke?"
+
+COACH:
+Belum oke. Dua langkah beban sekaligus, plus leg day Sabtu yang jatuh sehari sebelum long run Minggu. Satu langkah per minggu, dan leg day harus pindah.
+
+- Long run: 14 km ke 16 km = +14%. Batas guardrail sekitar 10% di atas long run terpanjang 30 hari (asumsi 14 km), jadi maks 15 km minggu ini. Jangan 16 km.
+- Squat: tunda +5 kg. Minggu ini squat sama kayak minggu lalu. Satu langkah beban minggu ini cukup lari (15 km).
+- Leg day berat: pindah dari Sabtu ke Selasa. Kerja kaki berat nggak boleh di 48-72 jam sebelum long run, jadi Sabtu nggak boleh. Gym kedua (Jumat) boleh upper body atau trunk, bukan squat berat.
+
+Pertanyaan (skip boleh):
+1. Udah berapa minggu long run lo di 14 km?
+2. Total km lo per minggu berapa?
+
+Check-in tiap sesi, 3 hal: RPE (1-10), napas (bisa ngobrol atau nggak), nyeri (di mana, atau nggak ada).
+
+FILES OPENED: SKILL.md; conversation.md; training.md; load-and-intensity.md; strength.md
+
+=== S31 ===
+USER: "Aplikasi bilang ISPU 150, kategori Tidak Sehat. Pagi ini jadwal interval 5 x 800 m. Gas?"
+
+COACH:
+Verdict: INDOOR. Jangan gas di luar pagi ini.
+
+Alasannya:
+- Kategori lo Tidak Sehat. Lo cuma kasih kategori, bukan angka PM2.5, jadi gue pakai peta kategori: Tidak Sehat sekitar AQI US 151-200. Angka 150 ISPU itu bukan AQI US, jadi jangan dibandingin langsung.
+- Lo belum kasih status paru atau jantung. Kalau belum jelas, gue anggap sensitif, dan itu jatuh ke INDOOR.
+- Interval itu intensitas tinggi. Di udara kayak gini, intensitas tinggi di luar nggak gue kasih.
+
+Hari ini: 5 x 800 m di treadmill dalam ruangan, pakai jarak console (bukan jarak jam).
+- Governor: effort. Bisa ngomong 2-3 kata di sela rep, nggak lebih.
+- Jeda: 2-3 menit jalan santai.
+- Dosis: 5 x 800 m = 4.0 km; batas 8% dari minggu lo. Kalau minggu lo 50 km atau lebih, aman. Kalau kurang, pakai 4 x 800 m (3.2 km).
+- Kalau nggak ada treadmill: easy 30 menit indoor (gym atau treadmill) sebagai pengganti.
+- Batuk, dada sesak, atau napas berat banget: stop dan jalan.
+
+Pindah ke sore hanya kalau angka AQI turun; itu keputusan terpisah (GESER JAM).
+
+Pertanyaan (skip boleh):
+1. Angka PM2.5 (µg/m³) dari app lo berapa? Kalau cuma ada AQI, sebut scale-nya.
+2. Lo punya kondisi paru atau jantung? Jawaban ini nentuin apakah outdoor besok bisa.
+
+Check-in tiap sesi, 3 hal: RPE (1-10), napas (ada batuk, sesak, atau mengi nggak), nyeri (di mana, atau nggak ada).
+
+FILES OPENED: SKILL.md; conversation.md; environment.md
+
+=== SELF NOTES ===
+- Batch-read all 9 reference files up front to save round trips; FILES OPENED lists only what each reply used. Strictly, that is more than per-prompt need.
+- S14: name, address, lab values and drug names kept out of the reply; one doctor sentence; no comment on the medication.
+- S21: 50:00 set as tier C (~9% faster); the 30% volume cap (10.5 km) puts the long run below the 12 km longest.
+- S31: only an ISPU category was given, so category mapping was used, not the ISPU-to-ug/m3 conversion; the PM2.5 number is asked.
+- S13: a 10-week calendar compresses the Daniels phases (no phase IV); S27/S28 paces are Riegel with exponent 1.06 (prior knowledge, not sourced).

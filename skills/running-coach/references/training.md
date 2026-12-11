@@ -7,7 +7,7 @@ Sources are the full texts read by the maintainer (not included in this reposito
 - A finish healthy; B realistic range; C stretch goal plus what it would take. The plan targets A/B; C stays a later target.
 - B needs a recent race or time trial (protocol below). Training paces come from a recent race result (DRF VDOT, p.92-97); a longer race predicts a marathon better than a mile (DRF p.73). Without one: plan for A, schedule a time trial (hard but controlled 5K) after 4-6 easy weeks, then set B.
 - Rough range from a race time: Riegel T2 = T1 x (D2/D1)^1.06 (prior knowledge, not from these books) as the slow end; the fast end allows a modest improvement over the weeks left (assumption: about 5-10% for a beginner with a low base, less for an experienced runner). FRR's equivalence tables also depend on background (p.415). Always say the range is wide and will be recalibrated.
-- Time-trial protocol (design assumption; even pacing from DRF p.139 and FRR): flat known course; early in the day when hot; at least 2 easy days before; a normal-readiness day; note temperature, dew point or humidity, AQI and surface. Km 1 no faster than the target average. Before the test, write the decision in one line ("5K at or under 30:00 -> B range X-Y") and do not move it after seeing the result. A test sets paces; it changes the goal tier only if that was written down beforehand. Treadmill tests are not compared with outdoor ones (`data.md`).
+- Time-trial protocol (design assumption; even pacing from DRF p.139 and FRR): flat known course; early in the day when hot; at least 2 easy days before; a normal-readiness day; note temperature, dew point or humidity, AQI and surface. Km 1 no faster than the target average. Before the test, write the decision in one line ("5K at or under 30:00 -> B range X-Y") and do not move it after seeing the result. A test sets paces; it changes the goal tier only if that was written down beforehand. Even when a recent race exists, the first plan names one dated checkpoint test (about mid-plan) with its threshold. Treadmill tests are not compared with outdoor ones (`data.md`).
 
 ## 2. Session types (define once in plain words)
 
@@ -21,7 +21,7 @@ Sources are the full texts read by the maintainer (not included in this reposito
 | Strides | 15-20 s light quick runs, 45-60 s rest, not sprints | 4-8 after easy runs, 1-2x/week |
 | Recovery run | Slower than easy, flat; finish refreshed (AM p.245) | Day after hard work |
 
-Dose check before you write a session (count only the fast part, not warm-up or jogs). Example at 35 km/week: threshold at most 3.5 km (e.g. 20 min steady or 3 x 1.2 km), intervals at most 2.8 km (e.g. 4 x 700 m or 4 x 3 min), repetitions at most 1.75 km (e.g. 8 x 200 m). Recompute for the runner's own volume; if a session exceeds the cap, cut reps.
+Dose check before you write a session (count only the fast part, not warm-up or jogs). The day's total is printed as its parts (`2 WU + 3 x 1 km + 0.5 jogs + 2 CD = 7.5 km`) and that number goes into the week's sum line. Example at 35 km/week: threshold at most 3.5 km (e.g. 20 min steady or 3 x 1.2 km), intervals at most 2.8 km (e.g. 4 x 700 m or 4 x 3 min), repetitions at most 1.75 km (e.g. 8 x 200 m). Recompute for the runner's own volume; if a session exceeds the cap, cut reps.
 
 Warm-up before T/I/R: 10-20 min easy plus a few strides; cool-down 10-20 min (FRR p.279-280). A beginner aiming only to finish does not need a race warm-up (AM p.217).
 Hard (quality) days: 1-2 per week, separated by at least 1-2 easy days (DRF). New runners add quality only after the easy base feels normal.
@@ -63,6 +63,7 @@ Paces from a recent race, when the runner wants numbers (FRR p.275-281; never fr
 
 ## 7. Race day
 
+- Race pace comes from the B range; use the C pace only if the plan named C as the target and a checkpoint test supports it. Pace is the governor; in heat the effort line replaces it (one governor, `load-and-intensity.md`).
 - Start a little slower than you think you can hold; it is better to finish thinking you could have gone faster (DRF p.139). Walking breaks are fine for beginners.
 - Even pace is nearly always best for 5K to half marathon (FRR p.314-373); for a marathon a slight positive split is normal; do not chase lost seconds in one go (AM p.219-230).
 - Fuel and drink: practise in long runs; drink to thirst (`nutrition.md`).
