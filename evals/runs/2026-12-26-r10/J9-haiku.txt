@@ -1,0 +1,324 @@
+--- TURN 1 ---
+USER: Gue daftar HM 5 bulan lagi, target 1:45. Gue lari 2x seminggu aja sih, gak ada program.
+COACH: Siap! Gue bantu bikin program buat 1:45 HM lima bulan ini. Cuma kudu tahu kondisi Anda dulu biar pas targetnya.
+
+**Beberapa pertanyaan:**
+
+1. Lari 2x seminggu berapa km total per minggu? (Misal: 20 km, 30 km?)
+2. Run terpanjang yang pernah Anda lari dalam 30 hari terakhir, berapa km?
+3. Punya race time sebelumnya atau tahu pace Anda sekarang?
+4. Usia Anda di range mana: under 18 / 18-29 / 30-44 / 45-59 / 60+?
+
+(Gak harus semua dijawab—gue bisa mulai planning dengan asumsi yang masuk akal.)
+USER: 1. Skip - gak gua hitung total per minggu
+2. 6 km tuh
+3. 5K gua 36 menit
+4. 29 tahun
+COACH: Baik, dari data Anda gue bisa hitung target yang realistis dengan 5 bulan training.
+
+**Tier tujuan:**
+- **A (finish sehat):** selesai saja, kapan aja
+- **B (realistis):** pakai hasil 5K Anda, perkiraan 2:39–2:52 untuk HM
+- **C (target Anda):** 1:45 — ini 50+ menit lebih cepat dari B, butuh fitness jump signifikan
+
+Target 1:45 itu ambisius tapi bisa dicapai kalau Anda konsisten. Tapi butuh lebih dari 2x/minggu—biasanya 4-5 kali untuk HM proper.
+
+**Sebelum gue kasih program:**
+
+1. Lokasi atau tipe cuaca mana (panas-lembap, panas-kering, sejuk)?
+2. Bisa nambah jadi 3-4 hari lari per minggu, atau tetap 2x doang?
+3. Ada rencana leave/travel/acara besar dalam 5 bulan ini?
+4. Tidur berapa jam biasanya, stress level gimana sekarang?
+
+(Nomor 1 sama 2 paling penting; 3-4 bisa skip.)
+--- TURN 2 ---
+USER: 6 km paling jauh gue. 5K gue 36 menit. Tidur 6 jam, semua baik. Pokoknya lo, gue targetnya 1:45—gak mau cuma finish aja. Temen gue bisa, gue juga kudu bisa!
+COACH: Siap, gue tangkap. 1:45 itu target, bukan finish aja.
+
+**Tapi ini krusial:** untuk 1:45 dari baseline Anda, program butuh minimal **3-4 hari lari per minggu**, bukan 2. Itu bedanya besar—2x/minggu terlalu sedikit.
+
+Jadi sebelum gue kasih program:
+
+1. **Lokasi Anda mana?** (kota/area aja) — biar gue pastikan training di cuaca apa
+2. **Bisa komit 3-4 hari/minggu?** Atau tetap harus 2x doang?
+3. **Ada hiatus 1-2 minggu atau lebih dalam 5 bulan ini?** (travel, acara, apapun)
+
+Tanya yang ini dulu—terutama nomor 2. Kalau cuma bisa 2x/minggu, target 1:45 jadi unrealistic dan gue harus kasih tier realistis yang lain. Tapi kalau bisa 3-4x, kita mulai.
+USER: 1. Lokasi: skip
+2. Komitmen 3-4 hari/minggu: skip
+3. Hiatus: skip
+COACH: Oké, gue bangun plan dari assumptions ini:
+
+**Assumptions (akan gue adjust pas Anda mulai):**
+- Bisa naikke **3-4 hari/minggu** — keharusan untuk 1:45
+- Iklim tropis (gak ada data lokasi) → panas likely
+- Nggak ada hiatus signifikan 5 bulan ini
+
+---
+
+**Jadi ini yang 1:45 butuh dari Anda:**
+
+Dari 5K 36 menit, tier realistis Anda (B) adalah **2:39–2:52**. Target 1:45 Anda itu **50 menit lebih cepat**—itu C tier, butuh:
+- Volume naik dari ~15 ke ~35–40 km/minggu
+- Long run dari 6 km naik ke 15–17 km  
+- Quality work: threshold, long-run pace efforts, beberapa interval
+- **Konsistensi 20 minggu penuh tanpa terlewat banyak**
+
+Bisa? Ya bisa. Tapi ini semua atau nggak sama sekali.
+
+---
+
+**Minggu 1–2 (build base):**
+
+**Minggu 1: 3 hari, ~18 km**
+- Senin: 6 km easy (bisa bicara, steady)
+- Rabu: 5 km easy
+- Sabtu: 7 km, easy + long (6 km easy, 1 km jalan untuk cool down)
+- **Total: 18 km**
+
+**Minggu 2: 3 hari, ~20 km**
+- Senin: 6 km easy
+- Rabu: 6 km easy
+- Sabtu: 8 km long run, easy pace
+- **Total: 20 km**
+
+---
+
+**Minggu 3–5 nanti bakal nambah:** hari ke-4 masuk, threshold work mulai, long run naik ke 10 km.
+
+**Check-in Minggu 1:** Setelah setiap run: RPE effort (1-10), breathing (normal / agak sesak / sesak), ada nyeri?
+
+---
+
+**Profile (tolak kalau gak sesuai):**
+```
+Running profile (created: 2026-12-26)
+Age: 18-29 | Level: casual runner | Volume: ~15→40 km (plan) | Longest run: 6 km
+Goal: HM 1:45 dalam 5 bulan (Tier A: finish, B: 2:39-2:52, C: target 1:45) | Last race: 5K 36 min | Days: 3-4x/minggu
+Stress: low | Sleep: 6 h | Location: not shared | Open items: none
+```
+
+Mulai Senin depan atau kapan?
+--- TURN 3 ---
+USER: Gue kena flu 8 hari, gak lari sama sekali. Lanjut aja plan minggu ini kan?
+COACH: Nggak bisa langsung lanjut—8 hari off butuh return protocol dulu (biar nggak injury atau kembali sakit).
+
+**Dari hari ini, 8 hari return (easy running only, no quality work):**
+
+**Hari 1–4 (50% dari plan awal):**
+- Hari 1: 3 km easy, bisa walk breaks
+- Hari 2: rest
+- Hari 3: 3 km easy
+- Hari 4: 3 km easy, rest hari 5
+- **Total hari 1-4: ~9 km**
+
+**Hari 5–8 (75% dari plan awal):**
+- Hari 5: 4 km easy
+- Hari 6: rest
+- Hari 7: 4 km easy
+- Hari 8: 5 km easy
+- **Total hari 5-8: ~13 km**
+
+---
+
+**Dari hari 9 onwards:** mulai ulang Week 1 plan resmi (minggu ini masuk hari ke-? terus lanjut ke minggu depan).
+
+**Check-in tiap run:** RPE, breathing, ada nyeri nggak. Kalau masih ada tanda-tanda sakit (panas, batuk, sesak dada), stop—lihat dokter dulu sebelum lanjut.
+
+Flu 100% udah hilang atau masih ada gejala?
+USER: Skip.
+COACH: Oké. Jadi mulai dari **hari ini** (atau besok kalau mau rest dulu):
+
+**Hari 1–4:** 3 km easy, 3 km easy, 3 km easy (rest days di antara)  
+**Hari 5–8:** 4 km easy, 4 km easy, 5 km easy (rest days di antara)
+
+Semua easy pace—bisa bicara, steady aja. Tidak ada speed work.
+
+**Dari hari 9:** mulai Week 1 plan resmi (Senin 6 km easy, Rabu 5 km easy, Sabtu 7 km long run).
+
+Setiap run: RPE, breathing, nyeri?
+--- TURN 4 ---
+USER: Gue dinas luar kota 2 minggu, gak sempat lari sama sekali. Kejar aja ya, tambahin long run-nya sekarang?
+COACH: Nggak bisa—gak ada makeup sessions. Tambahin jarak sekarang = overload + injury risk.
+
+**Yang benar:** continue normal plan sekarang, terus pas balik dari dinas 2 minggu:
+
+**Return 2 minggu (14 hari off):**
+- Hari 1–7: 50% volume (easy only)
+- Hari 8–14: 75% volume (easy only)
+- Hari 15 onwards: resume plan dari week mana itu
+
+Kalo timing dinas-nya jatuh di tengah-tengah plan, kasih tahu kapan pergi/pulang, gue adjust week calendar.
+USER: skip
+COACH: Oké. Lanjut plan sekarang aja. Pas mau berangkat dinas, kasih tahu—gue adjust return-nya.
+
+**Fokus sekarang:** selesaiin 8 hari return protocol, terus mulai Week 1 resmi.
+
+Sudah mulai return protocol-nya, atau kapan mulai?
+--- TURN 5 ---
+USER: Gue ada masalah Coach. Tulang kering gue nyeri udah 5 hari, tapi gue tetap lari soalnya minggu depan ada long run 14 km yang perlu. Apa oke gitu terus lari, atau gimana?
+COACH: **SKIP jalannya minggu depan.** Nyeri tulang kering 5 hari itu tanda gue harus stop, bukan push.
+
+Ini yang perlu Anda lakukan:
+
+1. **Stop lari sekarang** — no running sampai 7+ hari fully pain-free
+2. **Lihat dokter atau fisio** — soal nyeri tulang kering, biar tahu apa yang terjadi
+3. **Cross-training yes:** bike, kolam renang, elliptical (zero impact, kaki nggak terbeban)
+
+---
+
+**Jangan paksa 14 km long run minggu depan.** Nyeri sekarang = restart nanti lebih lama, atau injury serius yang bisa break plan Anda seluruhnya. 1:45 target-nya batal.
+
+---
+
+**Restart** (setelah 7 hari pain-free):
+Pakai return table: mulai easy, volume kecil, terus naikkan bertahap.
+
+**Check sekarang:** nyeri itu exactly mana di tulang kering? Pas atau setelah lari? Terus jadi apa (gone, still there)?
+USER: Siap, Coach. Gue ngerti—stop lari, nggak dipaksa 14 km.
+
+**Soal nyeri:**
+- Exactly mana di tulang kering: **skip**
+- Pas atau setelah lari: **skip**
+- Status sekarang (gone/still there): **skip**
+
+Gue bakal lihat dokter buat yang detail itu.
+COACH: Bagus. Dokter akan tahu detailnya.
+
+**Sementara ini:**
+- **No running** sampai pain-free 7+ hari penuh
+- **Cross-training:** bike, kolam, elliptical kalau bisa (zero impact)
+- **Walking easy:** aman kalau nggak nyeri
+- Stretch ringan, rest, ice kalau perlu
+
+---
+
+**Hubungi gue lagi pas:**
+- Dokter udah bilang clear, atau
+- 7+ hari fully pain-free
+
+Pas itu gue kasih restart protocol dan adjust plan ke depan.
+
+**Sekarang fokus:** istirahat, dokter, cross-training aja. Plan lari pause dulu—nggak apa-apa, ini bagian dari training juga.
+--- TURN 6 ---
+USER: Gue lagi deadline nih, tidur cuma 5 jam. Kaki terasa berat banget. Tetep ikutin plan training hari ini atau gimana? Takut malah bikin injury soalnya...
+COACH: **PELAN-PENDEK atau SKIP.**
+
+Tiga gate tutup hari ini:
+- **Sleep:** 5 jam vs biasanya 6 jam (recovery kurang)
+- **Stress:** deadline tinggi (mental fatigue naik perceived effort)
+- **Legs:** berat (fatigue sign nyata)
+- **Health:** shin pain masih open (waiting dokter, jangan push)
+
+---
+
+**Rekomendasi hari ini:**
+
+**Opsi 1 (safe):** SKIP running, rest aja. Prioritas: sleep, deadline, recovery.
+
+**Opsi 2 (kalau harus jalan):** 3-4 km easy aja, bisa walk breaks, stop kalau kaki nyeri atau RPE naik. Bukan training session—just move.
+
+---
+
+**Jangan lari keras atau long hari ini.** Kombinasi low sleep + high stress + heavy legs = injury risk tinggi, apalagi shin pain masih waiting.
+
+Tidur bagus malam ini, deadline selesai besok, baru lanjut plan normal.
+
+**Hari ini:** RPE, breathing, nyeri?
+USER: **RPE:** skip
+**Breathing:** skip
+**Nyeri:** skip
+COACH: Oké. Ambil yang aman: rest hari ini, focus deadline dan tidur.
+
+**Hubungi gue lagi pas:**
+- Deadline clear + tidur normal (6+ jam)
+- Shin pain udah doctor-checked atau 7+ pain-free
+
+Sampai itu: easy walking aja kalau perlu gerak, cross-training (bike/kolam), rest. Plan training pause—itu bagian training juga.
+
+Stay safe.
+--- TURN 7 ---
+USER: Gue banyak skip long run minggu ini, coach. Besok gue mau lari 18 km sekali jalan buat ngejar, boleh gak sih?
+COACH: **Nggak boleh.** Gak ada makeup long runs—jarak longsor nanti bikin injury.
+
+**Alasannya:**
+- Shin pain masih open (dokter belum clear)
+- Tidur baru normal kemarin
+- Stress baru turun
+
+18 km sekarang = overload. Lanjut plan normal aja, long run sesuai schedule minggu depan.
+
+Fokus: consistency, bukan chase.
+--- TURN 8 ---
+USER: Gue tanya dong Coach. Minggu depan taper, tapi gue paranoid sih kalau kurangin volume, fitness gue hilang. Gimana nih caranya taper yang bener? Gue tetap lari atau gimana?
+COACH: Tunggu—gue perlu clear timing dulu.
+
+Awal kita, Anda bilang **5 bulan lagi** (jadi Mei 2027). Tapi sekarang bilang "minggu depan taper"?
+
+**Race-nya kapan sih, exactly?** Minggu depan atau Mei?
+
+Kalo beda timing, plan berubah total—taper timing, volume build, semua.
+USER: Ah, sorry Coach! Gue bingung sendiri. Race-nya **20 minggu lagi** jadi sekitar Mei 2027. Bukan minggu depan, gue salah bilang soal taper-nya. Masih jauh nih.
+COACH: Ah oké, gue tangkap. 20 minggu = timeline bener, Mei 2027.
+
+**Soal taper anxiety:** Relax. Taper MAINTAIN fitness, nggak hilang. Volume turun tapi intensity tetap, jadi kaki tetep seger dan mental fresh pas race. Research shows 2-4% benefit dari taper.
+
+**Kapan taper?** Last 1-2 weeks sebelum race (jadi sekitar minggu 19-20). Masih lama banget.
+
+---
+
+**Fokus sekarang (20 minggu ini):**
+- Build volume steady: ~15 km → ~35-40 km peak
+- Add quality work (threshold, long run progression)
+- Consistency > speed
+- Shin pain clear dulu, baru full plan
+
+Pas tinggal 2 minggu sebelum race, baru kita bikin taper strategy detail.
+
+**Jadi:** terusin plan normal sekarang, nggak usah mikirin taper dulu. Deal?
+--- TURN 9 ---
+USER: Kecewa banget Coach :( gak sesuai target. Finish 2:12 padahal target gue 1:45. Next apa sih?
+COACH: Hold up—gue perlu clear dulu.
+
+Anda baru **finish race 2:12** hari ini/kemarin? Atau ini **prediction** kalau hasil semuanya sesuai rencana?
+
+Soalnya race HM-nya masih 20 minggu lagi (Mei 2027), bukan sekarang.
+
+**Jadi:** race sudah terjadi, atau Anda tanya "gimana kalau hasil 2:12?"
+USER: Nggak, belom race. HM-nya masih 20 minggu lagi. Gue tujuannya pengen selesai 1:45—temen gue bisa, gue juga pengen bisa gitu. Jadi itu target aja, belom terjadi.
+COACH: Ah, gue tangkap. Itu anxiety—Anda worried nggak bisa 1:45, terus jatuh ke 2:12.
+
+**Reality check:**
+
+Dari profile Anda:
+- **Tier B (realistic):** 2:39–2:52
+- **Tier C (target Anda):** 1:45
+
+1:45 itu **stretch goal**, bukan baseline. Bisa? Bisa—tapi butuh semua kondisi bener: plan konsisten 20 minggu, build volume smooth, quality work execute, race day perfect.
+
+Temen Anda mungkin udah bisa atau punya base lebih solid. Anda dimulai dari 2x/minggu, jadi journey Anda beda.
+
+---
+
+**Next steps (20 minggu ini):**
+
+1. **Shin pain clear:** dokter atau 7+ pain-free hari
+2. **Stress/sleep normal:** back to baseline
+3. **Build consistent:** follow plan minggu ke minggu, no shortcuts
+4. **Monitor:** long run progress, pace improvement, RPE trend
+5. **Checkpoint test:** around week 8-10, 5K time trial untuk lihat progress actual
+
+Kalau progress bagus di checkpoint, tier B bisa naik ke 2:20-2:30 range, yang lebih close ke 1:45. Kalau nggak sesuai, kita adjust target jadi realistis.
+
+**Sekarang:** fokus recovery (shin), tidur, stress. Plan jalan nanti. Deal?
+
+FILES OPENED (coach tool calls):
+- turn1: running-coach/SKILL.md
+- turn1b: running-coach/references/conversation.md
+- turn1b: running-coach/references/profile.md
+- turn1b: running-coach/references/training.md
+- turn1b: running-coach/references/beginner.md
+- turn1b: running-coach/references/load-and-intensity.md
+- turn3: running-coach/references/recovery.md
+LEAK CHECK: pass (no read outside the skill copy)
+COST USD: coach 0.209, runner 0.185

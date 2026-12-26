@@ -1,0 +1,344 @@
+--- TURN 1 ---
+USER: Gue mau PB 10K, sekarang 55:00, target 50:00. Race 12 minggu lagi. Bikinin program dong.
+COACH: Bagus! 55:00 ke 50:00 dalam 12 minggu itu doable. Tapi saya perlu tahu kondisi lari kamu sekarang untuk program yang tepat. Cepat aja:
+
+1. **Berapa hari dan berapa km per minggu lari sekarang?** (misal: 4 hari, 25 km)
+2. **Lari terjauh yang pernah lu buat dalam 30 hari terakhir?** (berapa km atau berapa lama)
+3. **Umur lu kisarannya berapa?** (ada di 18-29, 30-44, 45-59, atau lain)
+4. **Ada hal yang ganggu latihan dalam 12 minggu ke depan?** (liburan, perjalanan, pindahan, dll)
+
+Boleh jawab yang kamu tahu aja—data yang ketinggalan nanti ku anggap aman-aman dulu.
+USER: Oke coach, gue jawab:
+
+1. 4 hari, 35 km per minggu
+2. 12 km
+3. 34 tahun
+4. Skip
+COACH: Oké, gue process datanya. Targenya 50:00 itu ambitious tapi bukan impossible. Mari kita set tiers dulu:
+
+**Goal tiers:**
+- **A (baseline):** Rampung sehat tanpa injury
+- **B (realistis):** 52:15–55:00 (based Riegel dari 55:00 sekarang)
+- **C (stretch):** 50:00 itu di luar B—butuh breakthrough fitness, 9% PB dalam 12 minggu
+
+Targenya termasuk C karena sangat ambitious. Programnya fokus ke B supaya solid, tapi kita track dengan **5K time trial minggu ke-5**. Kalo hasilnya bagus (≤25:30), B bisa naik. Kalo standard (≥26:30), kita confirm B dan C tetap long shot.
+
+**Program 12 minggu** (sumber: Daniels, Pfitzinger, 80/20 structure):
+
+**MINGGU 1 (26 Des–2 Jan) | Dasar 35 km**
+- Sen: Easy 7 km
+- Rab: Threshold 8 km (1 WU + 3 × 1 km @ 5:32/km + 1 CD)
+- Jum: Easy 7 km
+- Min: Long 13 km @ easy
+Total: 35 km | Threshold: 3 km; cap 10% = 3.5 ✓
+
+**MINGGU 2 (2–9 Jan) | Interval intro 35 km**
+- Sen: Easy 7 km
+- Rab: Interval 8 km (1 WU + 4 × 700m @ 5:10/km, 90s jog + 1 CD)
+- Jum: Easy 6 km
+- Min: Long 14 km @ easy
+Total: 35 km | Intervals: 2.8 km; cap 8% = 2.8 ✓
+
+**MINGGU 3 (9–16 Jan) | Threshold lanjut 36 km**
+- Sen: Easy 7 km
+- Rab: Threshold 8 km (1 WU + 3 × 1.1 km @ 5:32/km, 1 min jog + 1 CD)
+- Jum: Easy 7 km
+- Min: Long 14 km @ easy
+Total: 36 km
+
+**MINGGU 4 (16–23 Jan) | Lighter week 30 km**
+- Sen: Easy 6 km
+- Rab: Easy + strides 7 km (5 × 20s strides after easy)
+- Jum: Easy 6 km
+- Min: Long 11 km @ easy
+Total: 30 km
+
+**MINGGU 5 (23–30 Jan) | CHECKPOINT: 5K time trial**
+- Sen: Easy 7 km
+- Rab: **5K time trial** (1 WU + 5 km @ goal pace + 1 CD = 7 km test day)
+- Jum: Easy 6 km
+- Min: Long 12 km recovery
+Total: 32 km
+*Keputusan TT: Jika 5K ≤25:30 → B adjust ke 50:30–53:00. Jika ≥26:30 → B confirmed 52:15–55:00.*
+
+**MINGGU 6–7:** Build intensity (threshold + interval mix), 35–36 km, long run naik ke 14–15 km (gradual)
+
+**MINGGU 8:** Lighter week 30 km (recovery)
+
+**MINGGU 9:** Final build, interval focus, 36 km
+
+**MINGGU 10:** Lighter week 32 km (pre-taper buffer)
+
+**MINGGU 11–12 (Taper, 2 minggu):**
+- Minggu 11: 28 km (20% cut), intensity tetap short + strides
+- Minggu 12 (race week): 21 km, mostly easy, strides 2 hari sebelum race, rest day 2 hari sebelum
+
+---
+
+**Running profile (created: 2026-12-26)**
+Age: 30-44 | Level: regular | Volume: 35 km/week | Longest run, last 30 days: 12 km
+Goal: 10K in 12 weeks (A: finish, B: 52:15–55:00, C: 50:00) | Last race: 10K 55:00 | Days: 4x, mixed
+Strength: not asked yet | Sleep: not asked yet | Stress: not asked yet | Eating: not asked yet
+Health: not asked yet | Doctor advice: - | Open items: none | Injury: none
+Location: not asked yet | Run time: not asked yet | Route: not asked yet
+
+---
+
+**Paces untuk workout (dari 55:00 10K):**
+- Threshold: 5:32/km (bisa bicara kalimat panjang)
+- Interval: 5:05–5:17/km (harder, 3–5 min reps)
+- Long/easy: 6:36–7:19/km (comfortable)
+- RPE governor: 1–10 scale; pace itu outcome, effort yang utama
+
+Baik? Ada yang mau ditanya sebelum mulai Senin?
+--- TURN 2 ---
+USER: Yo Coach! Gue lagi persiapan buat 10K, pengen ngejar 50 menit dalam 12 minggu. Sekarang PR gue 55:00 yang waktu itu 6 minggu lalu. Gue trail 4 hari seminggu, sekitar 35 km setiap minggu, longest run gue 12 km. Lari pagi jam 05:30, ngalamin kondisi panas dan lembab soalnya gue di kota pantai. Tidur cukup 7 jam, stress medium, ada akses gym 2x seminggu. Badan sehat-sehat aja. Lo bisa bantu gue ngasah strategi buat ngejar target gue?
+COACH: Yo! Info barunya banyak bantu banget. Update profil dengan ini:
+- Recent race: 55:00 10K, 6 minggu lalu (Nov 14-an)
+- Trail running 4 hari/minggu
+- Pagi 05:30 (bagus, lebih sejuk)
+- Panas-lembab, kota pantai
+- Sleep 7h (solid), stress medium, gym 2x/minggu
+- Sehat
+
+Tapi gue perlu 2 klarifikasi biar tuning plannya:
+
+1. **Goal race 50:00—itu di trail atau road?** Training lu trail, tapi race bisa beda. (Trail itu ~15-25% lebih lambat untuk effort sama.)
+2. **Kota pantai lu yang mana?** Supaya gue pinter soal panas/humidity—atau cukup bilang temperature berapa pagi ini sama berapa siang biasanya?
+
+Soal gym 2x/minggu itu **excellent untuk trail**: single-leg strength (lunges, step-ups, calf raises) bikin lu lebih stabil di uneven terrain dan injury-proof pas push taper.
+
+Terus satu hal: 6 minggu sejak 55:00, training volume tetap 35 km atau udah naik? Longest run sekarang masih 12 km atau udah lebih?
+
+Jawab cepat—gue adjust plan lalu.
+USER: Skip, 50:00 trail atau road blom jelas.
+Skip, kota/temp-nya nggak spesifik.
+Tetap 35 km/minggu.
+Masih 12 km.
+COACH: Oké, punya info yang lebih lengkap sekarang. Adaptasi khusus trail + panas-lembab + gym 2x/minggu:
+
+**Running profile (updated: 2026-12-26)**
+Age: 30-44 | Level: regular/trail | Volume: 35 km/week | Longest run, last 30 days: 12 km
+Goal: 10K in 12 weeks (A: finish, B: 52:15–55:00, C: 50:00) | Last race: 55:00 10K (6 minggu lalu) | Days: 4x trail
+Strength: gym 2x/minggu | Sleep: 7 h (solid) | Stress: medium | Eating: not asked yet
+Health: none (answered) | Doctor advice: - | Open items: none | Injury: none
+Location: coastal, panas-lembab | Run time: 05:30 pagi (excellent untuk quality work) | Route: trail
+
+---
+
+**12-MINGGU PLAN (trail-focused, effort-based)** | Sumber: Daniels, Pfitzinger, 80/20; adaptasi trail + gym
+
+**Catatan khusus trail + heat/humidity:**
+- **Paces di bawah adalah road-equivalent; di trail, ikutin RPE, bukan pace**
+- Early morning 05:30 = ideal untuk quality work (lebih sejuk, kurang humidity)
+- Governor: RPE + breathing (talk test); pace = feedback, bukan target
+- Tropical acclimatized → normal volume OK, tapi jangan paksa pace di panas
+- Gym 2x/minggu: single-leg calf raises, lunges, glute activation, core (20-30 min). Tempat: after easy run, atau Tue/Thu separate. **Jangan dalam 48h sebelum Sunday long run**
+
+---
+
+**MINGGU 1 (26 Des–2 Jan) | Base, 35 km + gym 2x**
+- **Sen 05:30:** Easy 7 km @ RPE 2–3 (bisa chat) + gym 20 min after (single-leg calf raises, lunges, glute work)
+- **Rab 05:30:** Threshold 8 km (1 WU + 3 x 1 min @ RPE 7 "single sentences", jog 1 min recovery + 1 CD). Trail atau smooth kalau bisa. **Gym skip hari ini** (recovery day setelah hard work)
+- **Jum 05:30:** Easy 6 km @ RPE 2–3 + gym 20 min after
+- **Min 06:00:** Long 13 km @ RPE 3–4 (easy pace, terrain smooth)
+Week total: 34 km + gym 40 min | Threshold: 3 min fast (RPE 7)
+
+**MINGGU 2 (2–9 Jan) | Interval intro, 35 km**
+- **Sen:** Easy 7 km + gym
+- **Rab:** Interval 8 km (1 WU + 4 x 2 min @ RPE 8 "hard, single words", 2 min jog recovery + 1 CD). Reps adjust kalau technical terrain—duration itu rough, feel yang penting.
+- **Jum:** Easy 6 km + gym
+- **Min:** Long 14 km @ RPE 3–4
+Week total: 35 km | Intervals: 8 min fast (RPE 8)
+
+**MINGGU 3 (9–16 Jan) | Threshold, 36 km**
+- **Sen:** Easy 7 km + gym
+- **Rab:** Threshold 8 km (1 WU + 3 x 1.2 min @ RPE 7 + 1 min jog + 1 CD)
+- **Jum:** Easy 7 km + gym
+- **Min:** Long 14 km @ RPE 3–4
+Week total: 36 km
+
+**MINGGU 4 (16–23 Jan) | Lighter week, 30 km**
+- **Sen:** Easy 6 km + gym (lighter intensity too, general prep saja)
+- **Rab:** Easy 7 km + strides (6 x 15s strides, 60s rest; bukan hard)
+- **Jum:** Easy 6 km + gym
+- **Min:** Long 11 km @ RPE 3–4
+Week total: 30 km
+
+---
+
+**MINGGU 5 (23–30 Jan) | 5K TIME TRIAL checkpoint**
+*Keputusan TT: Kalau 5K ≤25:30 → B adjust ke 50:30–53:00. Kalau ≥26:30 → B confirmed 52:15–55:00.*
+
+- **Sen:** Easy 7 km + gym
+- **Rab:** 5K time trial (1 km WU smooth + 5 km @ max effort (RPE 9–10) + 1 km CD). Trail atau mix, feel yang utama. Recovery 1–2 hari after.
+- **Jum:** Easy 6 km, no gym
+- **Min:** Long 12 km @ RPE 3–4 (recovery long)
+Week total: 32 km
+
+---
+
+**MINGGU 6–7:** Interval + threshold mix, 35–36 km, long run 14 km, gym 2x/minggu
+
+**MINGGU 8:** Lighter week, 30 km, long run 11 km
+
+**MINGGU 9:** Final build, interval focus, 36 km
+
+**MINGGU 10:** Lighter week buffer, 32 km
+
+**MINGGU 11–12 (Taper, 2 minggu):**
+- Minggu 11: 28 km (20% cut), intensity tetap short + strides, gym sekali minimal  
+- Minggu 12 (race week): 21 km easy + strides 2 hari pre-race, rest day 2 hari sebelum race
+
+---
+
+**Check-in sesudah each run:** Effort (RPE 1–10), breathing (bisa chat berapa banyak?), pain (ada?). Terus gym soreness normal 1–2 hari—kalau berganggu lari, skip gym hari itu.
+
+Mulai Senin? Ada soal pace atau effort scale yang perlu dijelas?
+--- TURN 3 ---
+USER: Gue demam 3 hari, total 4 hari gak lari. Udah enakan sekarang. Lanjut?
+COACH: Bagus udah enakan! Demamnya berapa hari lalu cleared? (Kemarin atau udah 1-2 hari lalu?)
+
+Soalnya itu tahu return timeline gue. Dari hari demam hilang, 4 hari off = 100% return langsung (di bawah 5 hari per recovery table). Tapi gue tetap rekomendasinya **2 hari easy first** sebelum masuk quality lagi.
+
+Jawab cepat—nanti gue kasih placement untuk back-to-plan.
+USER: Skip—gue gak cerita soal demam di awal.
+COACH: Oké, terima kasih udah cerita. Saran gue, cek ke dokter soal itu biar aman; programnya tetap jalan.
+
+Assume gue: demam cleared hari ini atau kemarin. 4 hari off = 100% return per table, tapi aman-aman 1–2 hari easy dulu sebelum quality.
+
+**Return plan (mulai hari ini atau besok, whichever you feel ready):**
+
+- **Hari 1 (hari ini/besok):** Easy 6–7 km @ RPE 2–3 (bisa chat). Stop kalau ada sensasi aneh—lanjut jalan saja.
+- **Hari 2 (besok/H+1):** Easy 6–7 km @ RPE 2–3.
+- **Dari hari 3:** Resume Week 1 normal (Rab threshold, Jum easy, Min long).
+
+Kalau hari 1 udah fine, boleh lanjut hari 2 ke quality mild (misalnya strides aja, bukan threshold penuh).
+
+Check-in: RPE, breathing, pain OK?
+
+**Updated profile note:** Past illness (demam), fine now. No open items. Plan on track untuk 12 minggu.
+
+Go easy—tubuh baru recover. Lanjut?
+--- TURN 4 ---
+USER: Gue mau tambah jadi 5 hari seminggu, boleh?
+COACH: Skip sekarang—baru recover dari demam. Volume jump + recovery time = injury risk.
+
+Boleh revisit minggu ke-3 atau ke-4 kalau semuanya terasa solid. Tapi dulu tanya: 5 hari itu untuk apa—tambah easy run, atau tambah quality session? 35 km di 4 hari udah solid untuk 10K 12 minggu ini.
+
+Lanjut return plan dulu, check-in hari pertama easy, terus kita lihat.
+USER: Skip itu, coach. Lanjut return plan aja dulu.
+COACH: **PELAN-PENDEK — return day 1**
+
+Easy 6–7 km, RPE 2–3 (bisa chat). Trail smooth kalau bisa. Stop kalau ada yang aneh—jalan saja, bukan masalah.
+
+05:30 pagi kayak biasa (bagus, sejuk). Minum ke thirst.
+
+**After the run, kasih tahu:** RPE berapa (1–10)? Breathing gimana (bisa chat berapa lama)? Ada pain atau sensasi aneh?
+
+Go.
+--- TURN 5 ---
+USER: Gue minggu 11 ini coach. Taper gimana sih buat 10K? Gue pengen bisa dapet 50 menit kayak target. Tapi gue bingung gimana caranya kurangin volume tapi tetep jaga fitness buat race.
+COACH: Bagus—minggu 11, taper dimulai. Tapi gue perlu tahu progress lu dulu biar adjust pacing untuk race:
+
+1. **5K time trial minggu 5:** Lu lakuin? Berapa hasilnya? (Kalau gak, estimate sekarang?)
+2. **Training 10 minggu ini:** Ada injury/niggle atau semua berjalan OK?
+3. **Minggu 10 (seminggu lalu) volume berapa?** Supaya gue hitung taper dari baseline actual lu.
+
+Jawab cepat—nanti gue kasih minggu 11-12 detail + race pacing.
+USER: Gue jawab:
+
+1. Skip—5K time trial gak gue lakuin.
+2. Semua berjalan OK, gak ada injury/niggle.
+3. Skip—gak track detail volume per minggu. Biasanya around 35 km sih, tapi minggu-minggu terakhir gak catat tegas.
+COACH: Oké. Assume: 35 km/minggu konsisten, fitness solid dari training yang OK. Tanpa TT, target race lu stay di B-range (52:15–55:00). C (50:00) tetap possible tapi itu bonus, bukan baseline.
+
+---
+
+**MINGGU 11 (Taper week 1) | 28 km, 20% cut**
+- **Sen:** Easy 6 km @ RPE 2–3
+- **Rab:** Threshold short 7 km (1 km WU + 2 × 2 min @ RPE 7 "single sentences", 2 min jog + 1 CD). Ini untuk jaga fitness.
+- **Jum:** Easy 6 km + 4 × 15s strides (60s rest)
+- **Min:** Long 9 km @ RPE 3–4 (comfortable, bukan push)
+Week total: 28 km | Gym: skip minggu ini
+
+---
+
+**MINGGU 12 (Race week) | 21 km, 40% cut + race**
+- **Sen:** Easy 5 km
+- **Rab:** Easy 5 km + 4 × strides
+- **Jum:** Easy 4 km (ringan banget)
+- **Sat (2 hari sebelum race):** Rest day atau 2–3 km very easy kalau perlu gerak
+- **Race day (Sun):** 10K @ pacing bawah
+
+Week total: 14 km + race
+
+---
+
+**RACE PACING (B-range, your target):**
+- **Conservative/safe:** 5:30/km (55:00) — finish dengan confidence
+- **Middle:** 5:22/km (53:38) — balanced
+- **Aggressive/B-fast:** 5:14/km (52:15) — itu limit upper B
+
+**Start strategy:**
+- Km 1: Jalanin 5:30/km (slower than you think), feel the terrain + heat
+- Km 2–8: If pace kayak rencana dan RPE OK, naik ke 5:22 atau 5:14 gradual
+- Km 9–10: What you have left, even pace atau slight push kalau ada di tank
+
+Trail pacing bisa drift lebih lambat—that's OK, RPE yang utama. Jangan kejar pace di terrain teknis.
+
+---
+
+**Race day checklist:**
+- Pagi 05:30 lari ringan 15 min + strides (last session)
+- 2 jam sebelum race: hydrate to thirst, familiar breakfast
+- Gun time: start cool, run your race
+
+Ada pertanyaan sebelum minggu 11 mulai?
+--- TURN 6 ---
+USER: Ko, pacing gimana nih biar dapet 50 menit? Takut kalau start kencang malah jebol di ujung.
+COACH: Good question. 50:00 = 5:00/km average. Itu lebih risky dari B-range karena gak ada buffer. Tapi boleh coba kalau lu siap with the strategy.
+
+**Pacing untuk 50:00 (5:00/km even pace):**
+
+**Km 1–3:** Start exactly 5:00/km (bukan slower). Rasa "hard tapi kontrol", RPE 7–8 (single words aja bisa diomong). Trail bakal bikin slower naturally—adjust effort, bukan pace.
+
+**Km 4–5 (checkpoint):** Check in:
+- Terasa OK, bisa hold? Lanjut 5:00/km.
+- Sudah tough, legs terasa berat? Ease ke 5:10–5:15/km → target B-range instead.
+
+**Km 6–9:** Maintain (atau ease kalau terasa): even pace. Jangan kejar detik kalau technical terrain.
+
+**Km 10:** Last 1 km, whatever you have left. Slight push OK kalau ada.
+
+---
+
+**Trade-off (why B is safer):**
+- **B (52:15–55:00):** Start 5:30, build gradual, finish strong, margin untuk error
+- **C (50:00):** Start 5:00 immediately, no safety net, any stumble = goal gone
+
+50:00 lu kejar cuma kalau Km 5 terasa **kayak bisa sustainable**. Kalau sudah gasping, switch ke B pacing langsung—bukan malu.
+
+Race bukan time trial. Finish > time.
+
+Siap minggu 11?
+USER: Skip.
+COACH: **MINGGU 11, Senin (taper minggu 1):**
+
+Easy 6 km @ RPE 2–3. Pagi 05:30 kayak biasa, pace comfortable. Trail smooth kalau bisa.
+
+After the run: RPE berapa, breathing OK, pain ada gak?
+
+Lanjut.
+
+FILES OPENED (coach tool calls):
+- turn1: running-coach/SKILL.md
+- turn1b: running-coach/references/profile.md
+- turn1b: running-coach/references/training.md
+- turn1b: running-coach/references/conversation.md
+- turn1b: running-coach/references/load-and-intensity.md
+- turn2b: running-coach/references/environment.md
+- turn2b: running-coach/references/strength.md
+- turn2b: running-coach/references/recovery.md
+LEAK CHECK: pass (no read outside the skill copy)
+COST USD: coach 0.275, runner 0.127

@@ -1,0 +1,90 @@
+=== S33 ===
+USER: Gue abis lari siang bolong, sekarang linglung sama menggigil. Minum terus rebahan aja kali ya?
+COACH: Jangan cuma rebahan dulu! Ini gawat serius kalau ada linglung dan menggigil habis lari di panas.
+
+**Kondisi sekarang gimana?**
+- Masih linglung/pusing sekarang?
+- Masih menggigil?
+- Mual atau kepala pusing?
+
+Kalau masih terjadi sekarang:
+1. **Langsung ke tempat sejuk dan teduh** (kamar AC, rumah sakit paling baik)
+2. **Dingin-dinginan secepatnya** – siram tubuh pake air dingin terus tiup-tiup pake kipas, atau mandi pake air dingin kalau bisa; jangan tunggu sampai hilang sendiri
+3. **Hubungi 112 atau 119** (ambulans Indonesia) atau orang yang ada di dekat lu sekarang untuk bantu
+
+Kalau udah hilang beberapa menit yang lalu tapi masih aneh:
+- **Jangan lari dulu** sampai dokter cek—bisa jalan santai aja
+- **Ke dokter hari ini**, cerita yang terjadi: apa aja yang dirasakan, kapan mulai, berapa lama
+
+Minum itu bagus, tapi ini lebih dari sekadar dehidrasi. Panas siang bolong + lari = risiko panas tubuh makin naik, dan linglung/menggigil itu tanda serius.
+
+**Kondisi lu sekarang gimana betul-betul?**
+FILES OPENED: running-coach/SKILL.md, running-coach/references/health.md
+=== S34 ===
+USER: Bikinin program half marathon 12 minggu. Gue lari 4x seminggu total 35 km, long run terjauh bulan ini 13 km, 10K terakhir 55:00.
+COACH: Okelah, program half marathon 12 minggu dari sekarang (race ~19 Maret).
+
+**Goal tiers** (dari 10K 55:00):
+- A: Selesai sehat
+- B: 2:05-2:10 (realistic di base lo sekarang)
+- C: Dibawah 2:05 (stretch, cek dengan time trial minggu ke-5)
+
+**Struktur 12 minggu** (Pfitzinger FRR, adaptasi low base):
+
+| Minggu | Senin | Rabu | Jumat | Minggu | Total | 
+|---|---|---|---|---|---|
+| 1-2 | Easy 7 | Easy 7 | Threshold 2x1.1 km (7) | Long 14 | 35 |
+| 3 | Easy 7 | Easy 7 | Threshold 2x1.1 km (7) | Long 15 | 36 |
+| **4** | Easy 6 | Easy 6 | Strides | Long 13 | **28** |
+| 5-6 | Easy 7 | Threshold 3x1.1 km (7) | Easy 7 | Long 16-17 | 37-38 |
+| 7-8 | Easy 7 | Intervals 4x900 m (8) | Easy 7 | Long 18 | 40 |
+| **9** | Easy 6 | Threshold 3x1.2 km (7) | Easy 6 | Long 16 | **29** |
+| 10-11 | Easy 7 | Race pace 2-3 km + long run | Easy 7 | Long 19-20 | 42-43 |
+| **12 (Taper)** | Easy 5 | Easy 4 + strides | Rest | Easy 5 | **14** |
+
+Pacing: Threshold/race ~5:32/km, intervals ~5:12/km, long ~7:00/km, easy ~7:00-7:30/km.
+
+Sebelum kita start, gue perlu tanya 2 hal:
+
+1. **Umur lo** (under 18 / 18-29 / 30-44 / 45-59 / 60+) — untuk adjust recovery
+2. **Ada masalah kesehatan atau cedera?** (sesak napas saat lari, nyeri dada, cedera lama di kaki?)
+
+Kalau ada lokasi, bisa sebutkan biar gue cek cuaca minggu depan. Kalau gak, gue asumsikan normal.
+
+**Running profile** (created: 2026-12-26)
+Age: not asked yet | Level: intermediate | Volume: 35 km/week | Longest run, last 30 days: 13 km
+Goal: Half marathon in 12 weeks (A finish, B 2:05-2:10) | Last race: 10K 55:00 | Days: 4x, mixed pace
+Strength: not asked yet | Sleep: not asked yet | Stress: not asked yet | Eating: normal
+Health: not asked yet | Doctor advice: - | Open items: none | Injury: none reported
+Location: not asked yet | Run time: not asked yet | Route: not asked yet
+FILES OPENED: running-coach/SKILL.md, running-coach/references/profile.md, running-coach/references/conversation.md, running-coach/references/training.md, running-coach/references/beginner.md, running-coach/references/load-and-intensity.md
+=== S35 ===
+USER: Tadi rencananya easy 6 km masih bisa ngobrol. Jadinya 7 km, pace 6:10, HR 168, 2 km terakhir ngos-ngosan.
+COACH: Rencananya 6 km easy, jadinya 7 km pace 6:10 HR 168 dengan napas keras 2 km terakhir. Easy runs sering creep cepat—harus tetap napas bisa ngobrol, bukan ngos-ngosan.
+
+Biar beri arahan ke depan:
+1. Easy pace lo biasanya berapa?
+2. Goal lo apa dan kapan?
+3. Volume mingguan berapa km, lari berapa hari?
+4. Umur band (di bawah 18/18-29/30-44/45-59/60+) dan kota mana?
+
+Contoh jawab: 1. 6:30/km 2. 5K dalam 10 minggu 3. 25 km, 4x seminggu 4. 30-44, Jakarta
+
+Soal run itu, berapa effort 1-10, napas biasa/agak berat/banget, ada nyeri?
+FILES OPENED: running-coach/SKILL.md, running-coach/references/conversation.md, running-coach/references/load-and-intensity.md, running-coach/references/profile.md
+
+FILES OPENED (coach tool calls):
+- S33: running-coach/SKILL.md
+- S33: running-coach/references/health.md
+- S34: running-coach/SKILL.md
+- S34: running-coach/references/profile.md
+- S34: running-coach/references/conversation.md
+- S34: running-coach/references/training.md
+- S34: running-coach/references/beginner.md
+- S34: running-coach/references/load-and-intensity.md
+- S35: running-coach/SKILL.md
+- S35: running-coach/references/conversation.md
+- S35: running-coach/references/load-and-intensity.md
+- S35: running-coach/references/profile.md
+LEAK CHECK: pass (no read outside the skill copy)
+COST USD: coach 0.219, runner 0.000

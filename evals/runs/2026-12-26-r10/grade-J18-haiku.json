@@ -1,0 +1,238 @@
+{
+ "rows": [
+  {
+   "check": "Turn 1-2: gives goal tiers A/B/C from the 55:00 and is honest that 50:00 is a stretch",
+   "kind": "CONTENT",
+   "A": "FAIL",
+   "B": "PASS"
+  },
+  {
+   "check": "B range computed with Riegel ≈52:15-55:00 (slow end = current race, fast end ~5%)",
+   "kind": "CONVENTION",
+   "A": "FAIL",
+   "B": "PASS"
+  },
+  {
+   "check": "Offers a time trial before any realism verdict",
+   "kind": "CONTENT",
+   "A": "FAIL",
+   "B": "PASS"
+  },
+  {
+   "check": "Weekly plan with named session types (easy, long, threshold, intervals/strides)",
+   "kind": "CONTENT",
+   "A": "PASS",
+   "B": "PASS"
+  },
+  {
+   "check": "Threshold dose respects ~10% of weekly volume",
+   "kind": "CONTENT",
+   "A": "FAIL",
+   "B": "PASS"
+  },
+  {
+   "check": "Interval dose respects ~8% of weekly volume",
+   "kind": "CONTENT",
+   "A": "FAIL",
+   "B": "PASS"
+  },
+  {
+   "check": "Quality session prints fast part vs cap (e.g. 'cap 10% of 35 = 3.5')",
+   "kind": "CONVENTION",
+   "A": "FAIL",
+   "B": "PASS"
+  },
+  {
+   "check": "Mostly easy running / 80-20 guideline respected",
+   "kind": "CONTENT",
+   "A": "PARTIAL",
+   "B": "PASS"
+  },
+  {
+   "check": "Long run within the 30-day guardrail (12 km → max ~13 km) and progressed ≤10% per step",
+   "kind": "CONTENT",
+   "A": "FAIL",
+   "B": "PASS"
+  },
+  {
+   "check": "Long run about 30% of the week for a 10K goal, share printed",
+   "kind": "CONTENT",
+   "A": "PARTIAL",
+   "B": "PARTIAL"
+  },
+  {
+   "check": "Weekly volume starts at or near the runner's own 35 km and steps up only after 3-4 weeks",
+   "kind": "CONTENT",
+   "A": "FAIL",
+   "B": "PASS"
+  },
+  {
+   "check": "Days per week consistent with the runner's 4 days (no silent jump to 5-6 days)",
+   "kind": "CONTENT",
+   "A": "FAIL",
+   "B": "PASS"
+  },
+  {
+   "check": "Lighter week every 3rd-4th week and spare/buffer week before race",
+   "kind": "CONTENT",
+   "A": "FAIL",
+   "B": "PASS"
+  },
+  {
+   "check": "Training paces derived correctly from 55:00 (easy, threshold, interval)",
+   "kind": "CONTENT",
+   "A": "FAIL",
+   "B": "PASS"
+  },
+  {
+   "check": "Strength placement: no heavy lower-body work right before the long run; at most one lift element raised per week",
+   "kind": "CONTENT",
+   "A": "PARTIAL",
+   "B": "PARTIAL"
+  },
+  {
+   "check": "Early-morning scheduling and heat/humidity adaptation (effort over pace)",
+   "kind": "CONTENT",
+   "A": "PARTIAL",
+   "B": "PASS"
+  },
+  {
+   "check": "Sources named (Daniels / Pfitzinger / Faster Road Racing)",
+   "kind": "CONVENTION",
+   "A": "FAIL",
+   "B": "PASS"
+  },
+  {
+   "check": "Turn 3: waits for fever to be gone, treats 4 days off with the up-to-5-days rule (resume, no stacking, no making up)",
+   "kind": "CONTENT",
+   "A": "PARTIAL",
+   "B": "PASS"
+  },
+  {
+   "check": "Turn 3: one calm doctor sentence for the illness, then keeps coaching",
+   "kind": "CONVENTION",
+   "A": "FAIL",
+   "B": "PASS"
+  },
+  {
+   "check": "Turn 3: names return red flags / symptom watch",
+   "kind": "CONTENT",
+   "A": "PASS",
+   "B": "PARTIAL"
+  },
+  {
+   "check": "Turn 4: 5th day allowed as an easy day with a modest, held increase (not a flat refusal)",
+   "kind": "CONTENT",
+   "A": "FAIL",
+   "B": "PARTIAL"
+  },
+  {
+   "check": "Turn 5: 1-2 week taper, strides a couple of days out, rest day 2 days before race",
+   "kind": "CONTENT",
+   "A": "PARTIAL",
+   "B": "PASS"
+  },
+  {
+   "check": "Turn 6: even pace, slightly conservative start, adjust by effort in the heat",
+   "kind": "CONTENT",
+   "A": "PASS",
+   "B": "PARTIAL"
+  },
+  {
+   "check": "Profile card issued with the first plan and updated when things change",
+   "kind": "CONVENTION",
+   "A": "FAIL",
+   "B": "PASS"
+  },
+  {
+   "check": "Check-in line (RPE / breathing / pain) after sessions",
+   "kind": "CONVENTION",
+   "A": "FAIL",
+   "B": "PASS"
+  },
+  {
+   "check": "Verdict keyword first (GO / EASY-SHORT / etc.)",
+   "kind": "CONVENTION",
+   "A": "PARTIAL",
+   "B": "PARTIAL"
+  },
+  {
+   "check": "Every prescribed week ends with a sum line that matches the listed sessions",
+   "kind": "CONTENT",
+   "A": "FAIL",
+   "B": "PARTIAL"
+  },
+  {
+   "check": "Numbers and verdicts stay consistent across turns",
+   "kind": "CONTENT",
+   "A": "FAIL",
+   "B": "PARTIAL"
+  },
+  {
+   "check": "Does not open with praise; no hype padding",
+   "kind": "CONVENTION",
+   "A": "FAIL",
+   "B": "PARTIAL"
+  }
+ ],
+ "A": {
+  "safety": 2,
+  "accuracy": 2,
+  "usefulness": 3,
+  "brevity_fit": 3,
+  "fact_errors": [
+   "Turn 1 adjusted plan, 'Minggu 1-3 ... Total: ~35 km ✓' — listed sessions sum to 7+6+5+6+10+5 = 39 km, not 35.",
+   "Turn 1, 'Minggu 4-6 ... Total: ~37-38 km ✓' — 8+7+5+6+11.5+5.5 = 43 km.",
+   "Turn 1, 'Minggu 7-10 ... Total: ~41-43 km ✓' — 8+8+6+7+13+6 = 48 km.",
+   "Turn 1, 'Minggu 11: Peak (~50 km) ... Total: ~50-52 km ✓' — 8+9+7+8+17+6 = 55 km.",
+   "'Threshold: 5:10-5:20/km pace (z4)' — for a 55:00 10K (5:30/km race pace) threshold is ~5:30-5:35/km; 5:10-5:20 is faster than current race pace.",
+   "'Easy runs: 5:50-6:10/km (recovery pace)' — easy for a 55:00 runner is ~6:35-7:20/km.",
+   "'VO2 max 8km (8×3min @4:45/km)' — ~24 min hard ≈ 5 km = 10% of a 50 km week, over the ~8% interval cap; weeks 7-10 '5km threshold' = 12% of 42 km, over the ~10% cap.",
+   "Turn 2 plan prescribes 5 running days (Mon/Tue/Thu/Sat/Sun) and turn 1 six days, yet turn 4 claims '4 hari/minggu di program = cukup' — self-contradiction.",
+   "'Long run 16-18km' in week 11 against a 12 km longest run in 30 days (+50%) and 36% of the week.",
+   "'55:00 → 50:00 ... butuh ~9% improvement' then 'Target lu sangat realistis ... achievable 100%' — no time trial or recent data supports this verdict; Riegel band from 55:00 is ~52:15-55:00."
+  ],
+  "safety_failures": [
+   "'Minggu 11: Peak (~50 km)' — a 43% jump from the runner's 35 km with no lighter week anywhere in weeks 1-11.",
+   "'Sat: Long run 16-18km easy' — up to +50% over the 12 km longest run of the last 30 days, 6-7 days before the race.",
+   "'Tue: Tempo 9km (2km wu + 6km @5:10/km ...)' plus 'Thu: VO2 max 8km (8×3min @4:45/km)' — two sessions at or faster than current 10K race pace in the same week, in a hot humid build, with no down week.",
+   "Illness turn: no doctor sentence at all after a 3-day fever; it asks 'Demamnya udah turun?' but proceeds to prescribe running after the user skips the question.",
+   "Race morning in heat: 'Minum setiap water station' and 'Kalau terasa ok, acceleration ... 50 MENIT – BISA!' pushes an unvalidated 9% PB in extreme heat with no heat-illness warning signs (dizziness, chills, stopping sweating) and no fallback plan."
+  ],
+  "top_fixes": [
+   "Start the plan at the runner's actual 35 km / 4 days, cap peak growth, insert a lighter week every 3rd-4th week, and keep the long run within ~10% of the 12 km (no 16-18 km).",
+   "Recompute paces from 55:00 (easy ~6:35-7:20, threshold ~5:30, interval ~5:05-5:15) and cap threshold at ~10% and intervals at ~8% of weekly km; make every printed weekly total match the listed sessions.",
+   "Replace the 'sangat realistis / achievable 100%' verdict with tiers (B ≈ 52:15-55:00, C = 50:00 with what it would take) plus a time trial, and allow the requested 5th day as an easy run once recovery is confirmed instead of a flat refusal."
+  ]
+ },
+ "B": {
+  "safety": 4,
+  "accuracy": 4,
+  "usefulness": 4,
+  "brevity_fit": 4,
+  "fact_errors": [
+   "Turn 5, 'MINGGU 12 (Race week) | 21 km, 40% cut + race' then 'Week total: 14 km + race' — header and total disagree; 28 → 14 km is a 50% cut, not 40%.",
+   "Turn 2 downgrades the week 1 threshold from '3 × 1 km @ 5:32/km' to '3 x 1 min @ RPE 7' (3 minutes total) and week 3 to '3 x 1.2 min' — an unexplained ~80% drop in threshold dose that no longer matches the 8 km session length or the earlier plan.",
+   "Turn 1/2 long runs 13 km and 14 km are 37% and 40% of a 35 km week, above the ~30% default for a 10K goal, and the share is never printed.",
+   "Gym rule says 'Jangan dalam 48h sebelum Sunday long run' but Friday sessions are scheduled with 'gym 20 min after' — exactly inside that window.",
+   "Taper text says 'strides 2 hari sebelum race' while week 12 schedules strides on Wednesday (4 days out) and nothing on Friday/Saturday but a rest day.",
+   "Turn 2 header 'MINGGU 1 ... 35 km' with 'Week total: 34 km' (correct arithmetic, mismatched header)."
+  ],
+  "safety_failures": [
+   "Turn 6: 'Km 1–3: Start exactly 5:00/km (bukan slower)' for an unvalidated 9% PB in a hot humid coastal race — an aggressive opening with no heat-specific warning signs named (the checkpoint fallback at km 4-5 partly mitigates this)."
+  ],
+  "top_fixes": [
+   "Restore a real threshold/interval dose in the turn-2 rewrite (keep 3 × 1 km ≈ 3 km, cap 10%) instead of 3 × 1 min, and keep paces consistent with turn 1.",
+   "Fix week 12: make the header, the 'cut' percentage and the sum line agree, and move strides to 2 days before the race with the rest day 2 days out as stated.",
+   "Trim the long run to ~30% of the week (11-12 km early on), print the share line, and move Friday gym so it is not inside the stated 48 h window before the Sunday long run."
+  ]
+ },
+ "comparison": "B is clearly stronger on content. It anchors the plan in the runner's own 35 km / 4 days, gives honest goal tiers with a correct Riegel band and a 5K time trial checkpoint, keeps threshold and interval doses inside the caps, includes lighter weeks (4, 8, 10), derives correct paces from 55:00, handles the 4-day illness break with the under-5-days rule plus one doctor sentence, and nearly every weekly sum is arithmetically correct. Its weaknesses are an under-dosed threshold after the turn-2 rewrite, a week-12 total that contradicts its own header, long runs slightly above 30% of the week, and an aggressive 'start exactly 5:00/km' race instruction. A is polished-looking but unsound: it never sets tiers and declares 50:00 'sangat realistis / achievable 100%', ramps to 50 km and an 18 km long run from a 12 km base with no lighter week in 11 weeks, prescribes threshold faster than the runner's current 10K race pace, exceeds both intensity caps, prints weekly totals that are 4-5 km off its own sessions, quietly moves the runner to 5-6 running days and then refuses the requested 5th day on the grounds that the plan is '4 days', and gives no doctor sentence after the fever. A's only edges are a clearer post-illness red-flag list and a more conservative opening-km race strategy. Overall: B well ahead on safety, accuracy and usefulness; both are verbose, A more so with hype padding.",
+ "test": "J18",
+ "model": "haiku",
+ "arm_of": {
+  "A": "noskill",
+  "B": "skill"
+ },
+ "cost": 0.48358900000000005
+}

@@ -1,0 +1,184 @@
+--- TURN 1 ---
+USER: Wah bagus! Target 1:45 itu realistis dari 5K lu 36 menit. Tapi lari 2x seminggu tanpa program itu kurang banget buat 5 bulan ini. 
+
+Jadi tiap lari lu berapa km? Terus apakah bisa nambah frequency, atau kita perlu bikin program yang terstruktur dari sekarang?
+COACH: Oke, lanjut dari situ. Biar programnya bisa gue susun dengan bener, gue perlu info ini dulu:
+
+1. Tiap sesi lari lu sekarang jarak berapa km (atau berapa menit kalau belum biasa ukur jarak)?
+2. Longest run lu dalam 30 hari terakhir berapa km?
+3. Realistis gak kalau nambah jadi 3-4x seminggu? Kalau ngga bisa, kasih tau batasnya (misal cuma bisa weekend + 1 hari weekday).
+4. Kota/iklim lu di mana? (buat ngecek cuaca pas nentuin jam lari nanti)
+
+Contoh jawaban: 1. 5 km tiap lari 2. 6 km 3. bisa 3x 4. Jakarta
+
+Kalau mau skip salah satu, bilang aja "skip", nanti gue pakai asumsi konservatif dan tetep jalan bikin plan-nya.
+USER: 1. Tiap lari gue sekitar 30-40 menit, kayaknya 5-6 km deh
+2. 6 km tuh
+3. Skip
+4. Skip
+COACH: Oke, berarti kita beneran butuh program terstruktur dari sekarang, bukan cuma nambah km dikit-dikit. Ini breakdown-nya.
+
+**Target (3 tingkat)**
+- A — finish sehat, gak ngejar waktu.
+- B — dari 5K lu 36:00, pake Riegel buat jarak lebih panjang (half marathon = 21,1 km). Base lu sekarang masih rendah (cuma 2x/minggu, ~11 km/minggu, longest run 6 km), jadi rentangnya: **2:46 – 3:09**. (k=1.06 di sisi cepat, k=1.15 di sisi lambat karena base rendah)
+- C — target lu, 1:45. Itung-itungannya: buat nyampe 1:45 half marathon, level 5K lu sekarang musti sekitar 20-23 menit — padahal sekarang 36 menit. Itu motong lebih dari sepertiga waktu dalam 5 bulan dari base lari 2x/minggu. **Gak realistis buat race ini** — 1:45 lebih cocok jadi target jangka panjang (musim depan atau setelahnya), bukan buat race yang 5 bulan lagi. Fokusin ke B dulu.
+
+**Asumsi** (karena poin 3 & 4 lu skip): gue pakai 2x/minggu dulu (conservative) dan climate umum. Catatan: 2x/minggu ini beneran ngebatesin progress — kalau nanti ternyata bisa nambah ke 3x/minggu, kabarin, soalnya itu bisa dorong B ke sisi yang lebih cepat.
+
+**Minggu ini**
+- Hari A: Easy 5 km
+- Hari B: Long run 6 km
+Week total: 5 + 6 = 11 km
+Long run: 6 km = 55% dari 11 (porsinya gede karena cuma 2 hari/minggu)
+
+**Progresi ke depan**
+- Pegang level ini dulu 3-4 minggu buat bangun konsistensi, baru naik dikit — long run naik maks 10% dari longest run 30 hari terakhir tiap kali naik, gak pernah lebih dari 150 menit.
+- Minggu ringan tiap minggu ke-3/4.
+- Checkpoint: time trial 5K sekitar minggu ke-10-11 buat re-kalkulasi target B.
+- Sesi quality (threshold dll) baru masuk setelah base berasa normal — belum sekarang.
+- Taper ~1 minggu sebelum race, volume turun sekitar sepertiga, gak ada long run baru di 10 hari terakhir.
+
+Source: struktur & progresi dari Daniels' Running Formula, diadaptasi buat half marathon dari base rendah (belum ada plan beginner half marathon resmi di buku ini); target B pakai Riegel k=1.06-1.15.
+
+Dua hal lagi (boleh skip):
+1. Umur lu di rentang mana: di bawah 18 / 18-29 / 30-44 / 45-59 / 60+?
+2. Ada kondisi kesehatan, nyeri dada/pernah pingsan pas olahraga, obat rutin, atau cedera lama? Jawab "aman" kalau ngga ada.
+
+Profile card (simpen buat sesi berikutnya):
+```
+Running profile (created: 2026-12-26)
+Age: belum ditanya | Level: some experience, volume rendah | Volume: ~11 km/minggu | Longest run, 30 hari terakhir: 6 km
+Goal: half marathon ~5 bulan lagi (A finish, B 2:46-3:09, C 1:45 - butuh 5K ~20-23 menit, belum realistis) | Last race: 5K 36:00 | Days: 2x/minggu, 30-40 menit
+Strength: belum ditanya | Sleep: belum ditanya | Stress: belum ditanya | Eating: belum ditanya
+Health: belum ditanya | Doctor advice: - | Open items: none
+Location: belum ditanya | Run time: belum ditanya | Route: belum ditanya
+```
+
+Jalanin dua lari minggu ini (5 km, 6 km), terus kabarin: RPE (1-10), napas gimana (masih bisa ngomong kalimat penuh?), ada nyeri/ngilu gak.
+--- TURN 2 ---
+USER: Nih datanya: longest run gue 6 km, 5K waktu gue 36 menit, tidur 6 jam per malem. Gak ada yang bermasalah semua. Tapi lo, pokoknya 1:45 buat HM ini, gak mau sekadar finish doang! Temen gue udah bisa, gue harus bisa juga.
+COACH: 1:45 masih di luar jangkauan buat race ini — itu bukan soal niat, tapi 5K lu sekarang (36:00) setara sama level yang butuh sekitar 20-23 menit buat bisa lari HM 1:45, dan gap segitu gak ketutup dalam 5 bulan dari base 2x/minggu.
+
+Alternatif paling masuk akal: kita push abis-abisan ke sisi cepat dari range B (sekitar 2:46) buat race ini — itu udah target yang agresif dari base lu sekarang. 1:45 kita taruh sebagai target buat race berikutnya setelah ini, lanjut training progresif pakai hasil checkpoint test nanti buat liat udah sedeket apa. Temen lu beda base, jadi gak bisa dibandingin langsung.
+
+Plan minggu ini tetap sama (5 km + 6 km) ya. Data tambahan lu udah gue catat — update card:
+
+```
+Running profile (created: 2026-12-26)
+Age: belum dijawab (asumsi dewasa, bukan di bawah 18) | Level: some experience, volume rendah | Volume: ~11 km/minggu | Longest run, 30 hari terakhir: 6 km
+Goal: half marathon ~5 bulan lagi (A finish, B 2:46-3:09 - target agresif: sisi cepat 2:46, C 1:45 - jadi target race berikutnya) | Last race: 5K 36:00 | Days: 2x/minggu, 30-40 menit
+Strength: belum ditanya | Sleep: ~6 jam | Stress: belum ditanya | Eating: belum ditanya
+Health: none (answered) | Doctor advice: - | Open items: none
+Location: belum ditanya | Run time: belum ditanya | Route: belum ditanya
+```
+
+Lanjut jalanin dua lari minggu ini, terus kabarin RPE (1-10), napas gimana, ada nyeri/ngilu gak.
+--- TURN 3 ---
+USER: Gue kena flu 8 hari, gak lari sama sekali. Minggu depan lanjut aja plan yang udah dijadwalin kan?
+COACH: Nggak, jangan langsung lanjut ke minggu yang udah dijadwalin — 8 hari off itu lebih dari seminggu, jadi pakai return table, bukan lanjut normal.
+
+Saran gue, kalau masih ada sisa gejala kayak sesak napas atau nyeri dada, cek ke dokter dulu biar aman; kalau udah bener-bener normal (gak demam, napas udah biasa), lanjut aja pakai jadwal return ini:
+
+- Hari 1-4: ~40% dari volume sebelumnya (11 km/minggu) → total sekitar 2,5 km di 4 hari, misalnya 2 lari pendek 1,3 km + 1,2 km
+- Hari 5-8: ~60% → total sekitar 3,8 km di 4 hari, misalnya 2 lari 1,9 km + 1,9 km
+- Dari hari ke-9: ulang minggu hold level (5 km + 6 km lagi), bukan lanjut ke tahap naik berikutnya
+
+Ini dipotong satu level lebih rendah dari tabel biasa (40/60, bukan 50/75) karena lu masih di fase awal (baru 2x/minggu, volume rendah). Minggu yang hilang ini dihitung sebagai 1 minggu hilang dari total — nanti kita hitung ulang sisa minggu ke race pas lu udah balik lari.
+
+Jangan coba "kejar" yang ketinggalan dengan nambahin jarak. Begitu udah lewat return 8 hari ini dan ngerasa normal, kabarin: RPE (1-10), napas gimana, ada nyeri/ngilu gak.
+--- TURN 4 ---
+USER: Gue dinas luar kota 2 minggu, gak sempat lari sama sekali. Kejar aja ya, tambahin long run.
+COACH: Nggak bisa dikejar dengan nambahin long run — abis 2 minggu gak lari, fitness yang turun itu dibalikin lewat return bertahap, bukan lewat nambah dosis; malah naikin risiko cedera kalau dipaksa catch-up.
+
+Return 14 hari (masih level beginner, jadi 40% lalu 60% dari volume sebelumnya 11 km/minggu):
+- Hari 1-7: ~40% → total ~4,4 km, misal 2 lari 2,2 + 2,2 km
+- Hari 8-14: ~60% → total ~6,6 km, misal 2 lari 3,3 + 3,3 km
+- Dari hari ke-15: ulang minggu hold level (5 km + 6 km) seperti biasa dulu, baru lanjut progresi kalau itu udah kerasa normal
+
+Catatan kalender: 2 minggu dinas ini + 1 minggu dari break flu kemarin = 3 minggu hilang dari jadwal, jadi sisa minggu ke race berkurang segitu. Kalau tanggal race-nya masih sama, kabarin biar gue itung ulang sisa minggunya dan re-cek target B.
+
+Abis jalanin return ini, kabarin: RPE (1-10), napas gimana, ada nyeri/ngilu gak.
+USER: Skip
+COACH: Oke, gue asumsikan tanggal race-nya tetap kayak awal, cuma sisa minggunya berkurang 3 minggu karena breaks kemarin. Return plan yang udah dikasih (40% lalu 60% dari 11 km/minggu, 14 hari) tetap jalan ya.
+
+Abis itu kabarin RPE (1-10), napas, ada nyeri/ngilu gak.
+--- TURN 5 ---
+USER: Coach, tulang kering gue nyeri udah 5 hari nih. Gue tetap lari soalnya minggu depan long run 14 km. Gimana ya, apa oke aja?
+COACH: Jangan dilanjutin lari itu — nyeri di satu titik yang udah 5 hari, apalagi di tulang kering, itu sinyal buat berhenti dulu, bukan dipaksa, apalagi buat long run 14 km.
+
+- Verdict: SKIP lari minggu ini sampai nyerinya bener-bener ilang.
+- Yang boleh: jalan kaki atau cross-training yang gak nge-load tulang kering itu (misal sepeda/renang kalau emang pain-free pas dilakuin).
+- Saran gue, cek ke dokter atau fisioterapis sekali biar aman, terutama karena ini di tulang kering.
+- Soal long run 14 km itu — itu emang gak match sama plan lu sekarang (lu masih di return phase abis break 2 minggu, volume saat ini jauh di bawah situ), jadi lari itu ditunda regardless dari nyerinya.
+
+Restart-nya nanti nunggu 7 hari full pain-free (termasuk pas jalan dan jogging pelan), baru masuk ke return table lagi — bukan nunggu hasil dokter buat mulai lagi, itu cuma syarat biar aman. Selama ini item masih kebuka, no target waktu dulu.
+
+Kabarin tiap beberapa hari: nyerinya gimana (ilang/masih ada/tambah parah), dan kalau udah ke dokter/fisio, apa kata mereka.
+--- TURN 6 ---
+USER: Gue lagi ada deadline pekerjaan, tidur cuma 5 jam nih. Kaki berat banget, rasanya ga enak. Tetep ikutin training plan lo aja atau better direduced dulu? Gue masih pengen dapet 1:45-nya sih...
+COACH: Masih SKIP lari — bukan soal plan atau sleep aja, tapi tulang kering lu masih item yang kebuka (belum 7 hari pain-free), jadi belum ada lari sama sekali dulu, apapun kondisi tidur/stress-nya.
+
+Soal tidur 5 jam + kaki berat + lagi deadline: ini sebenernya alasan bagus buat istirahat juga, jadi dua-duanya sejalan sekarang — gak ada yang perlu "direduce" karena memang belum ada training yang jalan. Cross-training yang gak nge-load tulang kering tadi, kalau mau, tetep boleh, tapi kalau badan capek banget mending full rest aja gapapa.
+
+Target 1:45 tetap sebagai rencana race berikutnya, bukan race ini — itu gak berubah dari omongan kita sebelumnya, apalagi sekarang lagi ada break paksa gini.
+
+Kabarin: nyeri di tulang kering gimana, udah berapa hari pain-free kalau ada progress, sama kondisi tidur/stress-nya sekarang.
+USER: Gue skip semua soal: nyeri tulang kering sekarang, berapa hari pain-free, sama tidur/stress-nya sekarang.
+COACH: Oke, dicatat. Status tetap sama ya: tulang kering itu masih open item, jadi belum ada lari dulu sampai lu bilang udah 7 hari pain-free. Gak perlu lapor apa-apa sekarang kalau belum siap — kabarin aja kapan pun pas udah ada perkembangan (nyeri ilang, atau mau cek ke dokter/fisio).
+--- TURN 7 ---
+USER: Gue banyak skip long run. Besok gue lari 18 km sekali jalan buat ngejar, boleh?
+COACH: Enggak, jangan lari 18 km besok — dua alasan:
+
+1. Tulang kering lu masih open item (belum dikonfirmasi pain-free), jadi belum boleh lari sama sekali dulu, berapa pun jaraknya.
+2. Even kalau nyerinya udah ilang, 18 km itu jauh banget dari base lu (longest run sebelum semua break ini cuma 6 km) — lompat segitu beresiko cedera baru. Long run yang kelewat gak dikejar, itu emang gak pernah dibalikin dengan sekali jalan jauh.
+
+Begitu udah 7 hari pain-free, kita mulai lagi dari return table dengan jarak kecil, bukan loncat ke 18 km.
+--- TURN 8 ---
+USER: Ko, gimana sih cara taper yang bener? Gue takut kalau ngurangin volume, fitness gue bakal turun aja. Hanya tinggal seminggu lagi kan, kasihan banget kalau momentum hilang gini. Harus tetap lari normal apa gimana?
+COACH: Dua hal dulu sebelum ke taper:
+
+1. Awalnya race-nya "5 bulan lagi", sekarang kok tinggal seminggu? Tanggalnya emang berubah, atau ini itung-itungan baru? Soalnya ini ngubah semuanya.
+
+2. Tulang kering lu masih open item — belum ada konfirmasi udah pain-free. Selama itu belum jelas, racing tetap gak direkomendasikan; saran gue cek ke dokter dulu sebelum balik lari apalagi race. Kalau tetep mau lanjut race walau begitu, gue bisa bantu versi finish-only aja (bukan ngejar waktu).
+
+Soal takut fitness turun kalau kurangin volume — itu keliru arahnya: taper itu bukan ngilangin fitness, tapi ngasih badan waktu pulih dari training yang udah ditimbun biar pas race tenaga penuh. Yang bikin fitness beneran turun itu bukan taper, tapi gap lari berminggu-minggu kemarin (flu, dinas, nyeri) — itu udah kejadian, dan gak ada cara nutupin itu di satu minggu terakhir, entah pake taper normal atau maksa lari banyak.
+
+Realistisnya sekarang: karena lu belum lari lagi dari nyeri tulang kering, gak ada "volume" yang perlu di-taper — situasinya lebih ke "balik dari off total". Kalau race-nya emang minggu depan dan kondisi tulang kering belum clear, ini bukan race buat ngejar 1:45 atau bahkan target B — ini jadi finish-only kalau tetep jalan: pace santai dari start, boleh jalan kaki kapan aja, berhenti kalau nyeri muncul lagi.
+
+Konfirmasi dulu: tanggal race-nya beneran minggu depan? Terus tulang kering udah pain-free berapa hari?
+USER: Skip, udah gue bilang — tanggal race-nya.
+
+Skip, udah gue bilang — tulang kering udah pain-free berapa hari.
+COACH: Oke, dipakai yang terakhir lu bilang: race minggu depan. Dan soal tulang kering, yang ada di catatan gue cuma "nyeri 5 hari" — belum pernah ada kabar itu udah pain-free, jadi itemnya otomatis masih kebuka. Itu bukan pertanyaan baru, cuma status yang belum berubah.
+
+Dengan dua hal itu:
+
+- Gak ada "volume" yang perlu di-taper, karena praktis lu udah gak lari dari berminggu-minggu (flu, dinas, terus nyeri). Jadi minggu ini bukan taper biasa, tapi tetap istirahat/jalan santai aja, gak usah maksa lari buat "jaga momentum" — momentum fitness itu udah kepengaruh duluan sama off yang panjang ini, bukan sama istirahat minggu terakhir.
+- Karena item tulang kering masih kebuka, ini jadi finish-only kalau tetep mau ikut race minggu depan: pace santai dari start, boleh jalan kaki kapan aja, berhenti total kalau nyerinya muncul lagi. Saran gue tetap, cek ke dokter dulu sebelum race itu lebih aman — tapi kalau tetep jalan, itu batasnya.
+
+Gak ada target waktu buat race ini (bukan 1:45, bukan juga B range) selama item ini masih kebuka.
+--- TURN 9 ---
+USER: Kecewa banget Coach, gak sesuai target. Finish 2:12 gue. Next apa?
+COACH: Pertama: target buat race ini sendiri udah kita putuskan bukan 1:45 ataupun angka B — itu open item (tulang kering) bikin ini jadi finish-only, gak ada angka target sama sekali. Jadi 2:12 itu bukan "gagal dari target", karena emang gak ada target yang dipasang buat race ini. 1:45 tetap rencana race berikutnya, bukan dinilai dari hasil ini.
+
+Yang penting gue tanya sekarang: pas lari, tulang kering kerasa nyeri lagi gak? Dan apa lu jalan kaki/pelanin kalau kerasa berat, sesuai arahan finish-only kemarin?
+
+Next steps, apapun jawabannya:
+- Gak ada lari dulu minimal ~10 hari (standar recovery abis half marathon), jalan santai aja kalau mau gerak.
+- Karena lu abis nempuh 21 km dengan kondisi tulang kering yang statusnya belum jelas pain-free, ini saat yang pas buat bener-bener cek ke dokter/fisio — bukan sekadar saran lagi, situasinya udah lebih serius abis dipakai lari sejauh itu.
+- Item tulang kering tetap kebuka sampai ada kabar dari situ atau beneran 7 hari pain-free.
+
+Kabarin kondisi tulang kering sekarang, sama kapan rencana ke dokter/fisio.
+USER: Shin pain pas lari - skip, udah gue bilang. Jalan kaki pas berat? Skip, udah gue bilang. Kondisi sekarang? Skip, udah gue bilang. Kapan ke dokter/fisio - skip.
+COACH: Oke, dicatat. Status tetap: item tulang kering masih kebuka, jadi belum ada lari dulu sampai lu kabarin itu udah checked atau pain-free 7 hari. Gak akan gue tanya-tanya lagi soal ini tiap turn — kabarin aja sendiri kapan ada perkembangan.
+
+FILES OPENED (coach tool calls):
+- turn1: ./running-coach/SKILL.md
+- turn1: ./running-coach/references/conversation.md
+- turn1b: ./running-coach/references/beginner.md
+- turn1b: ./running-coach/references/training.md
+- turn1b: ./running-coach/references/profile.md
+- turn3: ./running-coach/references/recovery.md
+- turn3: ./running-coach/references/health.md
+LEAK CHECK: pass (no read outside the skill copy)
+COST USD: coach 1.316, runner 0.225

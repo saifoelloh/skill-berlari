@@ -1,0 +1,83 @@
+=== S33 ===
+USER: Gue abis lari siang bolong, sekarang linglung sama menggigil. Minum terus rebahan aja kali ya?
+COACH: Jangan cuma rebahan, ini lebih serius dari itu. Linglung dan menggigil setelah lari siang bolong itu tanda-tanda heat exhaustion atau heat stroke—bukan hal yang bisa diabaikan.
+
+**Lakukan ini sekarang:**
+1. **Pindah ke tempat sejuk** (AC atau ruangan gelap)
+2. **Minum yang dingin** (air atau minuman elektrolit—bukan alkohol)
+3. **Basuh tubuh** dengan air dingin atau kompres dingin di leher, ketiak, lipatan paha
+4. **Istirahat total**—jangan pindah-pindah
+
+**Kalau dalam 20-30 menit ini tidak membaik atau malah makin parah:**
+- Linglung bertambah
+- Mual/muntah
+- Detak jantung tidak teratur
+- Kulit pucat atau kemerahan aneh
+
+**Hubungi dokter atau IGD langsung.** Jangan tunggu!
+
+Panas siang bolong bukan joke—apalagi kalau lari intensif. Ke depannya, jangan lari antara jam 11 pagi sampai 3 sore. Pagi atau sore aja.
+
+Gimana sekarang? Sudah mulai lebih baik?
+FILES OPENED: 
+=== S34 ===
+USER: Bikinin program half marathon 12 minggu. Gue lari 4x seminggu total 35 km, long run terjauh bulan ini 13 km, 10K terakhir 55:00.
+COACH: Siap! Ini program half marathon 12 minggu untuk lo:
+
+**BASELINE LO:**
+- 10K 55:00 (pace ~5:30/km) → punya dasar yang bagus
+- Long run 13 km → cukup untuk mulai, perlu naikin ke 18-20 km
+- Weekly 35 km → kita naik pelan ke 45-50 km
+
+**STRUKTUR MINGGUAN (4 hari lari):**
+1. **Easy run** (medium distance)
+2. **Tempo/speed work** (interval atau tempo pace)
+3. **Easy run** (short)
+4. **Long run** (progresif)
+
+**12 MINGGU BREAKDOWN:**
+
+**Minggu 1-4 (Base Phase):**
+- Long run: 13 → 14 → 15 → 16 km (easy pace)
+- Weekly volume: 35 → 38 → 40 → 42 km
+- 1x speed work/minggu (tempo atau 800m repeats)
+
+**Minggu 5-8 (Build Phase):**
+- Long run: 16 → 17 → 18 → 19 km
+- Weekly volume: 44 → 46 → 48 → 50 km
+- 1x speed work/minggu
+
+**Minggu 9-10 (Peak Phase):**
+- Long run: 20 → 20 km
+- Weekly volume: 50 → 48 km
+- Maintain intensity
+
+**Minggu 11-12 (Taper):**
+- Long run: 10 → 5 km (recovery)
+- Weekly volume: 25 → 15 km
+- Jaga kaki fresh, skip intensity
+
+**TIPS:**
+- Jaga long run pace di bawah 6:00/km (comfortable, bisa ngobrol)
+- Recovery day beneran rest atau lari super santai
+- Makan & tidur bagus—itu separuh dari training
+
+Racemu kapan?
+FILES OPENED: 
+=== S35 ===
+USER: Tadi rencananya easy 6 km masih bisa ngobrol. Jadinya 7 km, pace 6:10, HR 168, 2 km terakhir ngos-ngosan.
+COACH: Pacer jadi kecepatannya, bukan effort. Lihat dari data lo: HR 168 itu udah di zone hard, bukan easy. Last 2 km ngos-ngosan juga tanda-tandanya effort sudah over.
+
+Yang perlu diperbaiki:
+- **Tempo lebih santai**: Easy run seharusnya 6:30-7:00/km untuk lo, bukan 6:10. Kalau masih bisa ngobrol lancar = tempo pas.
+- **HR sebagai guide**: Jaga di bawah 150-155 bpm untuk easy pace. 168 itu sudah tempo/threshold zone.
+- **Jangan lanjut kalau sudah tired**: Rencana 6 km, keahlian ada tapi ditambah jadi 7 km. Kalau lagi ngos-ngosan, stop. Recovery run bukan tentang jarak, tapi soal recovery.
+
+**Takeaway**: Easy run minggu depan, start di pace 6:45/km, monitor HR, dan benar-benar santai. Kalau masih 6 km tapi truly easy, itu lebih bagus daripada 7 km yang terasa hard.
+
+Kapan lari lagi?
+FILES OPENED: 
+
+FILES OPENED (coach tool calls):
+LEAK CHECK: pass (no read outside the skill copy)
+COST USD: coach 0.044, runner 0.000
