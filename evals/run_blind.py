@@ -62,9 +62,9 @@ def claude(args, prompt, cwd):
     # prompt goes through stdin: variadic flags such as --tools would swallow it
     cmd = ["claude", "-p", "--setting-sources", "", "--strict-mcp-config",
            "--output-format", "stream-json", "--verbose"] + args
-    out = subprocess.run(cmd, cwd=cwd, input=prompt, capture_output=True, text=True, timeout=900).stdout
-    reads, result, sid, cost = [], "", None, 0.0
-    for line in out.splitlines():
+    proc = subprocess.run(cmd, cwd=cwd, input=prompt, capture_output=True, text=True, timeout=900)
+    reads, result, sid, cost, error = [], "", None, 0.0, False
+    for line in proc.stdout.splitlines():
         try:
             d = json.loads(line)
         except ValueError:
@@ -75,6 +75,10 @@ def claude(args, prompt, cwd):
                     reads.append(c["input"].get("file_path") or c["input"].get("pattern") or str(c["input"]))
         if d.get("type") == "result":
             result, sid, cost = d.get("result", ""), d.get("session_id"), d.get("total_cost_usd") or 0.0
+            error = d.get("is_error", False)
+    if proc.returncode or error or not result.strip():
+        sys.exit(f"claude failed (exit {proc.returncode}, {'error' if error else 'empty' if not result.strip() else 'ok'} reply)\n"
+                 f"{proc.stderr[-2000:]}\n{proc.stdout[-2000:]}")
     return result.strip(), sid, cost, reads
 
 
@@ -104,7 +108,7 @@ def compose(beat, facts, ws):
     """Turn a beat from the turn file into the message the user actually sends."""
     p = COMPOSE_PROMPT.format(beat=beat, facts=facts)
     out, _, cost, _ = claude(["--model", "haiku", "--tools", ""], p, ws)
-    return out.strip() or beat, cost
+    return out, cost
 
 
 def parse_runner(out, cost):
