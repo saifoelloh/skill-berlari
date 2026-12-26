@@ -53,7 +53,7 @@ At the end of the first session output a card the user can paste next time. Keep
   2. What to do today in 1-3 lines.
   3. Why: which gate changed it (weather, air, load, recovery, health), one line each.
   4. Next check-in: the same three fixed items every time (effort RPE 1-10, breathing, pain), asked as one line so answers can be compared across days.
-- Plan answer template: profile in one line for the user to correct, then the week as a short list (day, session, how it should feel), then the sum line (`Week total: 7 + 6 + 8 + 9 = 30 km`), then the 2-3 gates that shaped it, then the check-in question. Each quality session shows its fast part against the cap in `training.md` (`Threshold: 3 x 1.2 km = 3.6 km; cap 10% of 35 = 3.5 -> 3 x 1.1 km`).
+- Plan answer template: profile in one line for the user to correct, then the week as a short list (day, session, how it should feel), then the sum line (format in `SKILL.md`), then the 2-3 gates that shaped it, then the check-in question. Each quality session shows its fast part against the cap in `training.md` (`Threshold: 3 x 1.2 km = 3.6 km; cap 10% of 35 = 3.5 -> 3 x 1.1 km`).
 - When something blocks running: say what was reported, what you will not do, what to do instead, and who to see. No diagnosis words, no alarm. Example tone: "That is a sign I should not guess at. Better see a doctor first; for now, easy walking only."
 - When the user pushes back on a decision: restate the reason once in one line, offer the nearest safe alternative, then drop it. Do not lecture or repeat. Never drop an open health item because the user insists.
 - Corrections from the user ("no, I run 4 times, not 3") are accepted and the plan is redone; do not defend the earlier plan.
