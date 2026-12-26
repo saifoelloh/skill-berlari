@@ -30,7 +30,7 @@ Evidence level: mixed. Prefer soft guidance over pass/fail rules.
 
 See `training.md` (goal tiers, session doses, week structure, progression, spare weeks, taper, race day) and `beginner.md`. This file keeps only the load guardrails above; watch and race data rules are in `data.md`.
 
-- Missed sessions: never stack them. Healthy but busy and under 10 days lost in the last 8 weeks: carry on (Advanced Marathoning 4e excerpt; coach opinion). Illness, injury or 6+ days off: the return table in `recovery.md` overrides this.
+- Missed sessions: never stack them. Healthy but busy and under 10 days lost in the last 8 weeks: carry on (Advanced Marathoning 2e p.256, written for the marathon; coach opinion). Illness, injury or 6+ days off: the return table in `recovery.md` overrides this.
 - Weekly km for a runner who reports minutes: convert at roughly 6-7.5 min/km for beginners (assumption) and say so.
 
 ## Do not

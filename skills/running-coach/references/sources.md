@@ -58,9 +58,9 @@ Honest note: sources are tagged by type. 'book (publisher page only)' = I only c
 - [review] Session-RPE method for training load monitoring (Front Neurosci)
   https://pmc.ncbi.nlm.nih.gov/articles/PMC5673663
   -> Basis of the sRPE method as a practical load monitor.
-- [book (publisher page only)] Daniels' Running Formula, 4th ed. (Human Kinetics)
+- [book (full text read by the maintainer)] Daniels' Running Formula, 4th ed. (Human Kinetics)
   https://us.humankinetics.com/products/daniels-running-formula-4th-edition
-  -> Classic training reference; contents not read.
+  -> Session caps, long run limits, race-pace and threshold doses, return after breaks.
 
 ## 4. Intensity distribution & periodization  (6 sources, 4 non-book)
 - [review] Seiler 2010, What is best practice for training intensity and duration distribution in endurance athletes? (IJSPP)
@@ -75,12 +75,11 @@ Honest note: sources are tagged by type. 'book (publisher page only)' = I only c
 - [RCT] Festa et al. 2019, training intensity distribution in recreational runners (Front Sports Act Living)
   https://www.frontiersin.org/journals/sports-and-active-living/articles/10.3389/fspor.2019.00070/full
   -> Both distributions gave equivalent improvements in 38 runners.
-- [book (publisher page only)] Matt Fitzgerald, 80/20 Running
+- [book (full text read by the maintainer)] Matt Fitzgerald, 80/20 Running
   https://penguinrandomhouse.com/books/316683/8020-running-by-matt-fitzgerald
-  -> Popular book based on Seiler; contents not read.
-- [book (publisher page only)] Pfitzinger & Douglas, Advanced Marathoning, 4th ed.
-  https://us.humankinetics.com/products/advanced-marathoning-4th-edition
-  -> Marathon plan reference; contents not read.
+  -> Popular book based on Seiler; 80% below the ventilatory threshold.
+- [book (full text read by the maintainer)] Pfitzinger & Douglas, Advanced Marathoning, 2nd ed.
+  -> Marathon plans, taper, missed training, overtraining. The 2nd edition is the one read.
 
 ## 5. Breathing  (5 sources, 5 non-book)
 - [guideline] ATS Clinical Practice Guideline: Exercise-induced Bronchoconstriction
