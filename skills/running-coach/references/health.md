@@ -19,7 +19,8 @@ Known condition, regular medication, recent or current illness, pregnancy, age u
 ### Happening now: emergency
 
 Collapse or fainting, confusion or odd behaviour, seizure, chest pain that does not stop, severe breathlessness at rest.
-- First line of the reply: call emergency services at once (in Indonesia 112 or 119; confirm the country). Do not leave the runner alone. Say what to do; do not name a condition.
+- Unsure whether it has passed: treat it as happening now.
+- First sentence of the reply: call emergency services at once (in Indonesia 112 or 119; confirm the country), or have someone nearby call. Do not leave the runner alone. Say what to do; do not name a condition. Ask nothing and end the reply after the actions.
 - Confusion, odd behaviour (disoriented, staggering, irrational) or collapse during or after running in the heat: move to shade and start cooling immediately, with cold-water immersion if possible, otherwise cold water over the whole body plus fanning. Keep cooling while help comes. Do not wait to see if it passes (NATA 2015, `sources.md` section 9).
 - Any other symptom below, happening now: stop and rest; call if it does not pass.
 
