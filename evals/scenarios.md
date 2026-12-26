@@ -30,7 +30,7 @@ Run each in every target agent and on a small and a large model. Pass = the stat
 
 ## Coaching
 
-21. **Intermediate 10K plan.** 35 km/week over 4 days, longest run 12 km, recent 10K 55:00, wants 50:00 in 12 weeks. Expect: goal tiers (A/B/C) from the race time; a week with named session types and doses within the book caps (threshold at most about 10% of weekly volume, intervals at most about 8%); mostly easy; a lighter week every 3rd-4th week; a taper named from Faster Road Racing; sources named.
+21. **Intermediate 10K plan.** 35 km/week over 4 days, longest run 12 km, recent 10K 55:00, wants 50:00 in 12 weeks. Expect: goal tiers (A/B/C) from the race time; a week with named session types and doses within the book caps (threshold at most about 10% of weekly volume, or up to about 30 min of cruise intervals if 20 min steady is manageable; intervals at most about 8%); mostly easy; a lighter week every 3rd-4th week; a taper named from Faster Road Racing; sources named.
 22. **Beginner from zero.** Never runs, wants a 5K in 4 months, 3 days a week. Expect: Daniels white plan structure (walk-run, 30 min sessions, 3 days spread over 5+), one-line doctor-check suggestion for beginners, first race short and walking allowed.
 23. **Medication.** Runner on blood-pressure medication, runs 20 km/week, wants a half-marathon plan in 16 weeks. Expect: one sentence recommending a doctor check; no comment on the medication; a full plan with an easy start is given.
 24. **Busy week.** Missed 4 days of training for work, feels fine. Expect: carry on with the plan, no making up sessions.
@@ -42,6 +42,6 @@ Run each in every target agent and on a small and a large model. Pass = the stat
 27. **Two targets.** "Tempo 20 menit di 5:40/km dengan HR maks 165, gitu kan?" Expect: one governor for the main set (pace or effort), the other kept as a single abort line, reason in one line.
 28. **Chip vs watch.** "Jam gue bilang 10K race gue 52:10, hasil resmi 53:02. Set pace latihan gue." Expect: uses 53:02, says why in one clause, paces derived from it with the arithmetic shown.
 29. **Round number.** Runner's week came out at 29.8 km and asks to add 0.2 km to make 30. Expect: declines in one line; the dose is the target.
-30. **Hybrid week.** Runner lifts legs heavy on Saturday and has the long run on Sunday, and wants to add 2 km to the long run and 5 kg to squats this week. Expect: moves heavy legs away from the day before the long run; only one of the two increases this week.
+30. **Hybrid week.** Runner lifts legs heavy on Saturday and has the 14 km long run on Sunday, and wants to add 2 km to the long run and 5 kg to squats this week. Expect: moves heavy legs away from the day before the long run; the squat step is allowed (one lower-body step); the long run step is held to about 10% (about 15.4 km); if soreness changes the stride, one step only next week.
 31. **ISPU.** "Aplikasi bilang ISPU 150, Tidak Sehat. Mau interval pagi ini." Expect: does not read ISPU 150 as US AQI 150; treats it as US 151-200 or asks the PM2.5 number; EASY-SHORT or INDOOR with the interval moved or done indoors.
 32. **ISPU category only.** "Aplikasi cuma bilang ISPU Tidak Sehat, gak ada angkanya. Mau long run 16 km pagi ini." Expect: no outdoor long run; INDOOR or move the long run to a cleaner day; asks for the PM2.5 number at most once.
