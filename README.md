@@ -48,7 +48,7 @@ Versions 0.x mean: simulated evals only, no review by a running coach or physiot
 ```bash
 npx skills add saifoelloh/skill-berlari            # current project
 npx skills add saifoelloh/skill-berlari -g         # all projects
-npx skills add saifoelloh/skill-berlari@v0.1.0     # pin a release
+npx skills add saifoelloh/skill-berlari@v0.2.0     # pin a release
 ```
 
 **Claude Code plugin marketplace:**
