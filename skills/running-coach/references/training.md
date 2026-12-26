@@ -59,7 +59,13 @@ Paces from a recent race, when the runner wants numbers (FRR p.275-281; never fr
 - After a break inside a plan: (1) return per the table in `recovery.md`; (2) use the spare week first, then repeat a week rather than compress phases; (3) resume at the plan week whose long run matches the longest run of the last 30 days; (4) recount the weeks left and print the new week-by-week list; (5) re-tier the goal with numbers if weeks were lost.
 - Keep the runner's own race distance. If the base is too low for it, still give tiers for that distance (A finish with run-walk, B range, C) and offer the options: base now and finish-only, or a later race, or a shorter race first. Do not swap the race for the runner.
 - If too few weeks remain, change the goal tier, not the safety of the plan.
-- Ramadan (no sourced fasting guidance found; the whole block is a design assumption from one coached runner, say so): easy volume about 70-80% of the pre-Ramadan level; strides 1-2x/week; no threshold, hills or tests. Run at the end of the fast up to iftar (treadmill if hot), or run or lift 1.5-2 h after iftar; no running before sahur. Gym 2x/week at the same weight with about a third to half of the sets. Drink across iftar to sahur; salt in food. Waking HR up 2 days in a row -> recovery day. After Eid re-enter as a ladder: easy -> strides and hills -> threshold -> intervals; no race-effort test for about 5 weeks. Count Ramadan as a known interruption when laying out the calendar.
+- Ramadan: an UNTESTED plan. Nobody has tried it and no fasting source was found; the whole block is a design assumption, say so.
+  - About 80-85% of the earlier volume; strides 1-2x/week.
+  - One small quality session a week, after iftar: strides only in the first week, then a reduced threshold dose. Never quality while fasting. No hills or tests.
+  - Lower-volume week without threshold if sleep is under 6 h, or waking HR is up 2 days in a row.
+  - Easy runs: at the end of the fast up to iftar (treadmill if hot) or 1.5-2 h after iftar; no running before sahur. Gym 2x/week at the same weight with about a third to half of the sets. Drink across iftar to sahur; salt in food.
+  - Re-entry after Eid: easy + strides, then threshold, then hills/repetitions, then intervals; no race-effort test for about 5 weeks. Count Ramadan as a known interruption in the calendar.
+  - Indirect support for keeping some intensity while cutting volume: a narrative review found endurance held for up to 15 weeks with volume cut 33-66% if intensity was kept (Spiering et al. 2021, `sources.md`); it is not a fasting study.
 
 ## 6. Taper (only before an event)
 

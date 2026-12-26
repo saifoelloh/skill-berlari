@@ -212,4 +212,5 @@ Honest note: sources are tagged by type. 'book (publisher page only)' = I only c
 ## Added after the r7 review
 
 - Indonesia ISPU: Peraturan Menteri LHK P.14/MENLHK/SETJEN/KUM.1/7/2020, Lampiran I (PM2.5 conversion table, 24 h) and Lampiran II (categories). https://peraturan.bpk.go.id/Download/156214/Permen%20LHK%20Nomor%2014%20Tahun%202020.pdf [primary; table read from the regulation text]
-- One governor per session phase, data rules (`data.md`), time-trial pre-registration, hybrid-runner rules, Ramadan block, buffer policy: coach practice from an external review of one coached runner (n = 1) [design assumption, unsourced].
+- One governor per session phase, data rules (`data.md`), time-trial pre-registration, hybrid-runner rules, buffer policy: coach practice from an external review of one coached runner (n = 1) [design assumption, unsourced].
+- Ramadan block: untested design assumption; no fasting source. Indirect only: Spiering et al. 2021, Maintaining physical performance: the minimal dose of exercise (J Strength Cond Res 35(5):1449-1458), PMID 33629972 [abstract read].
