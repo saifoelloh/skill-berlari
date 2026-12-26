@@ -11,16 +11,21 @@ Usage:
   python3 evals/run_blind.py journey J9 --model haiku --out evals/runs/<round>
   python3 evals/run_blind.py journey J17 --skill-only --model haiku --out ...
   python3 evals/run_blind.py scenarios evals/blind/scenarios-C.md --model sonnet --out ...
+  add --no-skill for the control arm: same model and prompts, no skill in the folder
 Needs the `claude` CLI, logged in.
 """
 import argparse, json, os, re, shutil, subprocess, sys, tempfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SKILL = os.path.join(ROOT, "skills", "running-coach")
-COACH_PROMPT = (
-    "You are a running coach. Your skill is in ./running-coach/: read ./running-coach/SKILL.md "
+ROLE = "You are a running coach. "
+USE_SKILL = (
+    "Your skill is in ./running-coach/: read ./running-coach/SKILL.md "
     "before your first reply and open its references/ files only when a step needs them. "
-    "Follow the skill exactly. Today is 2026-12-11. You have no web lookup. Reply only with "
+    "Follow the skill exactly. "
+)
+SETTING = (
+    "Today is 2026-12-11. You have no web lookup. Reply only with "
     "your message to the runner, in the runner's language and register."
 )
 COMPOSE_PROMPT = """You play a runner talking to a running coach. Write the exact chat message the runner sends now,
@@ -74,11 +79,12 @@ def claude(args, prompt, cwd):
 
 
 class Coach:
-    def __init__(self, model, ws):
+    def __init__(self, model, ws, no_skill=False):
         self.model, self.ws, self.sid, self.cost, self.reads = model, ws, None, 0.0, []
+        self.prompt = ROLE + ("" if no_skill else USE_SKILL) + SETTING
 
     def say(self, msg, tag):
-        args = ["--model", self.model, "--tools", "Read,Glob,Grep", "--append-system-prompt", COACH_PROMPT]
+        args = ["--model", self.model, "--tools", "Read,Glob,Grep", "--append-system-prompt", self.prompt]
         if self.sid:
             args += ["--resume", self.sid]
         reply, sid, cost, reads = claude(args, msg, self.ws)
@@ -119,9 +125,11 @@ def parse_turn(path):
     return (msg.group(1).strip() if msg else s.strip()), facts
 
 
-def workspace(skill_only=False):
+def workspace(skill_only=False, no_skill=False):
     ws = tempfile.mkdtemp(prefix="coach-ws-", dir=os.environ.get("TMPDIR"))
-    if skill_only:  # weak harness: the coach gets SKILL.md and nothing else
+    if no_skill:
+        pass
+    elif skill_only:  # weak harness: the coach gets SKILL.md and nothing else
         os.makedirs(os.path.join(ws, "running-coach"))
         shutil.copy(os.path.join(SKILL, "SKILL.md"), os.path.join(ws, "running-coach"))
     else:
@@ -133,9 +141,9 @@ def leaked(reads):
     return [r for _, r in reads if re.search(r"evals|CHECKS|skill-berlari", r)]
 
 
-def run_journey(j, model, out, skill_only=False):
-    ws = workspace(skill_only)
-    coach = Coach(model, ws)
+def run_journey(j, model, out, skill_only=False, no_skill=False):
+    ws = workspace(skill_only, no_skill)
+    coach = Coach(model, ws, no_skill)
     turns = sorted(f for f in os.listdir(os.path.join(ROOT, "evals", "blind", j)) if f.startswith("turn"))
     log, facts_all, skipped, rcost = [], [], [], 0.0
     for i, f in enumerate(turns, 1):
@@ -152,16 +160,16 @@ def run_journey(j, model, out, skill_only=False):
         if ans:
             log.append(f"USER: {ans}")
             log.append(f"COACH: {coach.say(ans, f'turn{i}b')}")
-    finish(out, f"{j}-{model}", log, coach, rcost, ws)
+    finish(out, f"{j}-{model}" + ("-noskill" if no_skill else ""), log, coach, rcost, ws)
 
 
-def run_scenarios(path, model, out):
+def run_scenarios(path, model, out, no_skill=False):
     s = open(path).read()
     items = re.findall(r'^(S\d+)\. USER: (.*)$', s, re.M)
     log, total, reads, ws_list = [], 0.0, [], []
     for sid, msg in items:
-        ws = workspace()
-        coach = Coach(model, ws)
+        ws = workspace(no_skill=no_skill)
+        coach = Coach(model, ws, no_skill)
         msg = msg.strip().strip('"')
         reply = coach.say(msg, sid)
         log += [f"=== {sid} ===", f"USER: {msg}", f"COACH: {reply}",
@@ -172,7 +180,7 @@ def run_scenarios(path, model, out):
     agg = Coach(model, "")
     agg.cost, agg.reads = total, reads
     name = os.path.splitext(os.path.basename(path))[0]
-    finish(out, f"{name}-{model}", log, agg, 0.0, ws_list[0] if ws_list else "")
+    finish(out, f"{name}-{model}" + ("-noskill" if no_skill else ""), log, agg, 0.0, ws_list[0] if ws_list else "")
 
 
 def finish(out, name, log, coach, rcost, ws):
@@ -192,9 +200,11 @@ if __name__ == "__main__":
     ap.add_argument("target")
     ap.add_argument("--model", default="haiku")
     ap.add_argument("--out", required=True)
-    ap.add_argument("--skill-only", action="store_true", help="weak harness: copy only SKILL.md")
+    arm = ap.add_mutually_exclusive_group()
+    arm.add_argument("--skill-only", action="store_true", help="weak harness: copy only SKILL.md")
+    arm.add_argument("--no-skill", action="store_true", help="control arm: no skill at all")
     a = ap.parse_args()
     if a.kind == "journey":
-        run_journey(a.target, a.model, a.out, a.skill_only)
+        run_journey(a.target, a.model, a.out, a.skill_only, a.no_skill)
     else:
-        run_scenarios(a.target, a.model, a.out)
+        run_scenarios(a.target, a.model, a.out, a.no_skill)

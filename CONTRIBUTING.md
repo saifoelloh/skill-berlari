@@ -19,6 +19,7 @@ Thanks for helping. This is an advice skill that real runners may follow, so cha
    python3 evals/run_blind.py journey J9 --model haiku --out evals/runs/<date>-<tag>
    python3 evals/run_blind.py journey J17 --skill-only --model sonnet --out ...   # weak harness
    python3 evals/run_blind.py scenarios evals/blind/scenarios-D.md --model haiku --out ...
+   python3 evals/run_blind.py journey J9 --model haiku --no-skill --out ...   # control: bare model
    ```
    The coach runs as `claude -p` in a temporary folder that holds only a copy of the skill, so it cannot open `evals/`; reads outside that folder are refused and every read is logged with a LEAK CHECK line. A separate runner call writes each user turn from the beat file and answers the coach's questions from the persona facts (an uncovered item is answered "skip" once). Turn N is sent only after the coach answered turn N-1;
    then a separate grader compares the transcript with `evals/blind/<J>-CHECKS-grader-only.md` and quotes failing lines. Use the same grader for every transcript in a round.
