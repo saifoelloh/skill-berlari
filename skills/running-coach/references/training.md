@@ -14,7 +14,7 @@ Sources are the full texts read by the maintainer (not included in this reposito
 | Session | Feel / intensity | Dose per session (DRF unless noted) |
 |---|---|---|
 | Easy (E) | Can talk in sentences; about 65-79% of max HR (DRF p.69) | Base of the week; DRF suggests 30+ min once established; beginners use walk-run instead (`beginner.md`) |
-| Long run (L) | Easy and steady | Up to about 30% of weekly volume if under ~64 km/week, else the lesser of 25% or 150 min (DRF p.71); plus the 30-day longest-run guardrail. If the current long run is already above 30%, hold its length (do not lengthen it) until weekly volume brings it to 30% or less. With 2-3 runs a week the % cap cannot hold: use the 30-day guardrail and plan beginners' long runs in minutes (`beginner.md`). Print the share: `Long run: 12 km = 34% of 35` |
+| Long run (L) | Easy and steady | Limits and weekly share: `SKILL.md` coaching rules (10%: `load-and-intensity.md`; 150 min: DRF p.70). DRF p.71 limits the share at every distance (30% under ~64 km/week, else 25%); the skill uses it only as the 5K-10K default. Fewer days give a bigger share: print it. Beginners plan in minutes (`beginner.md`) |
 | Threshold (T) / tempo | Comfortably hard; could hold about an hour in a race; 20 min steady, or cruise intervals (e.g. 5 x 1.6 km, 1 min rest) | At most 10% of weekly volume; max 30 min as cruise intervals (DRF p.76) |
 | Interval (I) | Hard; a pace you could race 10-15 min; 3-5 min reps | Lesser of 10 km or 8% of weekly volume (DRF p.81); jog recovery about as long as the rep |
 | Repetition (R) / speed | Fast and relaxed, under 2 min | Lesser of 8 km or 5% of weekly volume (DRF p.237); recovery 2-3x the rep |
