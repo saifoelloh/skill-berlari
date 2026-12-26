@@ -17,6 +17,11 @@ Honest note: sources are tagged by type. 'book (publisher page only)' = I only c
   https://acefitness.org/continuing-education/certified/february-2018/6898/new-preparticipation-guidelines-remove-barriers-to-exercise
   -> Summary of the clearance decision flow.
 
+## 1b. Race time prediction  (1 source)
+- [primary, survey of 2,303 recreational runners] Vickers & Vertosick 2016, An empirical study of race times in recreational endurance runners (BMC Sports Sci Med Rehabil)
+  https://pmc.ncbi.nlm.nih.gov/articles/PMC5000509
+  -> Riegel well calibrated up to the half marathon, at least 10 min too fast for half of runners at the marathon. Main analysis used exponent 1.07; 1.06 and 1.08 as sensitivity analyses did not change the conclusion.
+
 ## 2. Body, strength, mobility (gym/home workout)  (6 sources, 5 non-book)
 - [meta-analysis] Lauersen et al. 2014, effectiveness of exercise interventions to prevent sports injuries (BJSM)
   https://bjsm.bmj.com/content/48/11/871
