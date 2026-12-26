@@ -155,9 +155,9 @@ Honest note: sources are tagged by type. 'book (publisher page only)' = I only c
 - [consensus] IOC consensus on recommendations for sport events in the heat (2023)
   https://pmc.ncbi.nlm.nih.gov/articles/PMC9811094
   -> WBGT may underestimate risk at high humidity/low wind.
-- [position statement] NATA position statement: Exertional heat illnesses
-  https://pmc.ncbi.nlm.nih.gov/articles/PMC164365
-  -> WBGT threshold of >28°C to postpone/relocate events.
+- [position statement] Casa et al. 2015, NATA Position Statement: Exertional Heat Illnesses (J Athl Train 50(9):986-1000)
+  https://pmc.ncbi.nlm.nih.gov/articles/PMC4639891
+  -> Heat stroke: CNS signs (confusion, staggering, odd behaviour, collapse) mean cool at once, cold-water immersion best, dousing with fanning if not available; acclimatize over 7-14 days. Replaces the 2002 statement.
 - [sports medicine journal] Aspetar: Pearls for best endurance running performance in the heat
   https://journal.aspetar.com/en/journals/volume-8-targeted-topic-sports-medicine-and-science-in-athletics/pearls-for-best-endurance-running-performance-in-the-heat
   -> Practical acclimatization protocol for runners.
@@ -191,7 +191,8 @@ Honest note: sources are tagged by type. 'book (publisher page only)' = I only c
   -> Comprehensive reference; contents not read.
 
 ## Full-read status for guardrails (update)
-- Fully read: ATS EIB guideline 2013 (PDF), IOC consensus heat events 2023, NATA 2002 heat position statement, Racinais heat consensus 2015, WHO Europe brief on physical activity and air pollution, EPA particle guide (Feb 2023).
+- Fully read: ATS EIB guideline 2013 (PDF), IOC consensus heat events 2023, Racinais heat consensus 2015, WHO Europe brief on physical activity and air pollution, EPA particle guide (Feb 2023).
+- Read in part: NATA 2015 heat position statement (heat stroke, acclimatization and WBGT-table parts, from the publisher PDF).
 - Abstract only: Riebe 2015 ACSM screening (full text could not be retrieved; decision table taken from the ACE summary).
 - Access failed (blocked): IOC air-quality report PDF (Jan 2025) and BJSM 2025 summary -> IOC hourly PM2.5 thresholds not used as a rule.
 - Correction note: Racinais Table 3 (WBGT/RH) comes from marathon race context, and the paper itself states that a universal cut-off is problematic; do not use it as a single threshold.

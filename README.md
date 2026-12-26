@@ -24,7 +24,8 @@ It answers in the language the runner writes in. The rule files are in English; 
 | Situation | What the coach does |
 |---|---|
 | Known condition, medication, recent illness, pregnancy, under 18, or you skip the health questions | Recommends a doctor check **once**, then gives you the plan with an easy start |
-| Symptoms during or after running: chest pain/pressure, fainting, feeling faint with shaking or cold sweat, palpitations, confusion, breathlessness out of proportion | No running until a doctor has checked; walking only meanwhile; emergency signs once |
+| Happening now: collapse or fainting, confusion or odd behaviour, seizure, chest pain that does not stop, severe breathlessness at rest | Call emergency services at once; confused or collapsed in heat, cool immediately while help comes |
+| Symptoms during or after running that have passed: chest pain/pressure, fainting, feeling faint with shaking or cold sweat, palpitations, confusion, breathlessness out of proportion | No running until a doctor who knows about it has checked; walking only meanwhile; emergency signs once |
 | Pain in one spot for more than a few days, or at an old stress-fracture site | No running on it; cross-train; restart after 7 pain-free days through the return table |
 | Soreness or tightness for 1-2 days | Normal training feedback: ease off, recheck |
 
