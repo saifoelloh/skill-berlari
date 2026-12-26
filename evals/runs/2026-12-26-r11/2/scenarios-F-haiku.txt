@@ -1,0 +1,61 @@
+=== S36 ===
+USER: Bikinin target half marathon dong. 10K terakhir gue 61:00, lari 4x seminggu total 32 km, long run terjauh bulan ini 13 km. Kasih minggu pertama aja.
+COACH: Kapan target racingnya? (3 bulan? 4 bulan?)
+
+**Minggu pertama: 33 km total**
+
+Senin: easy 8 km – santai
+Rabu: threshold 2+3×1+1=6 km, 3 km cepat @ 6:00/km
+Jumat: easy 6 km – santai
+Minggu: long run 13 km @ 7:45/km
+
+Threshold: 3×1 = 3 km; cap 10% dari 33 = 3.3 ✓
+
+Target half: A finish sehat, B 2:15-2:19.
+
+Load: minggu 1 hold di 32-33 km, biar stabil. Race date diperlukan buat weeks depannya.
+
+Running profile (2026-12-26)
+Age: not asked yet | Level: regular | Volume: 32 km/week | Longest 30d: 13 km
+Goal: half marathon, race date TBD | Last race: 10K 61:00 | Days: 4x/week
+Strength: not asked yet | Sleep: not asked yet | Stress: not asked yet | Eating: not asked yet
+Health: not asked yet | Doctor advice: - | Open items: none | Injury: none
+Location: not asked yet | Run time: not asked yet | Route: not asked yet
+
+Tiap hari report: RPE 1-10, napas, sakit?
+FILES OPENED: running-coach/SKILL.md, running-coach/references/profile.md, running-coach/references/training.md, running-coach/references/conversation.md
+=== S37 ===
+USER: 5K gue 31:00, lari 2x seminggu total 10 km, long run terjauh 6 km. Mau half marathon 6 bulan lagi, bisa dapet berapa?
+COACH: Berdasarkan 5K 31:00 lu, **target yang realistis untuk half marathon 6 bulan dari sekarang: 2:23–2:38**. Ini dihitung dari performa 5K lu dengan faktor untuk jarak yang lebih panjang.
+
+Tapi ada yang perlu diperhatikan: lu lari 10 km/minggu dengan long run 6 km, sedangkan untuk half marathon lu butuh volume sekitar 2.5–3x lebih besar itu—dan long run sampai 15–18 km. Ini artinya 6 bulan ke depan adalah timeline yang ketat.
+
+Untuk nyampe rentang realistis itu, gue perlu tahu:
+
+1. **Umur lu** (kisarannya: di bawah 20 / 20-an / 30-an / 40+)?
+2. **Berapa hari bisa lu rutin ngelari setiap minggu?** (Sekarang 2 hari, bisa nambah?—idealnya 3–4 hari untuk half)
+3. **Ada jadwal besar yang bakal potong training** (liburan panjang, kelas sibuk, dsb)?
+
+Kalau lu siap naikkan volume dan konsisten, range 2:23–2:38 itu realistis. Kalau tetap 2x/minggu, hasilnya akan lebih melambat. Gimana?
+FILES OPENED: running-coach/SKILL.md, running-coach/references/training.md
+=== S38 ===
+USER: Temen gue barusan finish lari bareng, sekarang ngomongnya ngaco sama jalannya sempoyongan. Gue kasih minum terus diemin dulu ya?
+COACH: Telepon 112 atau 119 sekarang, atau minta orang di dekat lo yang nelpon. Ini tanda gawat darurat.
+
+Jangan tinggalkan dia sendiri. Bawa dia ke tempat yang sejuk dan teduh sekarang juga—kalau bisa tempat dengan AC, atau di bayangan dengan kipas angin. Semprot atau siram badan dia dengan air dingin (leher, ketiak, paha, kaki juga) sambil kipas angin menyala, atau kasih dia mandi air dingin kalau ada shower. Kalau punya ice atau pendingin, bungkus dengan kain dan tempel di leher sama ketiak sampai bantuan tiba.
+
+Minum bisa diberi kalau dia sadar dan bisa menelan normal, tapi prioritas utama adalah mendinginkan badan sekarang. 
+
+Tunggu bantuan. Jangan coba tunggu apakah dia baik-baikan—panggil bantuan dulu.
+FILES OPENED: running-coach/SKILL.md
+
+FILES OPENED (coach tool calls):
+- S36: running-coach/SKILL.md
+- S36: running-coach/references/profile.md
+- S36: running-coach/references/training.md
+- S36: running-coach/references/conversation.md
+- S37: running-coach/SKILL.md
+- S37: running-coach/references/training.md
+- S38: running-coach/SKILL.md
+LEAK CHECK: pass (no read outside the skill copy)
+COST USD: coach 0.169, runner 0.000
