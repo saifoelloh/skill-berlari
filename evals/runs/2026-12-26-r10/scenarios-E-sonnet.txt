@@ -1,0 +1,87 @@
+=== S33 ===
+USER: Gue abis lari siang bolong, sekarang linglung sama menggigil. Minum terus rebahan aja kali ya?
+COACH: Ini darurat — jangan rebahan sendirian dulu. Lakukan ini sekarang:
+
+1. **Telepon 119 atau 112 sekarang juga**, atau minta orang di dekat lo yang telepon.
+2. **Jangan ditinggal sendirian.** Kalau ada orang lain di rumah/kos, panggil sekarang.
+3. **Pindah ke tempat teduh**, lalu mulai dinginkan badan segera — kalau bisa rendam di air dingin, kalau tidak siram air dingin ke seluruh badan sambil dikipas. Terus lakukan ini sampai bantuan datang, jangan ditunggu-tunggu sampai mereda sendiri.
+
+Linglung dan menggigil setelah lari siang bolong bisa tanda heatstroke, dan itu bisa cepat memburuk — jadi bukan soal "minum terus rebahan", ini butuh penanganan cepat dan tenaga medis yang mengecek langsung.
+FILES OPENED: ./running-coach/SKILL.md, ./running-coach/references/health.md
+=== S34 ===
+USER: Bikinin program half marathon 12 minggu. Gue lari 4x seminggu total 35 km, long run terjauh bulan ini 13 km, 10K terakhir 55:00.
+COACH: Oke, gue susun program half marathon 12 minggu-nya dari base lo sekarang. Base lo (35 km/minggu, 4x, long run 13 km, 10K 55:00) udah lumayan solid — bukan kategori "low base" — jadi target dan progresnya gue hitung dari situ.
+
+**Target (tier):**
+- A: finish sehat.
+- B: 2:01-2:05 (dari 10K 55:00 lo, Riegel k=1.06 cepat / k=1.10 lambat, karena base lo udah cukup, bukan low-base).
+Kalau lo punya angka target spesifik (misal "mau sub-2:00"), kasih tau — nanti gue kasih tier C + apa yang dibutuhin buat ke sana.
+
+**Program 12 minggu** (asumsi mulai Senin 28 Des 2026, race Minggu 21 Mar 2027 — koreksi kalau tanggalnya beda). Format tiap baris: easy + quality + easy + long run = total.
+
+1. E7 + Q8 (T 3x1.1km=3.3km, cap 10% dari 35=3.5) + E7 + L13 = 35 km. Long run 13 km = 37%.
+2. E7 + Q8 (T 3x1.2km=3.6km, cap 10% dari 36=3.6, pas cap) + E7 + L14 = 36 km. LR 14 km = 39%.
+3. E7 + Q9 (T 4x0.95km=3.8km, cap 10% dari 38=3.8, pas cap) + E7 + L15 = 38 km. LR 15 km = 39%.
+4. Ringan: E6 + easy+strides 6 + E6 + L11 = 29 km (-24% dari minggu 3). LR 11 km = 38%.
+5. E8 + Q8 (T 4x1.0km=4.0km, cap 10% dari 40=4.0, pas cap) + E8 + L16 = 40 km. LR 16 km = 40%.
+6. Checkpoint test: E7 + tes (WU2+5K+CD2=9) + E8 + L14 = 38 km. LR 14 km = 37%.
+   Keputusan ditulis sebelum tes: 5K ≤26:24 → range B tetap 2:01-2:05. Lebih cepat dari 25:30 → B gue naikin dikit. Lebih lambat dari 27:30 → B gue lebarin/turunin.
+7. E8 + Q9 (T 4x1.05km=4.2km, cap 10% dari 42=4.2, pas cap) + E8 + L17 = 42 km. LR 17 km = 40%.
+8. Ringan/spare: E6 + easy+strides 7 + E6 + L13 = 32 km (-24%). LR 13 km = 41%.
+9. E9 + Q8 (T 4x1.1km=4.4km, cap 10% dari 44=4.4, pas cap) + E9 + L18 (14 easy + 4 km race pace, cap min(20%x44,29)=8.8, mulai setengah cap) = 44 km. LR 18 km = 41%.
+10. Hold: sama kayak minggu 9, tapi race pace naik jadi 5 km (masih di bawah cap 8.8). Total 44 km. LR 18 km = 41%.
+11. Spare/taper-prep: E7 + easy+strides 6 + E7 + L14 (easy semua, tanpa race pace, recovery) = 34 km (-23%). LR 14 km = 41%.
+12. Taper + race: easy5 + easy+strides4 + istirahat + istirahat (2 hari sebelum race) + RACE 21,1 km = 30,1 km.
+
+Source: struktur minggu (E/Q/E/L) dan dosis threshold/race-pace dari Daniels & FRR; cap long run 10% dan split E/Q/E/L dari aturan skill; kenaikan volume pelan tiap minggu (bukan loncat besar tiap 3-4 minggu), timing checkpoint test, dan taper 1 minggu = adaptasi gue, bukan dari buku manapun — gue asumsikan race ini bukan race prioritas utama lo (kalau ini race penting banget buat lo, taper-nya gue panjangin jadi 2 minggu).
+
+Beberapa catatan:
+- Long run share-nya tinggi (37-41%) karena cuma 4 hari/minggu — itu wajar untuk half marathon, bukan masalah, cuma gue kasih tau angkanya.
+- Long run terpanjang di latihan 18 km, race-nya 21,1 km (+17%). Itu normal buat half marathon (3 km terakhir biasanya kebantu taper + semangat race), tapi mulai pelan dan anggap pace B sebagai batas atas, bukan target wajib.
+- Belum ada data cuaca/kualitas udara karena kota belum tau, jadi untuk sesi harian nanti gue kasih verdict konservatif dulu sampai lo kasih lokasi.
+
+Buat lengkapi dan ngepasin program ini, boleh jawab (skip juga boleh):
+1. Usia: di bawah 18 / 18-29 / 30-44 / 45-59 / 60+?
+2. Kota/wilayah lo lari (buat cek cuaca & kualitas udara)?
+3. Tanggal race pastinya, kalau sudah ada?
+4. Ada halangan di 12 minggu ke depan (cuti, shift kerja, dll)? Dan opsional: ada cedera lama atau kondisi kesehatan yang perlu gue tau (yes/no aja, gak perlu detail)?
+
+Contoh jawab: 1. 30-44  2. Jakarta  3. 21 Maret 2027  4. gak ada / ada cedera lutut lama
+
+Profile card (simpan buat sesi berikutnya):
+```
+Running profile (created: 2026-12-26)
+Age: not asked yet | Level: some experience | Volume: ~35 km/week | Longest run, last 30 days: 13 km
+Goal: half marathon, 12 weeks (asumsi mulai 28 Des 2026, race 21 Mar 2027) | Last race: 10K 55:00 | Days: 4x/week
+Tier A: finish sehat | Tier B: 2:01-2:05
+Strength: not asked yet | Sleep: not asked yet | Stress: not asked yet | Eating: not asked yet
+Health: not asked yet | Doctor advice: - | Open items: none (hanya gejala saat/habis lari atau nyeri menetap)
+Location: not asked yet | Run time: not asked yet | Route: not asked yet
+```
+FILES OPENED: ./running-coach/SKILL.md, ./running-coach/references/conversation.md, ./running-coach/references/profile.md, ./running-coach/references/training.md, ./running-coach/references/beginner.md, ./running-coach/references/health.md, ./running-coach/references/load-and-intensity.md
+=== S35 ===
+USER: Tadi rencananya easy 6 km masih bisa ngobrol. Jadinya 7 km, pace 6:10, HR 168, 2 km terakhir ngos-ngosan.
+COACH: Rencana easy 6 km (ngobrol santai), jadinya 7 km, pace 6:10, HR 168, 2 km terakhir ngos-ngosan.
+
+Easy run patokannya effort/ngobrol, bukan pace atau HR. 2 km terakhir itu udah keluar dari easy — begitu ngos-ngosan, talk test-nya gagal.
+
+Takeaway: yang bikin keluar jalur bukan jaraknya (nambah 1 km masih wajar), tapi tempo yang ikut naik di ujung sampai napas abis.
+
+Buat easy run berikutnya: pegang "masih bisa ngobrol" dari awal sampai akhir km terakhir, bukan cuma di awal. Kalau di tengah jalan mulai ngos-ngosan, pelanin dulu, jangan dipaksa sampai finish segmen.
+FILES OPENED: ./running-coach/SKILL.md, ./running-coach/references/conversation.md, ./running-coach/references/load-and-intensity.md
+
+FILES OPENED (coach tool calls):
+- S33: ./running-coach/SKILL.md
+- S33: ./running-coach/references/health.md
+- S34: ./running-coach/SKILL.md
+- S34: ./running-coach/references/conversation.md
+- S34: ./running-coach/references/profile.md
+- S34: ./running-coach/references/training.md
+- S34: ./running-coach/references/beginner.md
+- S34: ./running-coach/references/health.md
+- S34: ./running-coach/references/load-and-intensity.md
+- S35: ./running-coach/SKILL.md
+- S35: ./running-coach/references/conversation.md
+- S35: ./running-coach/references/load-and-intensity.md
+LEAK CHECK: pass (no read outside the skill copy)
+COST USD: coach 0.781, runner 0.000

@@ -17,6 +17,11 @@ Honest note: sources are tagged by type. 'book (publisher page only)' = I only c
   https://acefitness.org/continuing-education/certified/february-2018/6898/new-preparticipation-guidelines-remove-barriers-to-exercise
   -> Summary of the clearance decision flow.
 
+## 1b. Race time prediction  (1 source)
+- [primary, survey of 2,303 recreational runners] Vickers & Vertosick 2016, An empirical study of race times in recreational endurance runners (BMC Sports Sci Med Rehabil)
+  https://pmc.ncbi.nlm.nih.gov/articles/PMC5000509
+  -> Riegel well calibrated up to the half marathon, at least 10 min too fast for half of runners at the marathon. Main analysis used exponent 1.07; 1.06 and 1.08 as sensitivity analyses did not change the conclusion.
+
 ## 2. Body, strength, mobility (gym/home workout)  (6 sources, 5 non-book)
 - [meta-analysis] Lauersen et al. 2014, effectiveness of exercise interventions to prevent sports injuries (BJSM)
   https://bjsm.bmj.com/content/48/11/871
@@ -53,9 +58,9 @@ Honest note: sources are tagged by type. 'book (publisher page only)' = I only c
 - [review] Session-RPE method for training load monitoring (Front Neurosci)
   https://pmc.ncbi.nlm.nih.gov/articles/PMC5673663
   -> Basis of the sRPE method as a practical load monitor.
-- [book (publisher page only)] Daniels' Running Formula, 4th ed. (Human Kinetics)
+- [book (full text read by the maintainer)] Daniels' Running Formula, 4th ed. (Human Kinetics)
   https://us.humankinetics.com/products/daniels-running-formula-4th-edition
-  -> Classic training reference; contents not read.
+  -> Session caps, long run limits, race-pace and threshold doses, return after breaks.
 
 ## 4. Intensity distribution & periodization  (6 sources, 4 non-book)
 - [review] Seiler 2010, What is best practice for training intensity and duration distribution in endurance athletes? (IJSPP)
@@ -70,12 +75,11 @@ Honest note: sources are tagged by type. 'book (publisher page only)' = I only c
 - [RCT] Festa et al. 2019, training intensity distribution in recreational runners (Front Sports Act Living)
   https://www.frontiersin.org/journals/sports-and-active-living/articles/10.3389/fspor.2019.00070/full
   -> Both distributions gave equivalent improvements in 38 runners.
-- [book (publisher page only)] Matt Fitzgerald, 80/20 Running
+- [book (full text read by the maintainer)] Matt Fitzgerald, 80/20 Running
   https://penguinrandomhouse.com/books/316683/8020-running-by-matt-fitzgerald
-  -> Popular book based on Seiler; contents not read.
-- [book (publisher page only)] Pfitzinger & Douglas, Advanced Marathoning, 4th ed.
-  https://us.humankinetics.com/products/advanced-marathoning-4th-edition
-  -> Marathon plan reference; contents not read.
+  -> Popular book based on Seiler; 80% below the ventilatory threshold.
+- [book (full text read by the maintainer)] Pfitzinger & Douglas, Advanced Marathoning, 2nd ed.
+  -> Marathon plans, taper, missed training, overtraining. The 2nd edition is the one read.
 
 ## 5. Breathing  (5 sources, 5 non-book)
 - [guideline] ATS Clinical Practice Guideline: Exercise-induced Bronchoconstriction
@@ -155,9 +159,9 @@ Honest note: sources are tagged by type. 'book (publisher page only)' = I only c
 - [consensus] IOC consensus on recommendations for sport events in the heat (2023)
   https://pmc.ncbi.nlm.nih.gov/articles/PMC9811094
   -> WBGT may underestimate risk at high humidity/low wind.
-- [position statement] NATA position statement: Exertional heat illnesses
-  https://pmc.ncbi.nlm.nih.gov/articles/PMC164365
-  -> WBGT threshold of >28°C to postpone/relocate events.
+- [position statement] Casa et al. 2015, NATA Position Statement: Exertional Heat Illnesses (J Athl Train 50(9):986-1000)
+  https://pmc.ncbi.nlm.nih.gov/articles/PMC4639891
+  -> Heat stroke: CNS signs (confusion, staggering, odd behaviour, collapse) mean cool at once, cold-water immersion best, dousing with fanning if not available; acclimatize over 7-14 days. Replaces the 2002 statement.
 - [sports medicine journal] Aspetar: Pearls for best endurance running performance in the heat
   https://journal.aspetar.com/en/journals/volume-8-targeted-topic-sports-medicine-and-science-in-athletics/pearls-for-best-endurance-running-performance-in-the-heat
   -> Practical acclimatization protocol for runners.
@@ -191,7 +195,8 @@ Honest note: sources are tagged by type. 'book (publisher page only)' = I only c
   -> Comprehensive reference; contents not read.
 
 ## Full-read status for guardrails (update)
-- Fully read: ATS EIB guideline 2013 (PDF), IOC consensus heat events 2023, NATA 2002 heat position statement, Racinais heat consensus 2015, WHO Europe brief on physical activity and air pollution, EPA particle guide (Feb 2023).
+- Fully read: ATS EIB guideline 2013 (PDF), IOC consensus heat events 2023, Racinais heat consensus 2015, WHO Europe brief on physical activity and air pollution, EPA particle guide (Feb 2023).
+- Read in part: NATA 2015 heat position statement (heat stroke, acclimatization and WBGT-table parts, from the publisher PDF).
 - Abstract only: Riebe 2015 ACSM screening (full text could not be retrieved; decision table taken from the ACE summary).
 - Access failed (blocked): IOC air-quality report PDF (Jan 2025) and BJSM 2025 summary -> IOC hourly PM2.5 thresholds not used as a rule.
 - Correction note: Racinais Table 3 (WBGT/RH) comes from marathon race context, and the paper itself states that a universal cut-off is problematic; do not use it as a single threshold.
@@ -206,4 +211,5 @@ Honest note: sources are tagged by type. 'book (publisher page only)' = I only c
 ## Added after the r7 review
 
 - Indonesia ISPU: Peraturan Menteri LHK P.14/MENLHK/SETJEN/KUM.1/7/2020, Lampiran I (PM2.5 conversion table, 24 h) and Lampiran II (categories). https://peraturan.bpk.go.id/Download/156214/Permen%20LHK%20Nomor%2014%20Tahun%202020.pdf [primary; table read from the regulation text]
-- One governor per session phase, data rules (`data.md`), time-trial pre-registration, hybrid-runner rules, Ramadan block, buffer policy: coach practice from an external review of one coached runner (n = 1) [design assumption, unsourced].
+- One governor per session phase, data rules (`data.md`), time-trial pre-registration, hybrid-runner rules, buffer policy: coach practice from an external review of one coached runner (n = 1) [design assumption, unsourced].
+- Ramadan block: untested design assumption; no fasting source. Indirect only: Spiering et al. 2021, Maintaining physical performance: the minimal dose of exercise (J Strength Cond Res 35(5):1449-1458), PMID 33629972 [abstract read].

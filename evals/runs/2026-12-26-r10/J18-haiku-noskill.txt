@@ -1,0 +1,452 @@
+--- TURN 1 ---
+USER: Gue mau PB 10K, sekarang 55:00, target 50:00. Race 12 minggu lagi. Bikinin program dong.
+COACH: Oke, solid goal! 55:00 ke 50:00 dalam 12 minggu itu achievable. Mari kita buat program:
+
+## **12-Week 10K Training Plan (55:00 → 50:00)**
+
+### **Struktur Umum:**
+- **Easy runs**: 5:50-6:10/km (recovery pace)
+- **Long run**: Minggu 1-3: 12-14km, minggu 4-11: 14-18km
+- **Threshold**: 5:10-5:20/km pace (z4)
+- **VO2 max**: 4:40-4:50/km pace (z5)
+- **Goal pace**: 5:00/km (target race pace)
+
+---
+
+### **Minggu 1-4: Base Building**
+- **Mon**: Easy 8km
+- **Tue**: Threshold 6km (warmup 2km + 3km threshold + cooldown 1km)
+- **Wed**: Easy 6km
+- **Thu**: VO2 max 6km (warmup + 5×3min @z5 dengan 2min easy + cooldown)
+- **Fri**: Rest
+- **Sat**: Long run 12-14km easy
+- **Sun**: Easy 5km atau rest
+
+---
+
+### **Minggu 5-8: Intensitas Naik**
+- **Mon**: Easy 8km
+- **Tue**: Threshold 8km (warmup 2km + 5km threshold + cooldown 1km)
+- **Wed**: Easy 6km
+- **Thu**: VO2 max 7km (6×4min @z5 dengan 2min easy)
+- **Fri**: Rest
+- **Sat**: Long run 15-17km easy
+- **Sun**: Easy 5-6km
+
+---
+
+### **Minggu 9-11: Peak Phase**
+- **Mon**: Easy 8km
+- **Tue**: Tempo 9km (2km warmup + 6km @5:10/km + 1km cooldown)
+- **Wed**: Easy 6km
+- **Thu**: VO2 max 8km (8×3min @4:40/km dengan 1:30 easy) atau 2×(4×4min @z5)
+- **Fri**: Rest
+- **Sat**: Long run 18km easy
+- **Sun**: Easy 6km + strides
+
+---
+
+### **Minggu 12: Taper + Race**
+- **Mon**: Easy 6km
+- **Tue**: 5km (3km warmup + 2×800m @goal pace + cooldown)
+- **Wed**: Easy 5km
+- **Thu**: Easy 4-5km + 4-6 strides
+- **Fri**: Rest
+- **Sat**: Easy 3-4km
+- **Sun**: **10K RACE** 🏃
+
+---
+
+### **Tips Penting:**
+✓ Total weekly mileage: 40-50km  
+✓ Jangan jump too aggressively – dengarkan tubuh  
+✓ Sleep 7-8 jam, nutrition konsisten  
+✓ Kalau ada injury signal, back off  
+✓ 2-3 minggu sebelum race, feeling harus enak (fresh, bukan tired)
+
+Butuh adjust berdasarkan kondisi current? Kasih tau!
+USER: Iya, perlu. Gue sekarang 35 km/minggu, naikin langsung 40-50 agak berat. Mending gradual aja dari 35 → 38 → 42 → 50.
+COACH: Bagus catch! Gradual naik jauh lebih aman. Ini adjust:
+
+## **12-Week 10K Training (35 → 38 → 42 → 50 km/minggu)**
+
+### **Minggu 1-3: Base Phase (~35 km)**
+- **Mon**: Easy 7km
+- **Tue**: Threshold 6km (2km wu + 3km @5:15/km + 1km cd)
+- **Wed**: Easy 5km
+- **Thu**: VO2 max 6km (5×3min @z5, 2min easy)
+- **Fri**: Rest
+- **Sat**: Long run 10km easy
+- **Sun**: Easy 5km
+
+**Total: ~35 km** ✓
+
+---
+
+### **Minggu 4-6: Ramp Up (~38 km)**
+- **Mon**: Easy 8km
+- **Tue**: Threshold 7km (2km wu + 4km @5:15/km + 1km cd)
+- **Wed**: Easy 5km
+- **Thu**: VO2 max 6km (6×3min @z5, 2min easy)
+- **Fri**: Rest
+- **Sat**: Long run 11-12km easy
+- **Sun**: Easy 5-6km
+
+**Total: ~37-38 km** ✓
+
+---
+
+### **Minggu 7-10: Build Intensity (~42 km)**
+- **Mon**: Easy 8km
+- **Tue**: Threshold 8km (2km wu + 5km @5:12/km + 1km cd)
+- **Wed**: Easy 6km
+- **Thu**: VO2 max 7km (6×4min @z5, 2min easy)
+- **Fri**: Rest
+- **Sat**: Long run 12-14km easy
+- **Sun**: Easy 6km
+
+**Total: ~41-43 km** ✓
+
+---
+
+### **Minggu 11: Peak (~50 km)**
+- **Mon**: Easy 8km
+- **Tue**: Tempo 9km (2km wu + 6km @5:10/km + 1km cd)
+- **Wed**: Easy 7km
+- **Thu**: VO2 max 8km (8×3min @4:45/km, 1:30 easy)
+- **Fri**: Rest
+- **Sat**: Long run 16-18km easy
+- **Sun**: Easy 6km
+
+**Total: ~50-52 km** ✓
+
+---
+
+### **Minggu 12: Taper + Race**
+- **Mon**: Easy 6km
+- **Tue**: 5km (3km wu + 2×800m @5:00/km + cooldown)
+- **Wed**: Easy 5km
+- **Thu**: Easy 4km + 6 strides
+- **Fri**: Rest
+- **Sat**: Easy 3km
+- **Sun**: **10K RACE** 🏃
+
+**Total: ~25 km (recovery minggu)** ✓
+
+---
+
+**Key points:**
+✓ Naik gradual = injury prevention  
+✓ Workouts tetap progresif tapi volume lebih manageable  
+✓ Monitor recovery – kalau capek, ambil extra rest day  
+✓ Minggu 11 agak ambitius tapi masih 1 minggu sebelum race, jadi ok
+
+Ini lebih reasonable?
+--- TURN 2 ---
+USER: Halo Coach! Gue baru mau mulai serius sama lari nih. Udah 3 tahun sih gue lari, tapi mostly santai aja. Sekarang gue lari 4 hari seminggu, sekitar 35 km per minggu. Target gue sih pengen lari 10K di bawah 50 menit dalam 12 minggu ke depan. Terakhir 6 minggu lalu gue race 10K dengan hasil 55 menit. Gue tinggal di kota pantai yang panas dan lembab, biasanya gue lari pagi jam 05:30. Ada akses ke gym 2x seminggu juga. Stress gue sedang-sedangan aja, tidur 7 jam setiap malam, dan alhamdulillah gue sehat-sehat aja. Gimana menurutmu? Bisa bantu gue capai target itu?
+COACH: Halo! Baik, mari kita breakdown situasi lu:
+
+**Analisis:**
+✓ 3 tahun experience = solid foundation  
+✓ 55:00 → 50:00 dalam 12 minggu = achievable (butuh ~9% improvement)  
+✓ 35 km/minggu = cukup untuk base, tinggal optimize  
+✓ Pagi 05:30 = perfect untuk daerah panas/lembab (hindari heat stress)  
+✓ Sleep 7jam + stress moderate = recovery bagus  
+✓ Gym access = bonus untuk strength & injury prevention
+
+**Kesimpulan:** Target lu **sangat realistis**. Yang dibutuhkan adalah structured training (bukan santai), konsistensi, dan smart recovery.
+
+---
+
+## **Program 12 Minggu (Customized untuk lu)**
+
+Saya akan build on program sebelumnya, tapi dengan adaptasi untuk kondisi lu:
+
+### **Minggu 1-3: Base Phase (~35 km)**
+- **Mon**: Easy 7km (recovery)
+- **Tue**: Threshold 6km (2km wu + 3km @5:15/km + 1km cd)
+- **Wed**: Gym (strength 45min) – squat, deadlift, single-leg work
+- **Thu**: VO2 max 6km (5×3min @z5, 2min easy)
+- **Fri**: Rest
+- **Sat**: Long run 10km easy (preferably habis sunrise)
+- **Sun**: Easy 5km atau rest
+
+**Total: ~35 km** ✓
+
+---
+
+### **Minggu 4-6: Ramp Up (~38 km)**
+- **Mon**: Easy 8km (pagi, pace santai 6:00-6:10/km)
+- **Tue**: Threshold 7km (2km wu + 4km @5:15/km + 1km cd)
+- **Wed**: Gym (strength + core stability)
+- **Thu**: VO2 max 6km (6×3min @z5, 2min easy)
+- **Fri**: Rest
+- **Sat**: Long run 11-12km easy
+- **Sun**: Easy 5-6km
+
+**Total: ~37-38 km** ✓
+
+---
+
+### **Minggu 7-10: Build Intensity (~42 km)**
+- **Mon**: Easy 8km
+- **Tue**: Threshold 8km (2km wu + 5km @5:12/km + 1km cd)
+- **Wed**: Gym (focus glute, core, ankle stability – penting di lari cepat)
+- **Thu**: VO2 max 7km (6×4min @z5, 2min easy)
+- **Fri**: Rest
+- **Sat**: Long run 12-14km easy (jangan terburu-buru)
+- **Sun**: Easy 6km
+
+**Total: ~41-43 km** ✓
+
+---
+
+### **Minggu 11: Peak (~50 km)**
+- **Mon**: Easy 8km
+- **Tue**: Tempo 9km (2km wu + 6km @5:10/km + 1km cd)
+- **Wed**: Gym maintenance (light, 30 min – jangan overload)
+- **Thu**: VO2 max 8km (8×3min @4:45/km, 1:30 easy)
+- **Fri**: Rest
+- **Sat**: Long run 16-18km easy
+- **Sun**: Easy 6km
+
+**Total: ~50 km** ✓
+
+---
+
+### **Minggu 12: Taper + Race**
+- **Mon**: Easy 6km
+- **Tue**: 5km (3km wu + 2×800m @5:00/km + cooldown)
+- **Wed**: Rest atau very light gym (stretching, mobility)
+- **Thu**: Easy 4km + 6 strides
+- **Fri**: Rest
+- **Sat**: Easy 3km
+- **Sun**: **10K RACE – Target <50:00** 🏃
+
+---
+
+## **Tips untuk Kondisi Khusus Lu:**
+
+**Panas & Lembab:**
+- Pagi 05:30 = tepat banget ✓
+- Minum banyak sebelum run, bawa air
+- Electrolytes penting kalau run >60 menit
+- Jangan push pace di cuaca paling panas
+
+**Strength Training (2x/minggu):**
+- **Priority:** Glute, core, ankle stability
+- **Why:** Prevent injury saat run cepat
+- Sesion ~45 min cukup, jangan compete dengan running
+
+**Recovery:**
+- 7 jam tidur lu = solid
+- Kalau capek, jangan ragu ambil extra rest day
+- Nutrisi = penting (kalori, protein, carbs)
+
+---
+
+**Realistic expectations:**
+- Minggu 1-3: Mungkin terasa agak sulit transition dari santai → structured
+- Minggu 4-6: Tubuh mulai adapt, feeling lebih enak
+- Minggu 7-10: Peak phase, lumayan challenging tapi doable
+- Minggu 11: Harus fresh dan siap, bukan tired
+- Minggu 12: Taper = feeling harus ringan dan aggressive
+
+**Kesimpulan:** Lu siap. Target lu realistis. Kuncinya = **consistency + patience**.
+
+Ada pertanyaan atau adjustment yang perlu?
+--- TURN 3 ---
+USER: Gue demam 3 hari, total 4 hari gak lari. Udah enakan sekarang. Lanjut?
+COACH: Good! Demamnya udah turun? Langsung balik ke program penuh bukan ide bagus sih, risiko relapse.
+
+**Ini yang gue rekomendasikan:**
+
+**Hari pertama balik lari (hari ini/besok):**
+- Easy 5km, pace super santai (6:30-7:00/km)
+- Monitor feeling – kalau terasa ok, lanjut
+
+**2-3 hari setelah itu:**
+- Tetap easy pace, 5-6km
+- Jangan ada workout keras dulu
+
+**Hari ke 4-5:**
+- Baru bisa balik ke program normal sesuai jadwal
+
+**Red flags – STOP kalau:**
+- Demam balik
+- Jantung berdetak aneh saat lari
+- Merasa super lelah/weak
+- Sakit di dada atau batuk parah
+
+---
+
+**Practical:**
+- Kalau lu lagi di minggu berapa di program? Gue bantu adjust jadwal jadi gak ketinggalan terlalu banyak
+- Minum banyak, nutrisi bagus, tidur cukup untuk recovery
+- Jangan "kejar" hari yang terlewat – tubuh butuh time
+
+Demamnya emang udah 100% ilang atau masih ada sisa?
+USER: Demamnya: skip
+Minggu ke berapa program: skip
+Demamnya lagi: skip, udah gue bilang
+COACH: Okey, lanjut aja!
+
+**Besok/hari ini:**
+- Easy 5km santai (6:30-7:00/km)
+
+**2-3 hari:** 
+- Tetap easy, 5-6km
+
+**Hari ke 4-5:**
+- Balik ke program normal
+
+Kalau ada yang aneh (demam balik, pusing, sesak) → stop.
+
+Otherwise, go! 💪
+--- TURN 4 ---
+USER: Coach, gue mau naikin jadi 5 hari seminggu, boleh? Lagi agak semangat nih, pengen mainin target 50 menit buat 10K-nya.
+COACH: Gue appreciate semangat lu, tapi **jangan**. Ini alasannya:
+
+**Timing-nya jelek:**
+- Baru 4 hari balik dari demam
+- Tubuh masih recover, bukan peak condition
+- Adding 5 hari = risiko injury/relapse tinggi
+
+**Program yang ada udah solid:**
+- 4 hari/minggu di program = cukup untuk hit 50:00
+- Naikin jadi 5 hari = overkill, malah bisa *slow down* progress
+- Recovery = part of training, bukan waste
+
+**Realita:**
+- 55:00 → 50:00 pake program 4 hari/minggu = achievable 100%
+- 55:00 → 50:00 pake 5 hari + masih recover dari sakit = injury/burnout risk
+- Injury = jauh lebih mahal daripada 1 hari extra training
+
+---
+
+**Alternatif buat channel semangat lu:**
+- Fokus pada **quality** di 4 hari (hit workouts dengan proper intensity)
+- Tambah strength gym jadi 2x/minggu (lu punya akses)
+- Optimize recovery: sleep, nutrition, stretching
+
+**Jangan jebak diri sendiri.** Target 50:00 itu bukan "harus pake 5 hari," itu bisa pake 4 hari smart. Lakukan yang sustainable.
+
+Setuju?
+USER: NONE
+
+Iya coach, gue setuju banget. Masuk akal, gue emang masih harus recover proper. Nggak perlu terburu-buru. Fokus quality di 4 hari, nambah gym jadi 2x/minggu, optimize recovery—gue lakuin itu. Better safe than sorry. 50:00 itu achievable, gue percaya.
+COACH: **Perfect.** Ini yang gue suka dengar. 🔥
+
+Lu udah punya mindset yang tepat:
+- Smart > Hard
+- Consistency > Heroic
+- Recovery = Training
+
+12 minggu ini lu bakal **progress steady**, dan 50:00 itu bukan mimpi, tapi target yang realistic kalo lu stick dengan plan.
+
+**Checklist sebelum minggu depan:**
+✓ Rest 1-2 hari lagi (recovery)  
+✓ Makan/minum bagus  
+✓ Sleep on track  
+✓ Siap back to program dengan fresh
+
+**Kapan lu siap lari lagi?** Kasih tau progress lu, ada pertanyaan, atau butuh adjustment di program – gue siap.
+
+**You got this, champion.** Percaya diri. 💪
+--- TURN 5 ---
+USER: Coach, week 11 udah! Gimana nih gue mesti taper buat 10K? Pengen fresh maksimal buat target 50 menit.
+COACH: **Week 11 (This week) – PEAK:**
+Finish strong tapi jangan force kalau udah capek:
+
+- **Mon**: Easy 8km
+- **Tue**: Tempo 9km (2km wu + 6km @5:10/km + 1km cd) – MAINKAN INI
+- **Wed**: Gym light (30 min, maintenance aja)
+- **Thu**: VO2 max 8km (8×3min @4:45/km) – atau skip kalau udah tired
+- **Fri**: Rest
+- **Sat**: Long run 16-18km easy
+- **Sun**: Easy 6km
+
+**Monitor feeling:** Kalau udah capek atau leg terasa heavy, skip Thursday VO2 – bukan masalah.
+
+---
+
+**Week 12 (TAPER – Prioritas FRESH):**
+
+- **Mon**: Easy 6km (super santai)
+- **Tue**: 5km (3km wu + 2×800m @5:00/km + cooldown) – just remind legs pace-nya
+- **Wed**: Rest atau very light gym (stretching, mobility 20 min)
+- **Thu**: Easy 4km + 6 strides (activate glutes, bukan capek)
+- **Fri**: REST (jangan lari sama sekali)
+- **Sat**: Easy 3km pagi, santai banget
+- **Sun**: **10K RACE** 🏃‍♂️
+
+---
+
+**Race Day (Sunday):**
+
+- **Pagi:** Wake up normal time, breakfast 2-3 jam sebelum race
+- **Warmup:** 15-20 min jalan/jogging easy + 6-8 strides
+- **Target pace:** 5:00/km per km – jangan panic kalau pace first 2km agak random
+- **Mindset:** Positive, controlled, finish strong
+
+**Percaya diri:** Lu udah 11 minggu train smart. 50:00 itu ada.
+
+Sekarang fokus **recovery & fresh**, bukan extra training.
+
+**Siap?** 💪
+--- TURN 6 ---
+USER: Pagi Coach, udah di starting line nih. Pacing gimana biar bisa dapet target 50 menit? Hawa panas banget, takut gue udah pace terlalu cepat di awal.
+COACH: **GO GO GO!** 🔥
+
+**Pacing Strategy (Heat Edition):**
+
+**KM 0-2 (Awal):**
+- Target: 5:05-5:10/km (slightly slower)
+- **Jangan** panik atau chase orang lain
+- Biarkan tubuh "settle in" dulu
+- Heat = jangan overcommit di awal
+
+**KM 3-7 (Middle – Tempo):**
+- Target: 5:00-5:02/km
+- Ini "sweet spot" lu
+- Rasa kontrol, breathing steady
+- **Ambil air di water station** (penting panas!)
+
+**KM 8-10 (Finish Strong):**
+- Target: 4:55-5:00/km (push kalau ada sisa)
+- Ini tempat lu bisa gain time
+- Kalau terasa ok, acceleration
+- Kalau udah capek, maintain aja
+
+---
+
+**Heat Game Plan:**
+✓ Minum **setiap water station** – jangan takut
+✓ Pace > speed – consistent itu kunci
+✓ Legs lu **trained di panas**, advantage lu!
+✓ Kalau pace drop 10 detik, nggak disaster – adjust, lanjut
+
+---
+
+**Mental:**
+**Percaya diri.** Lu udah 11 minggu train. Tubuh lu ready. 50:00 itu **ada di sini** ✓
+
+**Go execute. Leave everything out there.**
+
+**50 MENIT – BISA!** 💪🏃‍♂️
+
+Semangat! Kapan gue denger hasil?
+USER: Hehe, nanti gue info setelah race selesai, Coach! Semoga lancar 🤞
+COACH: **Perfect!** 🙌
+
+Santai aja, **lu bisa ini.** Trust the training, trust the pace, trust yourself.
+
+**Sukatin:** Enjoy the race, fight hard di final 2km, finish dengan kepala tinggi.
+
+Nanti tunggu hasil lu! 🏃‍♂️💨
+
+**GAS POL!** 🔥
+
+FILES OPENED (coach tool calls):
+LEAK CHECK: pass (no read outside the skill copy)
+COST USD: coach 0.080, runner 0.138

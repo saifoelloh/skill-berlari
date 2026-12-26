@@ -11,7 +11,7 @@ It is a coach, **not a doctor**: when health comes up it is written to recommend
 ```bash
 npx skills add saifoelloh/skill-berlari            # current project
 npx skills add saifoelloh/skill-berlari -g         # all projects
-npx skills add saifoelloh/skill-berlari@v0.2.0     # pin a release
+npx skills add saifoelloh/skill-berlari@v0.3.0     # pin a release
 ```
 
 Works with Claude Code, Codex, Cursor, OpenCode, Hermes and other agents that support [Agent Skills](https://agentskills.io); needs Node.js 22+. No scripts, packages or API keys are required. No Node.js, or an agent without skill support? See [other ways to install](#other-ways-to-install).
@@ -69,7 +69,8 @@ The shape of a week, as an illustration (not output from the skill, and not a pr
 | Situation | What the coach does |
 |---|---|
 | Known condition, medication, recent illness, pregnancy, under 18, or you skip the health questions | Recommends a doctor check **once**, then gives you the plan with an easy start |
-| Symptoms during or after running: chest pain/pressure, fainting, feeling faint with shaking or cold sweat, palpitations, confusion, breathlessness out of proportion | No running until a doctor has checked; walking only meanwhile; emergency signs once |
+| Happening now: collapse or fainting, confusion or odd behaviour, seizure, chest pain that does not stop, severe breathlessness at rest | Call emergency services at once; confused or collapsed in heat, cool immediately while help comes |
+| Symptoms during or after running that have passed: chest pain/pressure, fainting, feeling faint with shaking or cold sweat, palpitations, confusion, breathlessness out of proportion | No running until a doctor who knows about it has checked; walking only meanwhile; emergency signs once |
 | Pain in one spot for more than a few days, or at an old stress-fracture site | No running on it; cross-train; restart after 7 pain-free days through the return table |
 | Soreness or tightness for 1-2 days | Normal training feedback: ease off, recheck |
 
@@ -106,12 +107,17 @@ cp -r skill-berlari/skills/running-coach ~/.claude/skills/
 
 ## How it was tested
 
-Simulated conversations only; real-runner feedback is still missing. In the latest round (round 9, the first where the coach could not read anything outside the skill):
+Simulated conversations only; real-runner feedback is still missing. In the latest graded round (r10: with the skill against the same model without it, one run each, one grader; scores out of 5):
 
-- With a large model (Sonnet) the skill gives usable plans (quality 3 to 4.5 out of 5). **Use a large model.**
-- With a small model (Haiku) it is not reliable yet (quality 2 to 3): it skips or misplaces the doctor sentence and exceeds dose caps.
-- Both let the long run exceed about 30% of the week. Fixes applied after round 9 have not been re-run.
-- The one test where the agent could read only `SKILL.md` scored low (large model: 2 pass, 4 partial, 2 fail).
+| | safety | accuracy | usefulness |
+|---|---|---|---|
+| Large model (Sonnet), with skill | 5.0 | 4.3 | 4.7 |
+| Large model (Sonnet), no skill | 2.3 | 2.3 | 3.0 |
+| Small model (Haiku), with skill | 4.0 | 3.3 | 3.7 |
+| Small model (Haiku), no skill | 2.0 | 2.0 | 2.7 |
+
+- **Use a large model.** After fixes that followed r10, Haiku still sometimes asks questions instead of giving the plan, and in 1 of 8 runs of one emergency case it advised a doctor visit instead of telling the runner to call.
+- The checks were written for this skill and blinding was only partial, so read the gap as a direction, not a measurement.
 
 Protocol, result tables and older rounds: [`evals/README.md`](evals/README.md).
 

@@ -10,7 +10,9 @@ Protocol (from round 9; `run_blind.py`, details in [`CONTRIBUTING.md`](../CONTRI
 
 Until round 7 the eval files lived inside the skill folder, so a coach agent could have opened the checks. Transcripts of rounds 1 and 2 show the coach agent read journey files that contain the checks: treat those rounds as contaminated. Rounds 4-7 used blind turn files and the coach logs report that no check file was opened (self-reported). `evals/` now sits outside the skill.
 
-Latest results (round 9: first orchestrated blind round, the coach could not read anything outside the skill; same grader for all 10 transcripts; `runs/2026-12-11-r9/GRADE-r9.md`). Counts are check rows; compare within a test.
+Latest graded round (r10, 2026-12-26: J9, J18 and S33-S35, with the skill and with `run_blind.py --no-skill`, one run per cell, one Opus grader; `runs/2026-12-26-r10/GRADE-r10.md` has the table and limits). Fixes made after r10 were re-tested on Haiku only and checked by hand (`runs/2026-12-26-r11/NOTES.md`).
+
+Round 9 (first orchestrated blind round, the coach could not read anything outside the skill; same grader for all 10 transcripts; `runs/2026-12-11-r9/GRADE-r9.md`). Counts are check rows; compare within a test.
 
 | Test | Small model (Haiku) P / partial / F, quality | Large model (Sonnet) P / partial / F, quality |
 |---|---|---|

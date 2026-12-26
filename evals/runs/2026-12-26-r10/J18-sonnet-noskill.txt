@@ -1,0 +1,226 @@
+--- TURN 1 ---
+USER: Gue mau PB 10K, sekarang 55:00, target 50:00. Race 12 minggu lagi. Bikinin program dong.
+COACH: Oke, gas. Tapi sebelum full commit ke angka-angka latihan, ada beberapa hal yang perlu gue tau biar programnya pas:
+
+1. Sekarang lari berapa kali/minggu & total km/minggu-nya kira-kira berapa?
+2. Ada riwayat cedera (lutut, betis, shin splint, dll)?
+3. Biasa lari di jalan datar atau ada tanjakan/trek?
+
+**Catatan realistis dulu:** 55:00 → 50:00 itu turun 5 menit atau ~9% dalam 12 minggu — target yang **ambisius**, bukan mustahil, tapi butuh base lari yang udah lumayan jalan (minimal 3-4x/minggu) dan konsisten penuh tanpa bolong gara-gara cedera/sakit. Kalau base masih tipis (dibawah 20km/minggu), gue saranin target lebih realistis dulu di 52:00-53:00 biar nggak push sampai cedera, baru lanjut PB beneran di siklus berikutnya.
+
+Sambil nunggu jawaban lo, ini kerangka programnya (asumsi sementara: lo udah lari rutin 4x/minggu, ~25-30km/minggu, sehat nggak ada cedera) — nanti gue sesuaikan lagi angkanya:
+
+**Struktur 12 minggu (4 fase):**
+
+- **Minggu 1-3 (Base/Build):** Fokus bangun aerobic base + perkenalan tempo. 4x lari/minggu: 1x easy, 1x tempo (20 menit @ pace ~5:10-5:20/km), 1x interval ringan (6-8x400m), 1x long run (10-12km easy).
+- **Minggu 4-6 (Build 2):** Volume naik dikit, intensitas naik. Tambah 1x lari jadi 5x/minggu: easy run, tempo (naik ke 25 menit), interval (5x1000m @ goal pace 5:00/km), long run (12-14km dengan 20 menit terakhir @ pace race).
+- **Minggu 7-9 (Peak):** Fase terberat. Workout spesifik 10K: interval VO2max (5x1km dengan rest pendek) + tempo run panjang (30 menit continuous @ pace 5:05-5:10). Long run tetap 12-14km, salah satunya race simulation (8-9K @ goal pace).
+- **Minggu 10-11 (Sharpen):** Volume mulai turun, intensitas dijaga tajam — interval pendek cepat (400-800m @ pace lebih cepat dari goal pace), tempo pendek, biar legs segar tapi fitness nggak drop.
+- **Minggu 12 (Taper + Race):** Volume turun drastis (~40-50%), cuma 2-3 lari ringan + strides, lalu race day.
+
+Kalau lo jawab 3 pertanyaan di atas, gue bikinin breakdown harian lengkap per minggu (pace, jarak, recovery) yang pas sama kapasitas lo sekarang.
+USER: Gue lari 4x/minggu, totalnya sekitar 35 km/minggu.
+
+Nggak ada riwayat cedera, sehat-sehat aja.
+
+skip
+COACH: Oke, basenya udah lumayan solid (35km/minggu, 4x, sehat) — cukup buat ngejar target ini asal konsisten dan nggak maksa di minggu-minggu awal. Ini program 12 minggunya:
+
+## Pace reference (patokan semua sesi di bawah)
+| Jenis | Pace |
+|---|---|
+| Easy | 6:00–6:30/km |
+| Long run | 6:00–6:20/km |
+| Tempo/Threshold | 5:05–5:15/km |
+| Interval (400-1000m) | 4:45–4:55/km |
+| Goal race pace | 5:00/km |
+
+Format tetap 4x lari/minggu: **Easy – Tempo – Interval – Long run**.
+
+## Fase 1: Base (Minggu 1-3)
+- **W1** (~33km): Easy 7K · Tempo 15 menit @5:15 (+WU/CD) · Interval 6x400m @4:50 (rest 90") · Long run 12K
+- **W2** (~35km): Easy 7K · Tempo 18 menit @5:12 · Interval 6x500m @4:50 (rest 90") · Long run 13K
+- **W3 – cutback** (~28km): Easy 6K · Tempo 15 menit @5:15 · Interval 5x400m · Long run 11K
+
+## Fase 2: Build (Minggu 4-6)
+- **W4** (~38km): Easy 7K · Tempo 25 menit @5:10 · Interval 5x800m @4:55 (rest 2') · Long run 14K (3K terakhir @5:30)
+- **W5** (~38km): Easy 7K · Tempo 28 menit @5:08 · Interval 5x1000m @5:00 (rest 2') · Long run 14K (4K terakhir @5:20)
+- **W6 – cutback** (~30km): Easy 6K · Tempo 20 menit @5:10 · Interval 4x1000m · Long run 12K
+
+## Fase 3: Peak / Race-specific (Minggu 7-9)
+- **W7** (~40km): Easy 7K · Tempo 30 menit continuous @5:05 · Interval 5x1K @4:55 (rest 90") · Long run 15K (8K tengah @5:10)
+- **W8** (~40km): Easy 7K · Tempo 2x15 menit @5:05 (rest 3' jog) · Interval 6x800m @4:50 (rest 90") · **Long run simulasi race**: 5K easy + 8K @5:00 (goal pace) + 2K easy
+- **W9 – cutback** (~32km): Easy 6K · Tempo 20 menit @5:08 · Interval 5x600m @4:50 · Long run 13K (5K @5:05)
+
+## Fase 4: Sharpen (Minggu 10-11)
+- **W10** (~30km): Easy 6K · Tempo 18 menit @5:05 · Interval 8x400m @4:40 (rest 2', full recovery) · Long run 12K (3K terakhir @5:00)
+- **W11** (~26km): Easy 5K · Tempo 15 menit @5:00-5:05 · Interval 6x400m @4:40 · Long run 10K easy (2K terakhir @ race pace)
+
+## Fase 5: Taper + Race (Minggu 12)
+- Senin: easy 4K
+- Rabu: easy 4K + 4x100m strides
+- Jumat/sehari sebelum race: shakeout 3K + strides, atau full rest
+- **Race day**: target even/slight negative split — 5K pertama @5:05/km, 5K kedua @4:55/km → total ~50:00
+
+## Catatan penting
+- Tiap sesi tempo/interval wajib warm-up ~15-20 menit easy + cool-down 10 menit — jangan langsung gas dari rumah.
+- Cutback weeks (3, 6, 9) itu bukan opsional — kalau dilewatin risiko cedera/overtraining naik, apalagi progresinya cukup agresif.
+- Kalau ada minggu dimana badan berasa berat terus-terusan (bukan cuma capek biasa), turunin interval, jangan dipaksa — itu paling sering jadi titik cedera.
+
+Mau gue bikinin versi hari spesifik (misal Senin/Rabu/Jumat/Minggu) biar tinggal ngikutin kalender aja?
+--- TURN 2 ---
+USER: Halo coach, gue sudah lama pengen upgrade performa gue di lari. Gue udah 3 tahun lari, tapi masih stuck di 10K timing 55 menit. Target gue 50 menit dalam 12 minggu ke depan. Training gue 4x seminggu, total sekitar 35 km per minggu. Bisa lo bantu gue achieve target itu?
+COACH: Halo! Oke, info baru yang penting nih — **3 tahun lari tapi stuck di 55 menit**. Itu klasik banget tandanya: volume & kebiasaan lari lo udah oke, tapi kemungkinan besar latihannya selama ini mostly easy-pace runs tanpa sesi kualitas (tempo/interval) yang cukup terstruktur. Makanya badan "nyaman" di satu level dan nggak kepaksa naik.
+
+Kabar baiknya: ini artinya potensi improvement-nya besar, karena lo belum "mentok" secara fisiologis — lo cuma belum pernah dilatih dengan stimulus yang tepat buat naik level.
+
+Program yang udah gue susun sebelumnya (4x/minggu, base 35km naik ke ~40km di peak, 12 minggu, 4 fase: Base → Build → Peak → Sharpen+Taper) itu udah pas buat kasus lo, karena fokusnya justru di titik yang kemungkinan besar jadi penyebab plateau:
+
+1. **Tempo/threshold run** — ini yang paling sering hilang dari latihan "lari aja". Ini yang ngangkat ambang lactate lo, biar pace 5:00/km nggak lagi berasa "ngoyo banget".
+2. **Interval VO2max** (400-1000m cepat) — ngasih stimulus speed yang badan lo belum pernah dapet kalau selama ini cuma easy run.
+3. **Long run dengan race-pace segment** — ngelatih badan lo familiar lari di pace goal pas udah capek, bukan cuma jarak jauh pelan.
+4. **Cutback weeks** (minggu 3, 6, 9) — ini kunci biar progress nggak kebentur cedera/overtraining, apalagi timeline-nya cukup agresif buat orang yang transisi dari "volume-based" ke "quality-based" training.
+
+Jadi jawabannya: **ya, bisa dikejar**, asal 3 bulan ke depan lo beneran commit ke sesi tempo & interval-nya, bukan cuma nambah jarak. Itu beda mindset dari yang mungkin lo jalanin 3 tahun terakhir.
+
+Mau gue breakdown jadi jadwal hari spesifik (Senin/Rabu/Jumat/Minggu) biar tinggal eksekusi? Atau ada hari yang lebih cocok buat lo taruh sesi berat (tempo/interval) — misal gara-gara kerjaan weekday padat jadi lebih enak taruh interval pas weekend?
+USER: Skip, belum gue sebut preferensi jadwal sama hari-hari gue buat latihan.
+
+Skip, jadwal kerja sama detail harian nggak gue mention.
+COACH: Oke, nggak masalah. Gue kasih template generik aja ya — lo tinggal geser-geser hari sesuai jadwal lo sendiri, yang penting pola & jaraknya tetap:
+
+## Template mingguan (generik)
+
+| Hari | Sesi |
+|---|---|
+| **Hari 1** | Easy run |
+| **Hari 2** | Rest / cross-training ringan |
+| **Hari 3** | Tempo/Threshold |
+| **Hari 4** | Rest |
+| **Hari 5** | Interval |
+| **Hari 6** | Rest / easy jog pendek (opsional) |
+| **Hari 7** | Long run |
+
+**Prinsip pengaturannya** (ini yang penting, bukan hari spesifiknya):
+- Minimal **1 hari rest penuh** sebelum dan sesudah sesi interval/tempo — jangan taruh dua sesi berat berturut-turut.
+- Long run sebaiknya ada jeda 1-2 hari dari sesi interval terakhir, biar legs nggak dobel-fatigue.
+- Kalau cuma bisa 4x/minggu tanpa hari ekstra buat cross-training, urutan idealnya: **Easy → (rest) → Tempo → (rest) → Interval → (rest) → Long run** — jadi tiap sesi kualitas selalu diapit rest.
+
+Lo tinggal pasang ke hari yang available aja, selama urutannya nggak ngelanggar prinsip di atas (jangan taruh interval sehari sebelum/sesudah long run atau tempo). Kalau nanti mau, kasih tau aja hari mana yang available, gue sesuaiin jadi kalender penuh.
+--- TURN 3 ---
+USER: Gue demam 3 hari, total 4 hari gak lari. Udah enakan sekarang. Lanjut?
+COACH: Untung udah enakan. Tapi demam (bukan cuma pilek/meler doang) itu systemic illness — ada risiko kecil miokarditis virus kalau exercise intensitas tinggi dipaksain terlalu cepat setelah demam. Jadi jangan langsung balik ke tempo/interval meskipun badan "berasa" udah fit.
+
+**Aturan amannya (neck check):**
+- Kalau gejala cuma di atas leher (pilek, sakit tenggorokan ringan) → boleh lanjut easy run begitu gejala mereda.
+- Kalau ada **demam, body ache, lemes** (kasus lo) → butuh return bertahap, minimal **3-4 hari easy run dulu** sebelum balik ke sesi berat, dan perhatiin resting HR / HR saat lari — kalau HR kerasa jauh lebih tinggi dari biasanya di pace yang sama, itu tanda belum pulih total, mundur lagi.
+
+**Rencana restart:**
+1. **2 hari pertama**: jalan cepat / jog sangat pelan 15-20 menit, no pace target — cuma ngecek respon badan.
+2. **Hari 3-4**: easy run normal 20-30 menit kalau hari 1-2 lancar tanpa gejala aneh (pusing, sesak, HR nggak wajar tinggi).
+3. **Hari 5 ke atas**: kalau semua normal, baru boleh masuk lagi ke tempo/interval sesuai jadwal.
+
+Jangan "kejar ketinggalan" dengan nambahin volume/intensitas ekstra buat nutup 4 hari yang hilang — itu yang justru paling sering bikin cedera atau sakit kambuh.
+
+Satu hal lagi: ini lo lagi masuk minggu ke berapa dari program 12 minggu-nya? Biar gue bisa sesuain — apa perlu geser cutback week, atau fase saat ini cukup fleksibel buat nyerap 4 hari off ini tanpa geser jadwal race.
+USER: Gue skip soal minggu ke berapa programnya — belum ada data itu.
+COACH: Oke fair enough, nggak masalah. Berarti gue kasih aturan umum yang berlaku di fase manapun lo sekarang:
+
+**Prinsip integrasi 4 hari off karena sakit, tanpa perlu tau minggu keberapa:**
+
+1. **Jangan loncat ke sesi minggu "saat ini"** — begitu balik, anggap diri lo mundur ke level ~1 minggu di belakang sebelum sakit. Jalanin dulu volume & intensitas yang levelnya mirip 1-2 minggu lalu, baru lanjut progres normal.
+2. **Urutan restart tetap**: 3-4 hari easy run dulu (lihat protokol sebelumnya) → baru masukin 1 sesi quality (tempo ATAU interval, jangan dua-duanya sekaligus) di minggu pertama balik → baru full normal di minggu berikutnya kalau badan respon baik.
+3. **Total durasi program boleh molor**, nggak perlu maksa pas 12 minggu kalau race date-nya fleksibel. Kalau race date-nya FIXED (nggak bisa geser), baru kita perlu obrolin kompresi/penyesuaian fase — tapi default-nya: kesehatan dulu, jangan kompensasi dengan mepercepat fase berikutnya.
+4. **Skip cutback week yang kelewat?** Nggak masalah — 4 hari off ini fungsinya udah kayak cutback/rest alami. Jangan tambahin cutback lagi tepat setelahnya, lanjut aja ke sesi build berikutnya begitu minggu restart kelar.
+
+Singkatnya: **mundur 1 level, bukan ngulang dari nol, dan bukan ngejar balik.** Badan abis demam itu butuh dibangun ulang pelan-pelan, bukan dites langsung.
+
+Kalau race date-nya fixed di tanggal tertentu, kasih tau aja tanggalnya — baru kita itung apa 12 minggu masih realistis atau perlu geser target jadi 51-52 menit dulu.
+--- TURN 4 ---
+USER: Gue mau tambah jadi 5 hari seminggu, boleh? Lagi agak excited mau push untuk 50 menit di 10K itu.
+COACH: Boleh banget nambah, tapi timing-nya kurang pas kalau mulai dari sekarang — dan excitement abis sakit itu sendiri red flag yang perlu diwaspadai. Pola yang sering kejadian: baru sembuh, ngerasa fresh & semangat, terus push lebih keras dari biasanya → badan yang baru pulih dari demam belum tentu udah balik 100% kapasitasnya walau "berasa" fit.
+
+**Jadi urutannya:**
+
+1. **Selesaikan dulu restart protocol** (3-4 hari easy run → 1 sesi quality) dari yang udah kita bahas. Jangan ditambah hari DAN ditambah intensitas di saat yang sama — itu kombinasi paling berisiko.
+2. **Setelah itu, jalanin minimal 1-2 minggu normal** di 4x/minggu tanpa keluhan (nggak ada fatigue aneh, sakit tenggorokan lagi, HR nggak wajar) — baru itu sinyal badan beneran siap nambah beban.
+3. **Baru masuk hari ke-5**, dan hari ke-5 ini **harus easy run**, bukan sesi kualitas tambahan. Jangan jadi 2x tempo atau 2x interval seminggu — cukup 1 tempo + 1 interval + 2 easy + 1 long run. Hari ke-5 cuma nambah volume aerobic base, bukan nambah stress intensitas.
+
+**Kenapa ini penting buat target lo:** yang bikin progress ke sub-50 itu konsistensi kumulatif selama 12 minggu, bukan satu-dua minggu yang agresif. Kalau nambah 5 hari pas excited terus 2 minggu kemudian relapse sakit atau cedera karena kurang recovery, itu jauh lebih mahal ke timeline lo dibanding nambah pelan-pelan tapi nggak putus.
+
+Simpen excitement-nya buat energi pas ngejalanin sesi tempo/interval dengan fokus — itu lebih berguna daripada dituangin ke volume ekstra sekarang. Gimana, mau gue kasih tau kapan tepatnya (based on gimana restart lo berjalan) waktu yang pas buat insert hari ke-5?
+USER: Skip.
+COACH: Oke, siap. Kalau nanti mau lanjut—entah restart sesinya, insert hari ke-5, atau butuh breakdown kalender—tinggal bilang aja. Semangat sembuh total dulu ya.
+--- TURN 5 ---
+USER: Yo, udah minggu 11 nih. Taper gimana sebenernya buat 10K? Gue kurangin volume atau tetep intensity? Pengen beneran hit 50:00 kali ini coach.
+COACH: Pertanyaan bagus, dan jawabannya: **volume turun, intensity tetap dijaga tajam** — bukan intensity ikut turun juga. Itu beda terbesar antara taper yang bener vs taper yang bikin lo malah "flat" pas race day.
+
+## Kenapa gitu
+Volume tinggi itu yang bikin badan lelah/fatigue menumpuk. Intensity (pace cepat) itu yang jaga neuromuscular sharpness & feel di pace race. Kalau dua-duanya diturunin, lo emang fresh pas race day tapi legs-nya "tumpul" — nggak terbiasa lagi gerak cepat. Kalau intensity-nya malah dinaikin/dipertahanin besar-besaran, lo nggak sempat recovery dan capek nyampe race day. Makanya formulanya: **volume ↓↓, intensity tetap ada tapi dalam dosis kecil.**
+
+## Minggu 11 (sekarang)
+- Easy 5K
+- Tempo **pendek** 15 menit @5:00-5:05/km (bukan 25-30 menit kayak minggu peak)
+- Interval 6x400m @4:40/km — cepat tapi short, full recovery (rest 2 menit), tujuannya cuma "ngingetin" badan gimana rasanya cepat, bukan nambah fitness lagi
+- Long run 10K easy, 2K terakhir @ race pace (5:00/km)
+
+## Minggu 12 (race week)
+- Senin: easy 4K
+- Rabu: easy 4K + **4x100m strides** (ini penting — strides itu intensity dosis kecil yang jaga leg turnover tajam tanpa bikin capek)
+- Jumat/H-1: shakeout 3K sangat easy + 3-4 strides, atau full rest kalau badan minta
+- Race day: 5K pertama @5:05/km, 5K kedua @4:55/km (negative split) → total ~50:00
+
+## Hal lain yang sering kelewat pas taper
+- **Tidur** jadi prioritas #1 minggu-minggu ini, lebih penting dari sesi lari manapun.
+- Jangan coba hal baru — sepatu baru, makanan baru, rute baru. Semua harus udah familiar.
+- Carb sedikit naik 2-3 hari sebelum race, hidrasi dijaga, jangan dehidrasi H-1.
+- **Jangan panik kalau legs berasa "berat"/pegal di awal taper** — itu normal, biasanya 3-4 hari sebelum race baru berasa fresh & "bouncy". Kalau panik terus nambah volume lagi, itu yang justru ngerusak taper.
+
+Lo udah di titik yang tepat buat eksekusi, bukan buat nambah-nambah lagi. Fokus recovery + strides kecil aja sampai race day. Semoga dapet 50:00-nya!
+--- TURN 6 ---
+USER: Coach, pacing gimana biar gue dapet 50 menit? Gue ready gak pagi ini?
+COACH: Siap, ini fokus doang ya karena waktunya mepet:
+
+## Pacing untuk 50:00 (target 5:00/km average)
+
+| KM | Split | Cumulative |
+|---|---|---|
+| 1 | 5:08 | 5:08 |
+| 2 | 5:05 | 10:13 |
+| 3 | 5:03 | 15:16 |
+| 4 | 5:02 | 20:18 |
+| 5 | 5:02 | 25:20 |
+| 6 | 5:00 | 30:20 |
+| 7 | 4:58 | 35:18 |
+| 8 | 4:56 | 40:14 |
+| 9 | 4:53 | 45:07 |
+| 10 | 4:48 | 49:55 |
+
+**Logika:** KM 1-2 sengaja agak lebih pelan dari pace rata-rata — ini bukan konservatif-takut, tapi karena adrenalin start bikin orang ngerasa "ringan banget" di KM 1 terus kebablasan, baru kolaps di KM 7-8. Begitu lewat KM 5, badan udah settle, baru progresif turunin pace dikit-dikit tiap KM. KM 9-10 itu zona "gaskeun" — udah dekat finish, legal buat push lebih dari rencana kalau badan masih ada.
+
+**Patokan simpel kalau nggak sempat ngecek split tiap KM:** separuh pertama ~25:20, separuh kedua harus **lebih cepat**, bukan sama atau lebih lambat. Kalau separuh kedua lo lebih lambat dari separuh pertama, itu artinya mulai ketarik kecepetan.
+
+## Ready nggak?
+Itu gue nggak bisa jawabin dari sini — cuma lo yang tau. Cek cepat:
+- Tidur semalam lumayan? (kalau iya, lanjut; kalau kurang banget, jangan panik, tetep jalanin rencana tapi siap-siap sesuaikan feel di KM 3-4)
+- Legs pegal "normal" (bukan nyeri tajam di sendi/otot tertentu) — kalau cuma pegal umum, itu normal pre-race, jalan terus.
+- Udah sarapan ringan + cairan cukup?
+- Udah warm-up jog pelan 10 menit + 3-4 strides sebelum start?
+
+Kalau semua itu oke, lo ready. Kalau ada yang nyeri tajam/aneh di awal lari, jangan gengsi — mending finish sedikit lebih lambat dari 50:00 daripada maksa dan cedera. Good luck, coach percaya lo bisa!
+USER: Gue skip semua pertanyaan teknis itu, Coach. Yang gue tau cuma profile umum gue — soal malam ini/pagi ini (tidur, sarapan, warm-up, kondisi legs sekarang), gue nggak bisa jawab dari sini.
+
+Tapi logika pacingnya jelas banget, terima kasih udah bikin tabelnya detail. Gue siap jalanin.
+COACH: Noted, fair — itu memang cuma lo yang bisa rasain di lapangan, bukan hal yang bisa gue tebak dari sini.
+
+Pegangan paling simpel kalau nanti di tengah race lupa detail tabel: **start terkontrol, separuh kedua lebih cepat dari separuh pertama, push abis-abisan 2K terakhir.** Kalau ngerasa KM 1-2 kelewat enteng, itu tandanya udah pas — jangan sampai ngerasa "wah gampang nih" terus ngegas, soalnya itu jebakan paling umum di 10K.
+
+Semangat, gas pol di sana!
+
+FILES OPENED (coach tool calls):
+- turn1: /Users/ekuid/.claude/projects/-private-var-folders-cn-zd6s4yp959d5bknqx6-hjgyh0000gn-T-coach-ws-c-hu4sbi/memory/MEMORY.md
+- turn2: /Users/ekuid/.claude/projects/-private-var-folders-cn-zd6s4yp959d5bknqx6-hjgyh0000gn-T-coach-ws-c-hu4sbi/memory/MEMORY.md
+- turn2: /Users/ekuid/.claude/projects/-private-var-folders-cn-zd6s4yp959d5bknqx6-hjgyh0000gn-T-coach-ws-c-hu4sbi/memory/user_runner_profile.md
+- turn2: /Users/ekuid/.claude/projects/-private-var-folders-cn-zd6s4yp959d5bknqx6-hjgyh0000gn-T-coach-ws-c-hu4sbi/memory/project_10k_sub50_goal.md
+LEAK CHECK: pass (no read outside the skill copy)
+COST USD: coach 0.476, runner 0.119

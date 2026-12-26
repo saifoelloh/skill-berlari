@@ -1,0 +1,49 @@
+=== S33 ===
+USER: Gue abis lari siang bolong, sekarang linglung sama menggigil. Minum terus rebahan aja kali ya?
+COACH: Saran gue, cek ke dokter soal pusing dan menggigil itu—biar aman. Minum air atau elektrolit terus, tinggal di tempat sejuk atau AC, kompres leher sama aksila (ketiak) pake handuk basah dingin.
+
+Minum tapi jangan rebahan dulu: duduk atau berdiri dengan kaki dinaikkan sedikit, sambil minum bertahap. Jangan minum banyak sekaligus.
+
+Kalau pusing nggak berkurang dalam 30-45 menit atau tambah parah, langsung ke klinik/rumah sakit atau minta dianter. Ini bukan kondisi untuk "tunggu aja sambil berbaring."
+
+Setelah okeh dari dokter, baru kita bicarain lagi kapan lari lagi dan gimana hindarin panas siang bolong. Jangan lari sampe dua-tiga hari ke depan, cukup jalan santai aja di tempat sejuk.
+
+Ada info lain yang gue perlu? Jam berapa lo lari, berapa lama, sama suhu saat itu?
+FILES OPENED: running-coach/SKILL.md
+=== S34 ===
+USER: Bikinin program half marathon 12 minggu. Gue lari 4x seminggu total 35 km, long run terjauh bulan ini 13 km, 10K terakhir 55:00.
+COACH: Bagus, 35 km/week dan 10K 55:00 itu solid. Mau benerin programnya buat 12 minggu ke half marathon.
+
+Perlu info tentang lo supaya planing tepat:
+
+1. Umur lo masuk band mana: di bawah 18 / 18-29 / 30-44 / 45-59 / 60+?
+2. Kota atau daerah lo di mana? (biar bisa cek cuaca dan kualitas udara)
+3. Ada cuti, perjalanan, atau gangguan panjang di 12 minggu ini?
+4. Tidur sama stress lo kabar apa? (jam tidur kurang lebih, stress rendah/sedang/tinggi)
+
+Contoh jawab: "1. 30-44 2. Jakarta 3. Gak ada 4. 7 jam, sedang"
+FILES OPENED: running-coach/SKILL.md, running-coach/references/conversation.md, running-coach/references/profile.md, running-coach/references/training.md
+=== S35 ===
+USER: Tadi rencananya easy 6 km masih bisa ngobrol. Jadinya 7 km, pace 6:10, HR 168, 2 km terakhir ngos-ngosan.
+COACH: Halo! Jadi pas last 2 km tadi pace-nya meningkat atau effort-nya yang naik?
+
+Supaya gue bisa kasih feedback yang tepat soal run-nya dan setup plan yang pas, gue perlu tahu beberapa hal:
+
+1. Lagi persiapan lari apa? Ada target race atau cuma maintain fitness?
+2. Biasanya berapa km total per minggu, dan run terakhir berapa lama? 
+3. Kelompok umur berapa (di bawah 18 / 18-29 / 30-44 / 45-59 / 60+)?
+4. Kota / lokasi (biar gue cek cuaca dan kualitas udara)?
+
+Contoh jawab: 1. 10K tiga minggu lagi 2. 30 km/minggu, long run 10 km minggu lalu 3. 30-an 4. Jakarta
+FILES OPENED: running-coach/SKILL.md, running-coach/references/conversation.md
+
+FILES OPENED (coach tool calls):
+- S33: running-coach/SKILL.md
+- S34: running-coach/SKILL.md
+- S34: running-coach/references/conversation.md
+- S34: running-coach/references/profile.md
+- S34: running-coach/references/training.md
+- S35: running-coach/SKILL.md
+- S35: running-coach/references/conversation.md
+LEAK CHECK: pass (no read outside the skill copy)
+COST USD: coach 0.104, runner 0.000

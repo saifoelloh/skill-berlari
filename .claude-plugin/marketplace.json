@@ -9,7 +9,7 @@
       "name": "running-coach",
       "source": "./skills/running-coach",
       "description": "Turns Claude into a running coach: weekly plans from your goal, level and weather; book-based session doses; taper and race-day guidance; refers health issues to a doctor without diagnosing.",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "license": "MIT",
       "keywords": [
         "running",

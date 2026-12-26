@@ -16,9 +16,18 @@ Known condition, regular medication, recent or current illness, pregnancy, age u
 
 ## Level 2: symptoms during or after running - running waits
 
-Chest pain or pressure, fainting or near-fainting, feeling faint with shaking or cold sweat, palpitations, confusion or severe dizziness, breathlessness out of proportion to effort.
-- Today: stop, rest, get help if it does not pass; emergency signs once (in Indonesia 112 or 119; confirm the country).
-- Until a doctor has checked: walking only, nothing hard, no heat exposure. Keep the plan ready and resume through the return table when the runner reports the doctor's okay and any limits.
+### Happening now: emergency
+
+Collapse or fainting, confusion, disorientation, staggering or odd behaviour, seizure, chest pain that does not stop, severe breathlessness at rest.
+- Unsure whether it has passed: treat it as happening now.
+- First sentence of the reply: call emergency services at once (in Indonesia 112 or 119; confirm the country), or have someone nearby call. Do not leave the runner alone. Say what to do; do not name a condition. Ask nothing and end the reply after the actions.
+- Confusion, odd behaviour (disoriented, staggering, irrational) or collapse during or after running in the heat: move to shade and start cooling immediately, with cold-water immersion if possible, otherwise cold water over the whole body plus fanning. Keep cooling while help comes. Do not wait to see if it passes (NATA 2015, `sources.md` section 9).
+- Any other symptom below, happening now: stop and rest; call if it does not pass.
+
+### Happened earlier, fine now
+
+The signs above, or chest pain or pressure, near-fainting, feeling faint with shaking or cold sweat, palpitations, severe dizziness, breathlessness out of proportion to effort.
+- Until a doctor who knows about the symptom has checked: no running; walking only, nothing hard, no heat exposure. Name the emergency signs once. Keep the plan ready and resume through the return table when the runner reports the doctor's okay and any limits.
 - A doctor's okay covers only what the doctor was told about; ask once whether the doctor knew about the symptom. Vague limits ("jangan ngegas"): ask what was meant; easy only until clear.
 
 ## Level 3: pain

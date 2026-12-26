@@ -13,7 +13,9 @@
 
 ## Runners who also lift (coach practice; design assumptions until sourced)
 
-- One load step per week across running and gym: raise ONE of run volume, a new run-intensity element, or lower-body/trunk gym load (kg or sets). Upper-body-only steps, bodyweight prehab and one new low-load movement do not count.
+- Per week at most one RUN step (volume or intensity) plus at most one LOWER-BODY lift step (kg or sets); upper body is free in non-lighter weeks. Bodyweight prehab and one new low-load movement do not count.
+- Safety net: if soreness changes the stride, or a quality session is cut because of the legs, the next week has one step in total.
+- No lift stays on "hold" without a reason and a review date.
 - Heavy lower-body work on one day a week only; nothing to failure on compound lifts; no heavy lower work in the 48-72 h before the long run (so never the day before it).
 - Order: in base phases, lift then run on the same day is fine; in harder phases run first, or lift at least 6 h later.
 - Last heavy lower session at least about 10 days before a goal race.

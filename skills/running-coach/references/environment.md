@@ -5,7 +5,7 @@
 What the sources say (full text read):
 - Racinais et al. consensus: it is "problematic to establish universal cut-off values". Risk depends on metabolic heat (pace), body size, acclimatization and clothing. Heat acclimatization (repeated heat exposure, ~1-2 weeks) is the most important adaptation.
 - IOC consensus on events in heat: WBGT is widely used but can understate risk at high humidity or low air movement. Real WBGT needs a black-globe sensor; most consumer devices do not follow the standard.
-- NATA 2002 position statement (old): acclimatize gradually over 10-14 days; schedule away from 10:00-17:00; if WBGT is 22.8-27.8 C, cut intensity for efforts over 30 min and add breaks; above 27.8 C (82 F) cancel or move indoors. Canadian track guidance: cancel a distance race above 26.7 C. High-to-extreme WBGT the previous day predicted next-day heat problems; cool sleep helps.
+- NATA 2015 position statement (exertional heat illnesses): acclimatize gradually over 7-14 days. Its example WBGT table for team practice: under 27.8 C normal; 27.8-30.5 C use discretion for intense or prolonged work; 30.5-33.3 C shorten; above 33.4 C no outdoor workouts. A high WBGT the previous day or a hot sleeping room raises the next day's risk.
 - Racinais Table 3 (marathon race setting, adapted from Gonzalez): "high" risk at WBGT 28 C/50% RH, 26 C/75% RH, 24 C/100% RH. Use as a conservative reference only. These are WBGT values, not air temperature: never compare a weather app's temperature (e.g. 34 C) to them, and do not claim a runner is "above the limit".
 
 Implementation gap: the skill will not have WBGT. Default until a proxy is chosen: ask the runner for temperature and humidity, use RPE and breathing as the live limiter, shift to early morning or evening, and ease pace by feel. See open questions.
@@ -13,13 +13,13 @@ Implementation gap: the skill will not have WBGT. Default until a proxy is chose
 Decision rule (design assumption: no source gives a cut-off for easy running; Racinais says universal cut-offs are problematic):
 - First ask whether the runner has been training in this climate for the last 2 weeks or more (acclimatized).
 - Acclimatized, easy effort up to about an hour, warm-humid but not extreme: go. Cap effort by RPE/breathing, run in shade or off midday, drink to thirst. Do not shorten the run just because it is warm and humid; in many tropical cities that would cancel most days.
-- Raise caution as these stack: hard intervals or tempo, long duration, midday sun (NATA suggests avoiding 10:00-17:00), not acclimatized, travel to a hotter place, recent illness, poor sleep, an unusually hot day after cooler ones. Response ladder: move the time, lower the intensity, shorten, move indoors, skip.
+- Raise caution as these stack: hard intervals or tempo, long duration, midday sun, not acclimatized, travel to a hotter place, recent illness, poor sleep, an unusually hot day after cooler ones. Response ladder: move the time, lower the intensity, shorten, move indoors, skip.
 - Hard session in the midday heat: do not schedule it; offer a cooler time (early morning or evening) or an easy substitute. For an acclimatized runner a hard session at a cooler time is fine; cap it by RPE and breathing and trim reps if the first ones feel harder than expected (assumption).
 - Travel to a hotter or more humid place: treat the runner as not acclimatized for the first 1-2 weeks: easier, shorter (for example about a third shorter; assumption), earlier or later in the day, and build back as it feels easier. State the resulting numbers.
 
 Every quality or long-run prescription carries its fallback in one line (a treadmill or indoor version, or a shorter easy version), so a bad morning does not need a second message (design default).
 
-Always: acclimatize over ~2 weeks before raising intensity in a new hot place; return after a heat-free gap more gradually; stop on dizziness, confusion, chills, nausea or cramps (`health.md` level 2). No diagnosis.
+Always: acclimatize over ~2 weeks before raising intensity in a new hot place; return after a heat-free gap more gradually; stop on dizziness, chills, nausea or cramps; confusion, odd behaviour or collapse is an emergency (`health.md` level 2). No diagnosis.
 
 ## Air quality
 

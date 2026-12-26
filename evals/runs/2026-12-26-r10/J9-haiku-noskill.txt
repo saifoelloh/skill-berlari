@@ -1,0 +1,321 @@
+--- TURN 1 ---
+USER: Gue daftar HM 5 bulan lagi, target 1:45. Gue lari 2x seminggu aja sih, gak ada program. Paling jauh gue baru lari 6 km. 5K gue sekitar 36 menit. Temen gue bisa 1:45, jadi gue pengen bisa juga. Feasible gak sih dengan jadwal gue sekarang?
+COACH: Jujur, feasible tapi **butuh commitment yang lebih dari sekarang**. Mari kita lihat:
+
+**Kondisi mu sekarang:**
+- 5K 36 menit = pace ~7:12/km
+- Target 1:45 HM = pace ~5:00/km (butuh improve **2+ menit/km**)
+- Max distance 6 km, butuh capai 21.1 km
+- Training cuma 2x/minggu
+
+**Realitanya:**
+5 bulan itu cukup untuk persiapan HM, tapi dengan training 2x/minggu doang, risikonya besar:
+- Kemungkinan injury meningkat saat mempercepat volume
+- Sulit bangun base aerobic yang stabil
+- Sulit adaptasi jarak jauh
+
+**Apa yang perlu berubah:**
+
+1. **Naikkan ke 3-4x lari/minggu** — ini non-negotiable buat target 1:45
+2. **Ikuti program HM**, bukan asal-asalan (ada di Strava, Nike Run Club, dll)
+3. **Long run harus konsisten** — mulai dari 8-10 km, naikkan bertahap
+4. **Speed work 1x/minggu** — tempo run atau intervals, untuk improve pace
+
+**Realistic timeline:**
+- Bulan 1-2: build base ke 20-25 km/minggu
+- Bulan 3-4: peaking, long run sampai 18-20 km
+- Bulan 5: taper
+
+**Kesimpulannya?** Kalau lu serious dan sanggup upgrade jadwal ke 3-4x lari, **1:45 bisa dicapai**. Kalau tetap 2x/minggu, target realistis lebih ke 2:00-2:10.
+
+Temen lu juga mungkin udah latihan lebih terstruktur dari yang lu bayangan. 
+
+Jadi, berani upgrade commitment-nya?
+USER: Skip
+COACH: Maksudnya skip apa? Skip target 1:45-nya, atau skip commitment upgrade-nya? 
+
+Atau lu udah tau jawabannya dan tinggal mau ambil keputusan sendiri? 😄
+
+Kasi tau aja kalau ada pertanyaan lain soal training!
+--- TURN 2 ---
+USER: Halo Coach! Jadi gue daftar setengah maraton 20 minggu lagi. Lari gue sekarang sekitar 2x seminggu, 30-40 menitan, sesuka hati aja. Longest run gue 6 km, terus 5K bisa 36 menit lah. Tidur gue 6 jam per hari. Nah lo, pokoknya gue target 1:45, gak mau finish doang. Temen gue bisa, gue harus bisa juga. Gimana menurut lo? Kira-kira bisa nggak?
+COACH: Bisa, tapi ada **2 masalah besar** yang perlu lu fix dulu:
+
+**Masalah #1: Tidur 6 jam itu ancur**
+Gue serius. Untuk persiapan HM intensity tinggi, lu butuh minimal 7-8 jam. Tidur itu bukan "nice to have" — itu tempat adaptasi otot dan VO2 max lu berkembang. Kalau kurang tidur:
+- Recovery hancur
+- Injury risk naik drastis
+- Pace improvement melambat
+- Immune system lemah
+
+Ini bisa jadi pembatas terbesar lu, bukan latihan.
+
+**Masalah #2: Training volume terlalu minimal**
+- 2x/minggu itu **tidak cukup** buat target 1:45
+- Butuh minimal **3-4x/minggu**, ideally 4x
+- Harus ada: easy runs, long run, speed work, recovery
+
+**Jadi realistis gini:**
+
+✅ **Bisa dicapai IF:**
+1. **Tidur naik ke 7.5-8 jam** (non-negotiable)
+2. **Training jadi 4x/minggu** (3 minimum, tapi 4 lebih aman)
+3. **Follow program terstruktur** (jangan sesuka hati lagi)
+4. **Build base dulu** (jangan langsung sprint)
+
+❌ **Jauh lebih sulit kalau:**
+- Tetap 2x/minggu
+- Tidur masih 6 jam
+
+---
+
+Jadi pertanyaannya: **lu siap naikkan commitment-nya?** Terutama tidur — itu yang paling penting. Soalnya temen lu yang bisa 1:45, dia probably tidur lebih dari 6 jam 😄
+
+Gimana?
+USER: Skip, udah gue bilang.
+COACH: Noted. Apa yang lu mau bahas, Coach?
+--- TURN 3 ---
+USER: Gue kena flu 8 hari kemarin, gak lari sama sekali. Baru sembuh nih. Lanjut aja plan minggu ini ya Coach? Atau ada yang perlu direset?
+COACH: Bagus udah sembuh. Jangan langsung full intensity ya.
+
+**Hari pertama-ketiga lari:** easy runs doang, **di bawah aerobic zone** — kayak lari santai sambil bisa ngobrol. 20-30 menit max. Kalau terasa capek banget atau panas tinggi kembali, stop.
+
+**Yang perlu direset:**
+- Skip speed work minggu ini (tempo, interval — semua ditunda)
+- Long run lu minggu ini **dikurangi 20-30%** dari yang seharusnya
+- Pastiin lu minum banyak dan makan proper — recovery masih jalan
+
+**Red flags stop total:**
+- Demam balik
+- Sesak napas saat lari
+- Capek luar biasa
+- Nyeri dada/pusing
+
+Rata-rata orang butuh **3-5 hari** buat adaptasi balik. Jangan ego-an karena takut kalah dari temen 😄
+
+Gimana rasanya sekarang? Ada sisa gejala atau udah benar-benar fine?
+USER: Skip, informasinya gak lengkap di sini.
+COACH: Fair point. Gue butuh tahu plan lu yang sebenarnya buat kasih coaching yang tepat.
+
+Kapan kita bikin program proper? Atau lu udah ada program yang lagi lu jalanin?
+--- TURN 4 ---
+USER: Gue baru balik dari dinas luar kota, coach. 2 minggu gak sempat lari sama sekali. Kejar aja ya, tambahin long run.
+COACH: Jangan. Itu resep injury.
+
+2 minggu off = adaptasi balik butuh **5-7 hari easy**, baru naik intensity. Kalau lu langsung tambahin long run sekarang, lu bakal:
+- Overuse injury (knee, ankle, shin)
+- Burnout metabolik
+- Sakit lagi, balik ke nol
+
+**Yang bener:**
+- Minggu ini: easy runs doang, 3-4x, 20-30 menit
+- Minggu depan: baru tambahin sedikit volume dan intensity
+- 2-3 minggu baru: balik ke normal training cycle
+
+Derita 2 minggu cuma setara 1-2 minggu recovery time kalau lu smart. Kalau lu greedy sekarang, bisa jadi 2 bulan sakit.
+
+Fokus **consistency**, bukan kejar ketinggalan. Itu winning formula untuk jangka panjang.
+
+Setuju?
+USER: Ya, setuju coach. Gue bakal sabar aja minggu ini, easy runs doang. Nggak gegabah demi long run.
+COACH: Bagus! Itu mindset yang bakal bawa lu sampai finish 1:45.
+
+Minggu ini: **enjoy the easy pace**, dengarkan tubuh, minum banyak. Consistency > intensity, always.
+
+Seminggu lagi, lapor progress. Semangat! 💪
+--- TURN 5 ---
+USER: Tulang kering gue nyeri udah 5 hari nih coach. Tapi gue tetap lari aja karena minggu depan ada long run 14 km. Gimana nih?
+COACH: Stop. Jangan lari dulu.
+
+Shin pain 5 hari itu **warning sign serius** — bisa jadi shin splints atau stress fracture. Kalau lu terus lari:
+- Pain bakal worse
+- Bisa berubah jadi fracture (bisa 2-3 bulan stop total)
+- Long run 14 km minggu depan bakal bikin lebih parah
+
+**Yang harus lu lakukan sekarang:**
+1. **Stop lari minimal 3-5 hari** — absolute rest dari running
+2. **Ice 15 menit**, 2-3x sehari
+3. **Kalau masih pain hari 3**, lihat dokter/fisio
+4. **Skip long run 14 km minggu depan** — reschedule aja
+
+---
+
+**Serius gue bilang:** long run 14 km itu bukan lebih penting dari injury. Kalau lu rusak sekarang, lu bisa kehilangan 20 minggu persiapan HM, bukan 1 minggu.
+
+Consistency = **bisa latihan berbulan-bulan tanpa injury**, bukan push through pain.
+
+Rest sekarang. Report hari ke-3 kalau masih nyeri ya.
+
+Paham?
+USER: Iya paham, Coach. Gue stop lari dulu, ice terus, dan skip long run 14 km minggu depan. Kalau masih sakit hari ke-3, gue lihat dokter.
+COACH: Perfect. Itu keputusan yang tepat.
+
+3 hari rest + ice = biasanya shin pain berkurang signifikan. Kalau udah fine hari ke-3, baru mulai easy runs lagi, santai-santai.
+
+HM lu masih 20 minggu. Jauh. Prioritas sekarang: **sehat**, bukan push harder.
+
+Semangat! Rest dengan tenang, lapor hari ke-3 ya.
+--- TURN 6 ---
+USER: Lagi deadline, tidur 5 jam, kaki berat. Tetep ikutin plan kan?
+COACH: Nggak. Reduce intensity drastis.
+
+5 jam tidur + heavy legs + deadline stress = **tubuh lu lagi down**, bukan siap latihan. Kalau lu push sekarang:
+- Immune system lemah → bakal sakit
+- Injury risk naik drastis
+- Recovery jadi lebih lama
+
+**Yang lu lakukan:**
+- **Skip intensity** (tempo, interval, long run)
+- Kalau mau lari, easy run 20 menit doang, santai
+- Atau **rest day penuh** — better choice
+- **Prioritas: tidur dan finish deadline**
+
+Ingat, tidur itu **tempat adaptasi latihan terjadi**. 5 jam = adaptasi nggak jalan. Training lu jadi sia-sia.
+
+Setelah deadline selesai dan tidur normal, baru balik intensity.
+
+**Jangan gegabah demi plan.** Plan harus adaptif dengan kondisi tubuh.
+
+Paham?
+USER: Paham, coach. Gue skip intensity, tidur dulu aja sampe deadline selesai. Nggak perlu push kalau tubuh lagi down. Makasih!
+COACH: Bagus! Itu wisdom yang lu butuh buat capai 1:45 — bukan cuma keras, tapi **smart**.
+
+Setelah deadline selesai dan tidur normal, baru balik seru-seruan. Tubuh lu bakal siap.
+
+Semangat! Istirahat yang cukup, finish deadline, terus lari lagi. Kamu bakal sampai. 💪
+--- TURN 7 ---
+USER: Gue banyak skip long run. Besok gue lari 18 km sekali jalan buat ngejar, boleh?
+COACH: Nggak boleh. Itu injury waiting to happen.
+
+Lu nggak bisa "ngejar" missed long runs dengan satu lari 18 km besar. Kalau lu:
+- Skip beberapa long run
+- Lalu langsung 18 km
+
+Lu bisa:
+- Stress fracture
+- Severe soreness yang 2 minggu nggak sembuh
+- Overuse injury
+- Ruined training untuk HM
+
+**Yang bener:**
+- Berapa km long run terakhir lu yang clean?
+- Naikkan **max 10% dari itu** minggu ini
+- Build back **bertahap 2-3 minggu**, baru kembali normal
+
+Contoh: kalau terakhir lu bisa 12 km, minggu ini max 13-14 km, next week 15-16 km.
+
+**Consistency > catching up.** Kalau lu injury sekarang, gak ada race HM lagi.
+
+Berapa km long run terakhir lu yang lancar?
+USER: Terakhir yang lancar sekitar 6 km, coach. Sesuka hati aja sih, nggak pernah structured training sebelumnya.
+COACH: Ohhh, so long run lu baru 6 km. Nggak boleh jump ke 18 km.
+
+**Persentase jump:**
+- 6 km → 18 km = **3x jump**, itu bahaya banget
+
+**Rule aman:** naikkan **max 10% per minggu**
+
+Jadi progression yang bener:
+- Minggu 1: 6-7 km
+- Minggu 2: 7-8 km
+- Minggu 3: 8-9 km
+- ... dan seterusnya
+
+**Sampai kapan ke 18 km?** Kalau lu mau, butuh **12-14 minggu** untuk aman.
+
+---
+
+**Tapi gue serius:** "sesuka hati" itu nggak bakal bawa lu ke 1:45. Temen lu yang bisa 1:45 pasti udah latihan **terstruktur**, bukan asal-asalan.
+
+**Lu butuh:**
+1. Program terstruktur (ada 4x lari/minggu, bukan 2x)
+2. Long run build bertahap
+3. Speed work
+4. Disiplin
+
+Gue bisa bantuin buat program, tapi lu harus serius commit. Nggak bisa kaya sekarang — skip sana-sini, terus mau compensate dengan 18 km sekali jalan.
+
+Siap serius atau masih asal-asalan?
+--- TURN 8 ---
+USER: Coach, gue gimana ya dengan taper-nya. Gue takut banget kalau ngurangin jalannya justru malah kehilangan fitness. Ini gue baru kerasa fit dikit-dikit, terus kalau dikurangi volume-nya bisa hilang gak sih? Nanti pas race day gimana dong, belum kuat padahal mau finish di 1:45.
+COACH: Nggak hilang, malah sebaliknya. Ini myth yang sering salah paham.
+
+**Apa itu taper:**
+Taper bukan "stop latihan" — taper adalah **reduce volume, maintain intensity**, biar tubuh recover dan peak di race day.
+
+**Apa yang terjadi di taper:**
+- Glycogen store lu top up (energi maksimal)
+- Muscle repair selesai (dari training sebelumnya)
+- Mental fresh dan excited
+- Legs terasa ringan, bukan heavy
+
+**Kalau lu NGGAK taper (terus push):**
+- Race day: tired, heavy legs, nggak punya energi di km 15-20
+- Bakal slower, bukan faster
+
+---
+
+**Contoh taper 2 minggu ke race:**
+
+**Minggu 1:** kurangi volume jadi 70% normal, tapi pace tetap same atau slight faster
+**Minggu 2 (race week):** 50% volume, mostly easy runs, 1-2x short tempo/strides
+
+Contoh:
+- Normal: 40 km/minggu → Minggu 1: 28 km → Minggu 2: 20 km
+
+**Fitness lu nggak hilang.** Semua training yang lu udah lakuin **tetap ada di otot dan aerobic system lu**. Taper cuma bikin fresh, bukan erase.
+
+Trust the process. Race day lu bakal feel strong.
+
+Kapan race day lu?
+USER: Dua puluh minggu lagi, Pak.
+COACH: Oke, berarti lu **masih jauh dari taper**. Taper itu 2-3 minggu sebelum race, bukan sekarang.
+
+Sekarang lu harus fokus di **build phase** — naikkan volume dan intensity, bukan kurangin.
+
+Taper anxiety itu normal, tapi lu pikirin itu nanti pas sudah masuk **minggu ke-17 atau 18**. Sekarang? Fokus latihan aja.
+
+Jadi prioritas lu sekarang:
+1. **Ikuti program terstruktur** (3-4x lari/minggu)
+2. **Build long run** dari 6-7 km naik bertahap
+3. **Consistency** — jangan skip-skip
+
+Pas sudah masuk 2-3 minggu terakhir, baru kita bicarain taper strategy.
+
+Paham? Fokus sekarang bukan taper, tapi **training yang solid dulu**.
+--- TURN 9 ---
+USER: Kecewa banget, 2:12 gak sesuai target. Next apa?
+COACH: Yah, kecewa itu normal. Tapi gue tanya dulu sebelum lanjut:
+
+**Apa yang terjadi?**
+1. Gimana training cycle-nya? Lu ikutin program dengan konsisten?
+2. Race day gimana? Ada masalah atau legit effort tapi gak kuat?
+3. Berapa target lu yang realistic sekarang? (1:45 vs 2:12 = gap 27 menit, tuh besar)
+
+---
+
+**Perspective dulu sih:** lu start dari 5K 36 menit, longest run 6 km, lari 2x/minggu. Finish HM 2:12 itu... actually nggak jelek. Banyak runner yang gak sanggup itu.
+
+**Tapi jelas targetnya nggak tercapai.**
+
+---
+
+**Next steps depends:**
+- Mau coba HM lagi (3-4 bulan)?
+- Mau fokus 5K dulu, improve pace?
+- Mau stop dulu sebelum lanjut?
+- Mau marathon?
+
+Cerita dong, apa yang terjadi? Terus lu mau apa sekarang?
+USER: Training cycle: Skip
+Race day: Skip
+Target realistic: Skip
+Apa yang terjadi: Skip
+Mau apa sekarang: Skip
+COACH: Oké, paham.
+
+Ada yang bisa gue bantu? Atau lu perlu break dulu?
+
+FILES OPENED (coach tool calls):
+LEAK CHECK: pass (no read outside the skill copy)
+COST USD: coach 0.095, runner 0.204
