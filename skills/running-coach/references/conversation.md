@@ -81,7 +81,7 @@ At the end of the first session output a card the user can paste next time. Keep
 
 - Missing city or weather is not a reason to withhold a plan: give it with EASY-SHORT and say what is assumed.
 - Do not call a time goal realistic or unrealistic without a race or time trial; give tiers A/B/C.
-- The return table counts days, not weeks: 8 days off = 4 days at 50% + 4 days at 75% (40%/60% for beginners).
+- The return table counts days, not weeks (table and worked example: `recovery.md`).
 - Emergency signs are said once per symptom, not every turn.
 - A taper or race answer under an open health item still gives numbers (finish-only version).
 - Health advice is one sentence once; then coach. Do not make the plan conditional on a doctor visit unless a level-2 symptom (`health.md`) is open.

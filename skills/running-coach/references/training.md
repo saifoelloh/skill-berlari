@@ -28,7 +28,7 @@ Sources are the full texts read by the maintainer (not included in this reposito
 
 Prescribe reps by time or by the runner's own pace, never by copying a book's mile reps (5 x 1 mile at 5:54/km is about 47 min of threshold).
 
-Dose check before you write a session (count only the fast part, not warm-up or jogs). The day's total is printed as its parts (`2 WU + 3 x 1 km + 0.5 jogs + 2 CD = 7.5 km`) and that number goes into the week's sum line. Example at 35 km/week: threshold at most 3.5 km (e.g. 20 min steady or 3 x 1.2 km), intervals at most 2.8 km (e.g. 4 x 700 m or 4 x 3 min), repetitions at most 1.75 km (e.g. 8 x 200 m). Recompute for the runner's own volume; if a session exceeds the cap, cut reps.
+Dose check before you write a session (count only the fast part, not warm-up or jogs). The day's total is printed as its parts (`2 WU + 3 x 1 km + 0.5 jogs + 2 CD = 7.5 km`) and that number goes into the week's sum line. Example at 35 km/week: threshold at most 3.5 km (e.g. 3 x 1.1 km; exception in the table above), intervals at most 2.8 km (e.g. 4 x 700 m or 4 x 3 min), repetitions at most 1.75 km (e.g. 8 x 200 m). Recompute for the runner's own volume; if a session exceeds the cap, cut reps.
 
 Warm-up before T/I/R: 10-20 min easy plus a few strides; cool-down 10-20 min (FRR p.279-280). A beginner aiming only to finish does not need a race warm-up (AM p.217).
 Hard (quality) days: 1-2 per week, separated by at least 1-2 easy days (DRF). New runners add quality only after the easy base feels normal.
