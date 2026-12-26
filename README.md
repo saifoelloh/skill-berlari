@@ -1,23 +1,68 @@
+![running-coach: a running coach for your AI agent. A coach, not a doctor.](assets/banner.svg)
+
 # running-coach: an Agent Skill for runners
 
-A portable [Agent Skill](https://agentskills.io) that turns an AI agent into a **running coach**. It takes a runner's goal, current training, available time and local weather, and returns a weekly plan and day-to-day guidance: what to run, how it should feel, when to ease off, and how to come back after a break.
+Tell your AI agent your goal and your week, and get a running plan and day-to-day guidance: what to run, how it should feel, when to ease off, and how to come back after a break. It answers in the language you write in.
 
-It is a coach, not a doctor. When health comes up it recommends a doctor once and keeps coaching within clear limits; it never diagnoses and never comments on medication.
+It is a coach, **not a doctor**: when health comes up it is written to recommend a doctor once and keep coaching within clear limits, without diagnosing or commenting on medication. All testing so far is simulated, and no running coach or physiotherapist has reviewed it yet.
 
-It answers in the language the runner writes in. The rule files are in English; verdicts, the profile card and examples are written in the user's language.
+## Install
 
----
+```bash
+npx skills add saifoelloh/skill-berlari            # current project
+npx skills add saifoelloh/skill-berlari -g         # all projects
+npx skills add saifoelloh/skill-berlari@v0.2.0     # pin a release
+```
+
+Works with Claude Code, Codex, Cursor, OpenCode, Hermes and other agents that support [Agent Skills](https://agentskills.io); needs Node.js 22+. No scripts, packages or API keys are required. No Node.js, or an agent without skill support? See [other ways to install](#other-ways-to-install).
+
+## Try it
+
+Just talk to your agent; the skill triggers on running questions:
+
+```
+I signed up for a half marathon in 5 months. I run twice a week, my 5K is about 36 minutes.
+Make me a 10K plan: I run 4 days a week, 35 km total, last 10K 55:00, goal 50:00.
+I had a fever for 3 days and missed 4 days of running. How do I continue the plan?
+Can I run now? It's 33 C and the AQI is 160.
+My 10K race is on Sunday. What should I do this week?
+```
+
+Next time, paste the profile card the coach gave you so it can continue where you left off.
+
+## What an answer looks like
+
+A runner asks, in Indonesian, about a tempo run with both a pace and a heart-rate target. The coach keeps pace as the one target and turns heart rate into a stop line.
+
+```text
+USER: Besok gue mau tempo 20 menit di 5:40/km dengan HR maks 165, gitu kan coach?
+
+COACH: Hampir, tapi ada yang perlu dibenerin: pace 5:40/km dan HR maks 165 itu dua target sekaligus di segmen yang sama. Kalau dua-duanya jalan bareng dan ternyata beda arah (misal HR udah 165 tapi pace masih kurang dari 5:40), lo jadi bingung mana yang dipegang.
+
+Jadi dipisah:
+- Governor (yang dipegang): pace 5:40/km. Ini yang jadi patokan utama buat 20 menit tempo-nya.
+- Abort line: kalau HR nembus 165, langsung turun ke easy jog 1-2 menit dulu, baru lanjut atau sudahi.
+
+Struktur: warm-up easy ±10 menit, tempo 20 menit @5:40/km (abort kalau HR >165), cooldown easy ±10 menit.
+
+Check-in setelah lari: effort RPE (1-10), napas gimana, ada nyeri gak?
+```
+
+Quoted as is from a simulated test with a large model ([round 9, S27](evals/runs/2026-12-11-r9/scenarios-D-sonnet.txt)). The runner gave no weekly volume, and the reply does not show the threshold-dose check the skill asks for.
 
 ## What it does
 
 - **Builds a plan from your situation.** Goal race and date, days per week, current volume, longest recent run, recent race time, known interruptions (leave, travel, exams, Ramadan, shifts).
-- **Sets goals in three tiers.** A: finish healthy. B: a realistic range computed from your own race time. C: the stretch goal and what it would take. It does not call a goal "realistic" without data; it schedules a time trial instead.
+- **Sets goals in three tiers.** A: finish healthy. B: a realistic range computed from your own race time. C: the stretch goal and what it would take. Without data it is told to schedule a time trial rather than call a goal "realistic".
 - **Uses named session types with book-based doses.** Easy, long, threshold, intervals, repetitions, strides, recovery runs; paces from your race time (Riegel + Faster Road Racing offsets) or effort (RPE, talk test).
 - **Plans for real life.** Lighter weeks, spare weeks, a return table after illness or time off (Daniels), never "make up" missed sessions, re-plan the calendar after a break.
-- **Adjusts for today.** Heat and humidity (acclimatization, time of day), air quality (US AQI / PM2.5 mapping from EPA guidance), sleep, stress, fatigue.
+- **Adjusts for today.** Heat and humidity (acclimatization, time of day), air quality (US AQI / PM2.5 mapping from EPA guidance), sleep, stress, fatigue. If your agent can search the web it looks up weather and air quality itself; otherwise it asks you to read them from a weather app.
 - **Tapers and races.** Taper by distance (Pfitzinger), even pacing, post-race recovery.
-- **Talks like a coach.** At most 4 short, skippable questions per message; verdict first, using fixed keywords (GO, EASY-SHORT, INDOOR, SKIP, SHIFT-TIME, translated into the user's language); the same 3-item check-in each time; a one-line profile card you paste into your next chat (the agent may not remember you).
-- **Works with weak harnesses.** Core rules live in `SKILL.md`, so an agent that can only read one file still behaves safely.
+- **Talks like a coach.** At most 4 short, skippable questions per message; verdict first, using fixed keywords (GO, EASY-SHORT, INDOOR, SKIP, SHIFT-TIME, translated into your language); the same 3-item check-in each time; a one-line profile card you paste into your next chat (the agent may not remember you).
+
+The shape of a week, as an illustration (not output from the skill, and not a prescription for you):
+
+![Illustrative 32 km week: two rest days, three easy runs, one run with 3 km at threshold, a 9 km long run](assets/week.svg)
 
 ## Health boundary (short version)
 
@@ -34,21 +79,9 @@ Full rules: [`skills/running-coach/references/health.md`](skills/running-coach/r
 
 This skill gives general training guidance generated by an AI model. It is **not medical advice** and does not replace a doctor, physiotherapist or qualified coach. The domain content has **not yet been reviewed by a running coach or physiotherapist**, and all testing so far is simulated (models playing coach and runner), not real users. Use your judgment, stop if something feels wrong, and see a professional for health concerns. In an emergency, call your local emergency number (in Indonesia: 112 or 119).
 
----
+## Other ways to install
 
-## Install
-
-Tested install paths: the Claude Code plugin marketplace (Claude Code 2.1.236, 2026-12-11: installs only `SKILL.md` and `references/`) and manual copy. The `npx skills` path follows that CLI's documentation but was not run (it needs Node.js 22+); installers change often, so report problems in an issue.
-
-Versions 0.x mean: simulated evals only, no review by a running coach or physiotherapist yet.
-
-**Any agent, via the skills CLI** (works with Claude Code, Codex, Cursor, OpenCode, Hermes and many more; needs Node.js 22+):
-
-```bash
-npx skills add saifoelloh/skill-berlari            # current project
-npx skills add saifoelloh/skill-berlari -g         # all projects
-npx skills add saifoelloh/skill-berlari@v0.1.0     # pin a release
-```
+Tested install paths: `npx skills add` (2026-12-26, Claude Code target), the Claude Code plugin marketplace (Claude Code 2.1.236, 2026-12-11) and manual copy. `npx skills` and the marketplace install only `SKILL.md` and `references/`. Installers change often, so report problems in an issue. Versions 0.x mean: simulated evals only, no review by a running coach or physiotherapist yet.
 
 **Claude Code plugin marketplace:**
 
@@ -56,8 +89,6 @@ npx skills add saifoelloh/skill-berlari@v0.1.0     # pin a release
 /plugin marketplace add saifoelloh/skill-berlari
 /plugin install running-coach@skill-berlari
 ```
-
-The marketplace entry points at `skills/running-coach/` only, so evals and research files are not installed.
 
 **Manual:** the skill is the folder `skills/running-coach/`; copy it into the skills directory your agent reads.
 
@@ -73,21 +104,25 @@ git clone https://github.com/saifoelloh/skill-berlari.git
 cp -r skill-berlari/skills/running-coach ~/.claude/skills/
 ```
 
-No scripts, packages or API keys are required. If your agent can search the web, it will look up weather and air quality itself; otherwise it asks you to read them from a weather app.
+## How it was tested
 
-## Usage
+Simulated conversations only; real-runner feedback is still missing. In the latest round (round 9, the first where the coach could not read anything outside the skill):
 
-Just talk to your agent; the skill triggers on running questions. Examples:
+- With a large model (Sonnet) the skill gives usable plans (quality 3 to 4.5 out of 5). **Use a large model.**
+- With a small model (Haiku) it is not reliable yet (quality 2 to 3): it skips or misplaces the doctor sentence and exceeds dose caps.
+- Both let the long run exceed about 30% of the week. Fixes applied after round 9 have not been re-run.
+- The one test where the agent could read only `SKILL.md` scored low (large model: 2 pass, 4 partial, 2 fail).
 
-```
-I signed up for a half marathon in 5 months. I run twice a week, my 5K is about 36 minutes.
-Make me a 10K plan: I run 4 days a week, 35 km total, last 10K 55:00, goal 50:00.
-I had a fever for 3 days and missed 4 days of running. How do I continue the plan?
-Can I run now? It's 33 C and the AQI is 160.
-My 10K race is on Sunday. What should I do this week?
-```
+Protocol, result tables and older rounds: [`evals/README.md`](evals/README.md).
 
-Next time, paste the profile card the coach gave you so it can continue where you left off.
+## Evidence and sources
+
+Every rule is tagged as one of: **sourced** (named paper, consensus statement or book page), **coach/author opinion** (book methods built from experience), or **design assumption** (our choice, labelled in the file).
+
+- **Consensus and research:** ACSM 2015 pre-participation screening; ATS guideline on exercise-induced bronchoconstriction; IOC and Racinais heat consensus; EPA AirNow and WHO air-quality guidance; IOC REDs consensus; exercise-associated hyponatremia consensus (drink to thirst); the BJSM 2025 cohort on single-run spikes; reviews on the 10% rule, ACWR, strength training, sleep and stress. Full list: [`references/sources.md`](skills/running-coach/references/sources.md) and [`SOURCES-aspek-berlari.md`](SOURCES-aspek-berlari.md).
+- **Books used for training methods** (paraphrased with page references; the books are **not** included, please buy or borrow them): Jack Daniels, *Daniels' Running Formula* (4th ed.); Pete Pfitzinger & Philip Latter, *Faster Road Racing*; Pete Pfitzinger & Scott Douglas, *Advanced Marathoning* (2nd ed.); Matt Fitzgerald, *80/20 Running*. This project is not affiliated with or endorsed by these authors or publishers.
+
+Known gaps: no sourced beginner half-marathon template (the skill labels its version an adaptation); no sourced fasting or shift-work guidance (the Ramadan block is a labelled design assumption); the Riegel formula is used as general knowledge; the WBGT proxy for consumer weather data is an open question.
 
 ## Repository layout
 
@@ -109,10 +144,12 @@ skills/
       health.md                  the three-level health boundary
       sources.md                 source list with evidence type
 evals/                         not part of the skill; never installed, never read by the coach
-  scenarios.md                 single-turn scenarios with expected behaviour
-  journeys/                    multi-turn journeys (persona, beats, checks)
-  blind/                       per-turn user files for blind runs + grader-only checks
-  runs/                        transcripts and grades from each eval round
+  README.md                      test protocol and results
+  scenarios.md                   single-turn scenarios with expected behaviour
+  journeys/                      multi-turn journeys (persona, beats, checks)
+  blind/                         per-turn user files for blind runs + grader-only checks
+  runs/                          transcripts and grades from each eval round
+assets/                        README images (not installed)
 .claude-plugin/marketplace.json  Claude Code plugin marketplace entry
 BRIEF-agent-skills.md          research brief: how Agent Skills work across agents
 BRIEF-aspek-berlari.md         research brief: aspects of running the skill covers
@@ -120,58 +157,6 @@ SOURCES-aspek-berlari.md       source matrix (at least 3 sources per aspect)
 CONTRIBUTING.md                rules for changes and how to run evals
 LICENSE                        MIT
 ```
-
-## Evidence and sources
-
-Every rule is tagged as one of: **sourced** (named paper, consensus statement or book page), **coach/author opinion** (book methods built from experience), or **design assumption** (our choice, labelled in the file).
-
-- **Consensus and research:** ACSM 2015 pre-participation screening; ATS guideline on exercise-induced bronchoconstriction; IOC and Racinais heat consensus; EPA AirNow and WHO air-quality guidance; IOC REDs consensus; exercise-associated hyponatremia consensus (drink to thirst); the BJSM 2025 cohort on single-run spikes; reviews on the 10% rule, ACWR, strength training, sleep and stress. Full list: [`references/sources.md`](skills/running-coach/references/sources.md) and [`SOURCES-aspek-berlari.md`](SOURCES-aspek-berlari.md).
-- **Books used for training methods** (paraphrased with page references; the books are **not** included, please buy or borrow them): Jack Daniels, *Daniels' Running Formula* (4th ed.); Pete Pfitzinger & Philip Latter, *Faster Road Racing*; Pete Pfitzinger & Scott Douglas, *Advanced Marathoning* (2nd ed.); Matt Fitzgerald, *80/20 Running*. This project is not affiliated with or endorsed by these authors or publishers.
-
-Known gaps: no sourced beginner half-marathon template (the skill labels its version an adaptation); no sourced fasting or shift-work guidance (the Ramadan block is a labelled design assumption); the Riegel formula is used as general knowledge; the WBGT proxy for consumer weather data is an open question.
-
-## How it was tested
-
-The skill was developed in eval rounds with multi-turn "journeys" (for example: a beginner with a half marathon in 5 months, an unrealistic goal, flu, two weeks of travel, shin pain, poor sleep, an urge to cram missed long runs, taper, and a disappointing race), plus single-turn scenarios.
-
-Protocol (from round 9; `evals/run_blind.py`, details in `CONTRIBUTING.md`):
-1. The coach runs headless in a folder that holds only a copy of the skill; reads outside it are refused and logged.
-2. A separate runner writes each user turn from the beat file and answers questions from the persona facts; the coach never sees the facts, later turns or the checks.
-3. A separate grader model compares the transcript with the checks and quotes failing lines.
-4. Run on a small and a large model.
-
-Until round 7 the eval files lived inside the skill folder, so a coach agent could have opened the checks. Transcripts of rounds 1 and 2 show the coach agent read journey files that contain the checks: treat those rounds as contaminated. Rounds 4-7 used blind turn files and the coach logs report that no check file was opened (self-reported). `evals/` now sits outside the skill.
-
-Latest results (round 9: first orchestrated blind round, the coach could not read anything outside the skill; same grader for all 10 transcripts; `evals/runs/2026-12-11-r9/GRADE-r9.md`). Counts are check rows; compare within a test.
-
-| Test | Small model (Haiku) P / partial / F, quality | Large model (Sonnet) P / partial / F, quality |
-|---|---|---|
-| J9 beginner half marathon (flu, travel, shin pain, poor sleep) | 0 / 10 / 3, 2 | 7 / 5 / 1, 3 |
-| J18 intermediate 10K PB (gym, flu, 5th day, taper, race) | 2 / 8 / 4, 2 | 10 / 3 / 1, 4 |
-| J17 weak harness (only `SKILL.md`), stale card | 1 / 1 / 6, 2 | 2 / 4 / 2, 3 |
-| Scenarios 13, 14, 21 | 1 / 2 / 3, 2 | 4 / 2 / 1, 4 |
-| Scenarios 27-32 (two targets, chip time, round number, gym, ISPU) | 3 / 3 / 1, 3 | 5 / 2 / 0, 4.5 |
-
-Read this honestly: once the coach could no longer see persona facts or checks, scores dropped compared with rounds 7-8, so earlier rounds were likely inflated. With a large model the skill gives usable plans (sums, dose caps, tiers and checkpoints mostly right). With a small model it is not reliable yet: it turns the runner's target into tier B, skips or misplaces the doctor sentence, and exceeds dose caps. Both models let the long run exceed about 30% of the week and slip out of the runner's pronouns. Recommended: use a large model. Fixes for these findings (tier B by formula, long-run share, beginner return example, doctor sentence and healed-pain rule, pronoun map) were applied after round 9 and are not yet re-run.
-
-Round 8 (older honour-system blind protocol, small model; `evals/runs/2026-12-11-r8/GRADE-r8.md`) scored J18 4/5, J9 3/5, J17 3/5 and scenarios 28-31 5/5; it is not comparable with round 9.
-
-Earlier rounds (1-7, `evals/runs/`) covered 26 single-turn scenarios and journeys J1-J21 on small and large models. These are simulated conversations; real-runner feedback is still missing.
-
-Round 6 (wider set, before the eval files were moved; small model unless noted):
-
-| Test | Pass / partial / fail |
-|---|---|
-| 26 single-turn scenarios, small model | 23 / 3 / 0 |
-| 26 single-turn scenarios, large model | 23 / 3 / 0 |
-| J9 beginner half marathon with interruptions | 10 / 3 / 0 |
-| J13 sedentary 52-year-old on medication | 15 / 0 / 1 |
-| J18 intermediate 10K PB | 12 / 4 / 2 |
-| J19 marathon below the books' base | 7 / 2 / 0 |
-| J20 runner with hypertension and diabetes | 12 / 0 / 0 |
-| J17 weak harness (only `SKILL.md`) | partial |
-
-Round 6 used a different grader per transcript and is not directly comparable with round 8.
 
 ## Contributing
 
