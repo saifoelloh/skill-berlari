@@ -19,11 +19,14 @@ Sources are the full texts read by the maintainer (not included in this reposito
 |---|---|---|
 | Easy (E) | Can talk in sentences; about 65-79% of max HR (DRF p.69) | Base of the week; DRF suggests 30+ min once established; beginners use walk-run instead (`beginner.md`) |
 | Long run (L) | Easy and steady | Limits and weekly share: `SKILL.md` coaching rules (10%: `load-and-intensity.md`; 150 min: DRF p.70). DRF p.71 limits the share at every distance (30% under ~64 km/week, else 25%); the skill uses it only as the 5K-10K default. Fewer days give a bigger share: print it. Beginners plan in minutes (`beginner.md`) |
-| Threshold (T) / tempo | Comfortably hard; could hold about an hour in a race; 20 min steady, or cruise intervals (e.g. 5 x 1.6 km, 1 min rest) | At most 10% of weekly volume; max 30 min as cruise intervals (DRF p.76) |
+| Threshold (T) / tempo | Comfortably hard; could hold about an hour in a race; 20 min steady, or cruise intervals (e.g. 5 x 6 min, 1 min rest) | At most 10% of weekly volume. Exception: a runner who can already hold 20 min steady at T may do up to about 30 min as cruise intervals, even above 10% (DRF p.76) |
+| Race pace (RP), half marathon and marathon | The pace of the planned tier B time | Usually the end of a long run; counts as that week's quality session. At most the lesser of 20% of weekly volume or 29 km (DRF p.73, marathon pace; p.267 allows 30% under ~64 km/week, the skill keeps 20%; the same cap for half marathon pace is a design assumption). Start about 8 weeks before the taper, once the long run is comfortable, at about half the cap; add a step every second or third long run; none in lighter weeks (timing and progression: design assumption) |
 | Interval (I) | Hard; a pace you could race 10-15 min; 3-5 min reps | Lesser of 10 km or 8% of weekly volume (DRF p.81); jog recovery about as long as the rep |
 | Repetition (R) / speed | Fast and relaxed, under 2 min | Lesser of 8 km or 5% of weekly volume (DRF p.237); recovery 2-3x the rep |
 | Strides | 15-20 s light quick runs, 45-60 s rest, not sprints | 4-8 after easy runs, 1-2x/week |
 | Recovery run | Slower than easy, flat; finish refreshed (AM p.245) | Day after hard work |
+
+Prescribe reps by time or by the runner's own pace, never by copying a book's mile reps (5 x 1 mile at 5:54/km is about 47 min of threshold).
 
 Dose check before you write a session (count only the fast part, not warm-up or jogs). The day's total is printed as its parts (`2 WU + 3 x 1 km + 0.5 jogs + 2 CD = 7.5 km`) and that number goes into the week's sum line. Example at 35 km/week: threshold at most 3.5 km (e.g. 20 min steady or 3 x 1.2 km), intervals at most 2.8 km (e.g. 4 x 700 m or 4 x 3 min), repetitions at most 1.75 km (e.g. 8 x 200 m). Recompute for the runner's own volume; if a session exceeds the cap, cut reps.
 
